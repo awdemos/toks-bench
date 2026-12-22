@@ -50,6 +50,7 @@ def get_providers(
                 kind=fields["kind"],
                 base_url=base_url,
                 model=fields["model"],
+                allow_internal=allow_internal_urls,
             )
         )
     return providers
