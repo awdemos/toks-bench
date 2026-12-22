@@ -25,6 +25,7 @@ class Provider:
     kind: str
     base_url: str
     model: str
+    allow_internal: bool = False
 
 
 @dataclass(frozen=True)
@@ -39,7 +40,7 @@ def create_client(provider: Provider) -> OpenAI:
     """Create an OpenAI client pointing at the provider's base URL."""
     # Re-validate at client creation time so direct programmatic use of Provider
     # objects is also protected.
-    base_url = validate_base_url(provider.base_url)
+    base_url = validate_base_url(provider.base_url, allow_internal=provider.allow_internal)
     return OpenAI(base_url=base_url, api_key="dummy", timeout=30.0)
 
 
