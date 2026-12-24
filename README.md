@@ -1,11 +1,6 @@
 # toks-bench
 
-Reproducible token-throughput benchmark for OpenAI-compatible LLM servers.
-
-`toks-bench` sends the same prompts to one or more inference backends and reports
-client-side throughput and latency metrics. It is designed to make it easy to
-compare `llama.cpp` `llama-server`, Ollama, vLLM, and TensorRT-LLM deployments on
-identical workloads.
+`toks-bench` sends the same prompts to one or more OpenAI-compatible large language model (LLM) servers and reports client-side throughput and latency numbers. It exists so you can compare `llama.cpp` `llama-server`, Ollama, vLLM, and TensorRT-LLM deployments on identical workloads instead of guessing from marketing numbers.
 
 ## Example results
 
@@ -17,87 +12,82 @@ Mean throughput (tok/s) by provider and prompt:
 
 <img src="docs/assets/tok-per-sec-by-prompt.png" alt="Tok per sec by prompt" width="700">
 
-## What it measures
+## What it does
 
-For each prompt, the tool issues `runs` streaming chat-completion requests and
-records:
+For each prompt, the tool issues a configured number of streaming chat-completion requests against each provider and records:
 
 | Metric | Meaning |
 |--------|---------|
-| **TTFT** | Time to first token — request start until the first content chunk arrives. |
-| **TPOT** | Time per output token — `(total_ms - ttft_ms) / (output_tokens - 1)`. |
+| **TTFT** (time to first token) | Request start until the first content chunk arrives. |
+| **TPOT** (time per output token) | `(total_ms - ttft_ms) / (output_tokens - 1)`. |
 | **tok/s** | Throughput: `output_tokens / (total_ms / 1000)`. |
 | **Finish reasons** | How each run ended (`stop`, `length`, or `error: ...`). |
 
-These are end-to-end, client-side numbers, so they include network serialization,
-queueing, prefill, and token generation time. See [METHODOLOGY.md](METHODOLOGY.md)
-for the full details on timeouts, failure handling, and how to run a reproducible
-sweep.
-
-## NVIDIA Spark and GB10 focus
-
-This project is tuned for the NVIDIA Spark model recipes and for single-GPU
-inference on a **GB10**. The stock
-`config.yaml` and the helper scripts in `scripts/` and `run-*.sh` are set up for
-Spark-compatible models such as:
-
-- `nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-NVFP4`
-- `nvidia/Gemma-4-26B-A4B-NVFP4`
-- `nvidia/diffusiongemma-26B-A4B-it-NVFP4`
-- `google/diffusiongemma-26B-A4B-it`
-
-The included `toks-bench-profile` report is styled after the Spark-RAPIDS
-Profiling Tool, so Spark users should find the layout familiar.
-
-You can use the same tool on any OpenAI-compatible endpoint — the provider list
-is just configuration in `config.yaml`.
+These are end-to-end, client-side numbers, so they include network serialization, queueing, prefill, and token generation time. See [METHODOLOGY.md](METHODOLOGY.md) for timeouts, failure handling, and how to run a reproducible sweep.
 
 ## Supported backends
 
 - `llama.cpp` `llama-server`
 - Ollama (OpenAI compatibility endpoint)
 - vLLM (OpenAI API server)
-- TensorRT-LLM (OpenAI API server)
+- TensorRT-LLM (NVIDIA's LLM inference library, served through its OpenAI-compatible API server)
+
+## Prerequisites
+
+- Python 3.11 or newer (`pyproject.toml` declares `requires-python = ">=3.11"`).
+- At least one running OpenAI-compatible server you can reach over the network. The benchmark only talks HTTP; it does not start or manage servers for you.
+- A `config.yaml` that points at your servers. Providers, prompts, and default request parameters all live in that file, so read it and set the base URL, model name, and any credentials your server expects before the first run. If your server requires an API key, keep it out of the committed file and supply it the way your deployment does.
 
 ## Install
 
+From the repository root:
+
 ```bash
-cd toks-bench
 python -m venv .venv
 source .venv/bin/activate
 pip install -e ".[dev]"
 ```
 
+The `dev` extra adds `pytest`, `ruff`, `basedpyright`, `bandit`, and `pip-audit`. To run the checks:
+
+```bash
+pytest
+ruff check .
+```
+
 ## Quick start
 
-Run against the local `llama-server` on port 8080:
+Run one prompt against one configured provider:
 
 ```bash
 toks-bench --provider llama-server-qwen --prompt short
 ```
 
-Sweep all configured providers:
+Sweep every configured provider:
 
 ```bash
 toks-bench --prompt short --all
 ```
 
-Export JSON for plotting or aggregation:
+Write JSON so you can aggregate or replot it later:
 
 ```bash
 toks-bench --provider llama-server-qwen --prompt short --format json --output results/llama-server-qwen-short.json
 ```
 
-Override the number of runs or `max_tokens` for a quick experiment:
+Change the number of runs or the output length for a quick experiment:
 
 ```bash
 toks-bench --provider vllm-qwen-fp8 --prompt long --runs 5 --max-tokens 256
 ```
 
-Tool prompts (those with a `tools` block in `config.yaml`) are automatically
-benchmarked in tool-calling mode, or you can force it with `--mode tool`.
+Prompts that have a `tools` block in `config.yaml` are benchmarked in tool-calling mode automatically; `--mode tool` forces it.
+
+Run `toks-bench --help` for the full flag list, since flags and defaults change between versions.
 
 ## Example output
+
+The table below shows the shape of the summary table only. The numbers are placeholders, not measurements from any machine, so do not quote them.
 
 ```text
 | Provider           | Runs | Tok mean | TTFT mean (ms) | TPOT mean (ms) | tok/s mean | tok/s median | tok/s p95 | tok/s std |
@@ -106,25 +96,20 @@ benchmarked in tool-calling mode, or you can force it with `--mode tool`.
 | vllm-qwen-fp8      | 10   | 512.0    | 38.7           | 6.4            | 156.8      | 158.0        | 168.0     | 4.1       |
 ```
 
-The JSON output also contains every individual run with per-token timestamps, so
-you can dig into outliers or replot the data yourself.
+The JSON output also contains every individual run with per-token timestamps, so you can dig into outliers or replot the data yourself.
 
 ## Interpreting the results
 
-- **TTFT** is dominated by prompt prefill and queueing; it grows with prompt
-  length and batch size.
-- **TPOT** reflects per-token generation latency; improvements come from faster
-  kernels, lower batching, or quantization.
-- **tok/s** is the headline throughput metric. Compare it at the same
-  `max_tokens` and prompt, because output length affects the average.
-- A lot of `length` finish reasons means generations hit `max_tokens`; `stop`
-  means the model emitted an end-of-sequence token.
+- **TTFT** is dominated by prompt prefill and queueing; it grows with prompt length and batch size.
+- **TPOT** reflects per-token generation latency; improvements come from faster kernels, lower batching, or quantization.
+- **tok/s** is the headline throughput metric. Compare it at the same `max_tokens` and prompt, because output length affects the average.
+- Many `length` finish reasons means generations hit `max_tokens`; `stop` means the model emitted an end-of-sequence token.
 
 ## Running a full sweep and generating reports
 
+From the repository root, with the virtualenv active:
+
 ```bash
-cd toks-bench
-source .venv/bin/activate
 mkdir -p results/full
 
 for prompt in short medium long code tool; do
@@ -135,7 +120,7 @@ done
 # Aggregate CSV + markdown table
 toks-bench-aggregate results/full
 
-# Spark-RAPIDS-style profiling report
+# Profiling report
 toks-bench-profile --results-dir results/full --csv results/aggregate.csv
 
 # PNG charts
@@ -146,33 +131,42 @@ python scripts/generate_dashboard.py --csv results/aggregate.csv \
   --charts results/charts --output results/dashboard.html
 ```
 
-For a long-running sweep, run it in a `tmux` session so it survives disconnection.
+Check the exact input and output paths each command expects with its `--help` output; `toks-bench-aggregate` writes its CSV into the directory you point it at. For a long-running sweep, run it inside `tmux` so it survives disconnection.
+
+## Server and sweep helper scripts
+
+The repository ships shell scripts for starting servers and for running sweeps. Read a script before you run it, since the model paths, ports, and GPU assumptions are baked into each one.
+
+| Script | Purpose |
+|--------|---------|
+| `start-vllm-nematron-8001.sh` | Starts a vLLM server for a Nemotron 3 Nano 30B model on port 8001. |
+| `run-live-sweep.sh` | Runs a benchmark sweep against live servers. |
+| `run-ollama-sweep.sh` | Runs a sweep against Ollama. |
+| `run-lowbit-sweep.sh` | Runs a sweep over low-bit quantized models. |
+| `run-sequential-gpu-sweep.sh` | Runs sweeps sequentially so they share one GPU. |
+| `run-spark-models-sweep.sh` | Runs a sweep over the models targeted for NVIDIA Spark hardware. |
+| `scripts/run-vllm-qwen3-4b.sh`, `scripts/run-trtllm-qwen3-4b.sh`, `scripts/run-triton-vllm-qwen3-4b.sh` | Start Qwen3-4B under vLLM, TensorRT-LLM, and Triton respectively. |
+| `scripts/run-vllm-nematron-3-nano-30b.sh` | Starts Nemotron 3 Nano 30B under vLLM. |
+| `scripts/download-spark-models.sh`, `scripts/download-all-dgx-models.sh`, `scripts/download-lowbit-2026.sh`, `scripts/download-lowbit-2026-curl.sh` | Download model weights. |
+| `scripts/install-trtllm.sh` | Installs TensorRT-LLM. |
+| `scripts/manage-default-llama-server.sh` | Manages a default `llama-server` instance. |
+| `scripts/generate_dashboard.py` | Builds the HTML dashboard from result CSVs and charts. |
+
+`triton_model_repository/` holds a Triton Inference Server model repository for `qwen3-4b-instruct-2507`, including a chat template.
+
+## Hardware focus
+
+The shipped configuration and helper scripts target single-GPU inference on NVIDIA Spark-class hardware, including the GB10 chip used in NVIDIA's DGX Spark desktop, and models quantized to NVIDIA's 4-bit floating point formats (the `NVFP4` suffix in many model names). The tool itself is not tied to that hardware: any OpenAI-compatible endpoint works, and the provider list is just configuration in `config.yaml`.
 
 ## Confirm the results and share yours
 
-These numbers are measured on a specific stack (driver, CUDA, vLLM/llama.cpp
-version, GPU clocks, batch size of one, etc.). **Please reproduce them on your
-own hardware before trusting them.**
-
-If you run `toks-bench` on a GB10, another GPU, or a different server build and
-want to share your numbers, open a PR with:
+Throughput depends on driver, CUDA, server version, GPU clocks, quantization, and serving settings, so reproduce the numbers on your own hardware before trusting them. If you run `toks-bench` on a GB10, another GPU, or a different server build and want to share your numbers, open a pull request with:
 
 - the JSON result files,
 - the exact server launch command or script,
-- GPU/driver/CUDA/library versions,
+- GPU, driver, CUDA, and library versions,
 - and any relevant `config.yaml` changes.
-
-We’re happy to add confirmed results to the project so the community can compare
-real-world deployments.
-
-## Methodology and configuration
-
-See [METHODOLOGY.md](METHODOLOGY.md) for details on measured metrics, prompts,
-timeouts, failure handling, and how to run a reproducible full sweep.
-
-Edit `config.yaml` to add or remove providers, prompts, and default parameters
-without changing code.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE). For security issues, see [SECURITY.md](SECURITY.md).
