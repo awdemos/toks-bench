@@ -179,3 +179,5 @@ MIT, see [LICENSE](LICENSE). For security issues, see [SECURITY.md](SECURITY.md)
 **[vLLM in Production](https://leanpub.com/vllm-in-production)** by Andrew White: 25 chapters on deploying and scaling vLLM: the V1 scheduler, KV cache and PagedAttention, quantization, parallelism, disaggregated serving, and observability.
 
 Read the free sample and details on [Leanpub](https://leanpub.com/vllm-in-production). Launch coupon link ($15, 100 copies): https://leanpub.com/vllm-in-production/c/VLLM15
+
+All 5 of Andrew White's technical books are also available together in the [Systems and AI Engineering Bundle](https://leanpub.com/b/andrew-white-systems-ai-library) ($45, free samples on each book page).
