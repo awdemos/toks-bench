@@ -170,3 +170,12 @@ Throughput depends on driver, CUDA, server version, GPU clocks, quantization, an
 ## License
 
 MIT, see [LICENSE](LICENSE). For security issues, see [SECURITY.md](SECURITY.md).
+
+
+---
+
+## Related book
+
+**[vLLM in Production](https://leanpub.com/vllm-in-production)** by Andrew White: 25 chapters on deploying and scaling vLLM: the V1 scheduler, KV cache and PagedAttention, quantization, parallelism, disaggregated serving, and observability.
+
+Read the free sample and details on [Leanpub](https://leanpub.com/vllm-in-production). Launch coupon link ($15, 100 copies): https://leanpub.com/vllm-in-production/c/VLLM15
