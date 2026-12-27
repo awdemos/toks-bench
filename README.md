@@ -1,5 +1,12 @@
 # toks-bench
 
+<!-- product-intro-video -->
+<a href="https://github.com/awdemos/toks-bench/releases/download/intro-video/awdemos-toks-bench-intro.mp4"><img src="https://github.com/awdemos/toks-bench/releases/download/intro-video/awdemos-toks-bench-preview.gif" alt="Toks Bench intro video preview (click for full video with sound)" width="100%"></a>
+
+<p align="center"><a href="https://github.com/awdemos/toks-bench/releases/download/intro-video/awdemos-toks-bench-intro.mp4">Watch or download the intro video with sound (MP4)</a> | <a href="https://github.com/awdemos/toks-bench/releases/download/intro-video/awdemos-toks-bench-poster.jpg">Poster image</a></p>
+<!-- /product-intro-video -->
+
+
 `toks-bench` sends the same prompts to one or more OpenAI-compatible large language model (LLM) servers and reports client-side throughput and latency numbers. It exists so you can compare `llama.cpp` `llama-server`, Ollama, vLLM, and TensorRT-LLM deployments on identical workloads instead of guessing from marketing numbers.
 
 ## Example results
