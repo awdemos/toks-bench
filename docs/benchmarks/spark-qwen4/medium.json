@@ -1,0 +1,928 @@
+{
+  "vllm-qwen4-spark": {
+    "aggregate": {
+      "runs": 5,
+      "output_tokens_mean": 34,
+      "output_tokens_p95": 35,
+      "ttft_ms_mean": 179.6724809333682,
+      "ttft_ms_p95": 135.23916201665998,
+      "tpot_ms_mean": 50.12466999567235,
+      "tpot_ms_p95": 50.98007603323665,
+      "tok_per_sec_mean": 18.58273244364664,
+      "tok_per_sec_median": 18.59765192962255,
+      "tok_per_sec_p95": 19.253796449904836,
+      "tok_per_sec_std": 0.8945565888728816,
+      "tool_calls_mean": 0,
+      "finish_reasons": {
+        "stop": 5
+      }
+    },
+    "runs": [
+      {
+        "output_tokens": 35,
+        "ttft_ms": 364.2800748348236,
+        "total_ms": 2045.1836348511279,
+        "token_timestamps": [
+          {
+            "index": 0,
+            "elapsed_ms": 364.44618506357074,
+            "text": "The"
+          },
+          {
+            "index": 1,
+            "elapsed_ms": 411.94611182436347,
+            "text": " user wants"
+          },
+          {
+            "index": 2,
+            "elapsed_ms": 467.1872858889401,
+            "text": " a three"
+          },
+          {
+            "index": 3,
+            "elapsed_ms": 511.1984689719975,
+            "text": "-bullet summary"
+          },
+          {
+            "index": 4,
+            "elapsed_ms": 559.9369620904326,
+            "text": " of a"
+          },
+          {
+            "index": 5,
+            "elapsed_ms": 608.9222920127213,
+            "text": " short article. Simple"
+          },
+          {
+            "index": 6,
+            "elapsed_ms": 658.8635630905628,
+            "text": "- task."
+          },
+          {
+            "index": 7,
+            "elapsed_ms": 708.5539516992867,
+            "text": " AI"
+          },
+          {
+            "index": 8,
+            "elapsed_ms": 757.5167589820921,
+            "text": " has developed"
+          },
+          {
+            "index": 9,
+            "elapsed_ms": 805.954699870199,
+            "text": " quickly"
+          },
+          {
+            "index": 10,
+            "elapsed_ms": 854.8223357647657,
+            "text": " over the last"
+          },
+          {
+            "index": 11,
+            "elapsed_ms": 903.8303340785205,
+            "text": " ten"
+          },
+          {
+            "index": 12,
+            "elapsed_ms": 953.768908046186,
+            "text": " years, with large"
+          },
+          {
+            "index": 13,
+            "elapsed_ms": 1004.4412948191166,
+            "text": " language models now"
+          },
+          {
+            "index": 14,
+            "elapsed_ms": 1050.989423878491,
+            "text": " able to produce"
+          },
+          {
+            "index": 15,
+            "elapsed_ms": 1102.8292789123952,
+            "text": " coherent text"
+          },
+          {
+            "index": 16,
+            "elapsed_ms": 1152.534645050764,
+            "text": ", answer questions,"
+          },
+          {
+            "index": 17,
+            "elapsed_ms": 1201.9790806807578,
+            "text": " and help with coding"
+          },
+          {
+            "index": 18,
+            "elapsed_ms": 1251.276555005461,
+            "text": ".\n- O"
+          },
+          {
+            "index": 19,
+            "elapsed_ms": 1300.5457539111376,
+            "text": "ngoing research"
+          },
+          {
+            "index": 20,
+            "elapsed_ms": 1348.921264987439,
+            "text": " focuses"
+          },
+          {
+            "index": 21,
+            "elapsed_ms": 1397.0711058937013,
+            "text": " on making"
+          },
+          {
+            "index": 22,
+            "elapsed_ms": 1446.0930307395756,
+            "text": " these systems more"
+          },
+          {
+            "index": 23,
+            "elapsed_ms": 1495.118048042059,
+            "text": " efficient, safer"
+          },
+          {
+            "index": 24,
+            "elapsed_ms": 1545.9736408665776,
+            "text": ", and"
+          },
+          {
+            "index": 25,
+            "elapsed_ms": 1591.8023898266256,
+            "text": " better aligned with human"
+          },
+          {
+            "index": 26,
+            "elapsed_ms": 1643.167670816183,
+            "text": " intent.\n-"
+          },
+          {
+            "index": 27,
+            "elapsed_ms": 1694.866752717644,
+            "text": " These"
+          },
+          {
+            "index": 28,
+            "elapsed_ms": 1740.9839378669858,
+            "text": " efforts aim"
+          },
+          {
+            "index": 29,
+            "elapsed_ms": 1794.3002968095243,
+            "text": " to keep AI tools"
+          },
+          {
+            "index": 30,
+            "elapsed_ms": 1843.3141116984189,
+            "text": " both useful and dependable"
+          },
+          {
+            "index": 31,
+            "elapsed_ms": 1895.815480966121,
+            "text": " as they"
+          },
+          {
+            "index": 32,
+            "elapsed_ms": 1941.9383839704096,
+            "text": " become"
+          },
+          {
+            "index": 33,
+            "elapsed_ms": 1987.7850008197129,
+            "text": " more widespread"
+          },
+          {
+            "index": 34,
+            "elapsed_ms": 2041.1708890460432,
+            "text": "."
+          }
+        ],
+        "tool_calls": [],
+        "tool_latency_ms": null,
+        "prompt_tokens": null,
+        "finish_reason": "stop"
+      },
+      {
+        "output_tokens": 39,
+        "ttft_ms": 131.5909419208765,
+        "total_ms": 2015.3368590399623,
+        "token_timestamps": [
+          {
+            "index": 0,
+            "elapsed_ms": 131.73874281346798,
+            "text": "The"
+          },
+          {
+            "index": 1,
+            "elapsed_ms": 184.342036023736,
+            "text": " user wants"
+          },
+          {
+            "index": 2,
+            "elapsed_ms": 231.63153789937496,
+            "text": " a three"
+          },
+          {
+            "index": 3,
+            "elapsed_ms": 280.9739210642874,
+            "text": "-bullet summary"
+          },
+          {
+            "index": 4,
+            "elapsed_ms": 331.6296418197453,
+            "text": " of a"
+          },
+          {
+            "index": 5,
+            "elapsed_ms": 378.4993798471987,
+            "text": " short article about"
+          },
+          {
+            "index": 6,
+            "elapsed_ms": 428.41074615716934,
+            "text": " AI advancement"
+          },
+          {
+            "index": 7,
+            "elapsed_ms": 479.55737402662635,
+            "text": ".\n\n"
+          },
+          {
+            "index": 8,
+            "elapsed_ms": 530.1887798123062,
+            "text": "Simple"
+          },
+          {
+            "index": 9,
+            "elapsed_ms": 580.2883631549776,
+            "text": " task"
+          },
+          {
+            "index": 10,
+            "elapsed_ms": 627.5592837482691,
+            "text": ". Provide"
+          },
+          {
+            "index": 11,
+            "elapsed_ms": 676.5939160250127,
+            "text": " three bullets."
+          },
+          {
+            "index": 12,
+            "elapsed_ms": 725.4905477166176,
+            "text": "- **"
+          },
+          {
+            "index": 13,
+            "elapsed_ms": 775.5181207321584,
+            "text": "R"
+          },
+          {
+            "index": 14,
+            "elapsed_ms": 826.9399181008339,
+            "text": "apid progress"
+          },
+          {
+            "index": 15,
+            "elapsed_ms": 873.7029628828168,
+            "text": ":** AI has advanced"
+          },
+          {
+            "index": 16,
+            "elapsed_ms": 923.7270699813962,
+            "text": " significantly"
+          },
+          {
+            "index": 17,
+            "elapsed_ms": 972.6235531270504,
+            "text": " over the past"
+          },
+          {
+            "index": 18,
+            "elapsed_ms": 1021.7248788103461,
+            "text": " decade, with large"
+          },
+          {
+            "index": 19,
+            "elapsed_ms": 1071.571339853108,
+            "text": " language models now"
+          },
+          {
+            "index": 20,
+            "elapsed_ms": 1123.6604489386082,
+            "text": " able to produce"
+          },
+          {
+            "index": 21,
+            "elapsed_ms": 1172.5021209567785,
+            "text": " coherent text, answer"
+          },
+          {
+            "index": 22,
+            "elapsed_ms": 1222.5418230518699,
+            "text": " questions, and"
+          },
+          {
+            "index": 23,
+            "elapsed_ms": 1272.0580119639635,
+            "text": " help with coding."
+          },
+          {
+            "index": 24,
+            "elapsed_ms": 1327.537754084915,
+            "text": "\n- **"
+          },
+          {
+            "index": 25,
+            "elapsed_ms": 1369.9354827404022,
+            "text": "Ongoing research"
+          },
+          {
+            "index": 26,
+            "elapsed_ms": 1422.1098287962377,
+            "text": ":** Researchers"
+          },
+          {
+            "index": 27,
+            "elapsed_ms": 1467.5223217345774,
+            "text": " are continuing"
+          },
+          {
+            "index": 28,
+            "elapsed_ms": 1514.7692789323628,
+            "text": " to push"
+          },
+          {
+            "index": 29,
+            "elapsed_ms": 1564.6337689831853,
+            "text": " improvements"
+          },
+          {
+            "index": 30,
+            "elapsed_ms": 1612.6126539893448,
+            "text": " in efficiency"
+          },
+          {
+            "index": 31,
+            "elapsed_ms": 1661.560531705618,
+            "text": ", safety"
+          },
+          {
+            "index": 32,
+            "elapsed_ms": 1715.5920919030905,
+            "text": ", and alignment"
+          },
+          {
+            "index": 33,
+            "elapsed_ms": 1767.2289498150349,
+            "text": ".\n- **"
+          },
+          {
+            "index": 34,
+            "elapsed_ms": 1816.1854408681393,
+            "text": "Goal:**"
+          },
+          {
+            "index": 35,
+            "elapsed_ms": 1865.6076691113412,
+            "text": " These efforts aim"
+          },
+          {
+            "index": 36,
+            "elapsed_ms": 1915.5788789503276,
+            "text": " to keep AI systems"
+          },
+          {
+            "index": 37,
+            "elapsed_ms": 1968.438509851694,
+            "text": " both useful and reliable"
+          },
+          {
+            "index": 38,
+            "elapsed_ms": 2014.8404990322888,
+            "text": "."
+          }
+        ],
+        "tool_calls": [],
+        "tool_latency_ms": null,
+        "prompt_tokens": null,
+        "finish_reason": "stop"
+      },
+      {
+        "output_tokens": 31,
+        "ttft_ms": 132.56756588816643,
+        "total_ms": 1666.9146828353405,
+        "token_timestamps": [
+          {
+            "index": 0,
+            "elapsed_ms": 132.75409769266844,
+            "text": "The"
+          },
+          {
+            "index": 1,
+            "elapsed_ms": 184.34729566797614,
+            "text": " user wants"
+          },
+          {
+            "index": 2,
+            "elapsed_ms": 234.17723877355456,
+            "text": " a three"
+          },
+          {
+            "index": 3,
+            "elapsed_ms": 285.30428698286414,
+            "text": "-bullet summary"
+          },
+          {
+            "index": 4,
+            "elapsed_ms": 330.83840971812606,
+            "text": " of a"
+          },
+          {
+            "index": 5,
+            "elapsed_ms": 400.8384230546653,
+            "text": " short passage"
+          },
+          {
+            "index": 6,
+            "elapsed_ms": 439.1196887008846,
+            "text": " about"
+          },
+          {
+            "index": 7,
+            "elapsed_ms": 485.4694688692689,
+            "text": " AI."
+          },
+          {
+            "index": 8,
+            "elapsed_ms": 551.3108638115227,
+            "text": "- **"
+          },
+          {
+            "index": 9,
+            "elapsed_ms": 578.939750790596,
+            "text": "R"
+          },
+          {
+            "index": 10,
+            "elapsed_ms": 627.9223477467895,
+            "text": "apid progress:**"
+          },
+          {
+            "index": 11,
+            "elapsed_ms": 677.044300828129,
+            "text": " AI has advanced"
+          },
+          {
+            "index": 12,
+            "elapsed_ms": 727.1580137312412,
+            "text": " quickly over the past"
+          },
+          {
+            "index": 13,
+            "elapsed_ms": 776.0592750273645,
+            "text": " decade."
+          },
+          {
+            "index": 14,
+            "elapsed_ms": 825.1735279336572,
+            "text": "\n- **"
+          },
+          {
+            "index": 15,
+            "elapsed_ms": 875.1193806529045,
+            "text": "Current capabilities:**"
+          },
+          {
+            "index": 16,
+            "elapsed_ms": 925.1154377125204,
+            "text": " Large language models can"
+          },
+          {
+            "index": 17,
+            "elapsed_ms": 975.7034708745778,
+            "text": " generate"
+          },
+          {
+            "index": 18,
+            "elapsed_ms": 1022.4367906339467,
+            "text": " coherent text"
+          },
+          {
+            "index": 19,
+            "elapsed_ms": 1071.8489298596978,
+            "text": ", answer questions,"
+          },
+          {
+            "index": 20,
+            "elapsed_ms": 1122.0965068787336,
+            "text": " and help"
+          },
+          {
+            "index": 21,
+            "elapsed_ms": 1174.4467387907207,
+            "text": " with coding."
+          },
+          {
+            "index": 22,
+            "elapsed_ms": 1223.0185186490417,
+            "text": "\n- **"
+          },
+          {
+            "index": 23,
+            "elapsed_ms": 1275.1885899342597,
+            "text": "Ongoing priorities"
+          },
+          {
+            "index": 24,
+            "elapsed_ms": 1320.9524508565664,
+            "text": ":** Researchers are focused"
+          },
+          {
+            "index": 25,
+            "elapsed_ms": 1370.051370933652,
+            "text": " on improving"
+          },
+          {
+            "index": 26,
+            "elapsed_ms": 1421.710244845599,
+            "text": " efficiency, safety"
+          },
+          {
+            "index": 27,
+            "elapsed_ms": 1470.066647976637,
+            "text": ", and alignment"
+          },
+          {
+            "index": 28,
+            "elapsed_ms": 1519.0421007573605,
+            "text": " to keep these systems"
+          },
+          {
+            "index": 29,
+            "elapsed_ms": 1566.8983906507492,
+            "text": " useful"
+          },
+          {
+            "index": 30,
+            "elapsed_ms": 1618.5750388540328,
+            "text": " and reliable."
+          }
+        ],
+        "tool_calls": [],
+        "tool_latency_ms": null,
+        "prompt_tokens": null,
+        "finish_reason": "stop"
+      },
+      {
+        "output_tokens": 30,
+        "ttft_ms": 134.68466000631452,
+        "total_ms": 1613.1068649701774,
+        "token_timestamps": [
+          {
+            "index": 0,
+            "elapsed_ms": 134.86677687615156,
+            "text": "The"
+          },
+          {
+            "index": 1,
+            "elapsed_ms": 182.18423891812563,
+            "text": " user wants"
+          },
+          {
+            "index": 2,
+            "elapsed_ms": 239.6608958952129,
+            "text": " a three"
+          },
+          {
+            "index": 3,
+            "elapsed_ms": 280.0165889784694,
+            "text": "-bullet summary"
+          },
+          {
+            "index": 4,
+            "elapsed_ms": 328.97700974717736,
+            "text": " of the article."
+          },
+          {
+            "index": 5,
+            "elapsed_ms": 378.9277896285057,
+            "text": " Simple"
+          },
+          {
+            "index": 6,
+            "elapsed_ms": 428.00923390313983,
+            "text": "- task."
+          },
+          {
+            "index": 7,
+            "elapsed_ms": 477.71687991917133,
+            "text": " **R"
+          },
+          {
+            "index": 8,
+            "elapsed_ms": 527.0025436766446,
+            "text": "apid progress"
+          },
+          {
+            "index": 9,
+            "elapsed_ms": 576.5965110622346,
+            "text": ":** AI has"
+          },
+          {
+            "index": 10,
+            "elapsed_ms": 628.2302867621183,
+            "text": " advanced quickly"
+          },
+          {
+            "index": 11,
+            "elapsed_ms": 674.87060604617,
+            "text": " over the past"
+          },
+          {
+            "index": 12,
+            "elapsed_ms": 725.588945671916,
+            "text": " ten"
+          },
+          {
+            "index": 13,
+            "elapsed_ms": 777.7809258550406,
+            "text": " years."
+          },
+          {
+            "index": 14,
+            "elapsed_ms": 822.3545160144567,
+            "text": "\n- **"
+          },
+          {
+            "index": 15,
+            "elapsed_ms": 871.9860119745135,
+            "text": "Current capabilities:**"
+          },
+          {
+            "index": 16,
+            "elapsed_ms": 922.5347386673093,
+            "text": " Large language models can"
+          },
+          {
+            "index": 17,
+            "elapsed_ms": 971.7513248324394,
+            "text": " produce"
+          },
+          {
+            "index": 18,
+            "elapsed_ms": 1020.7925946451724,
+            "text": " coherent text"
+          },
+          {
+            "index": 19,
+            "elapsed_ms": 1070.0640939176083,
+            "text": ", answer questions,"
+          },
+          {
+            "index": 20,
+            "elapsed_ms": 1125.6584720686078,
+            "text": " and help with coding"
+          },
+          {
+            "index": 21,
+            "elapsed_ms": 1174.3986099027097,
+            "text": ".\n- **"
+          },
+          {
+            "index": 22,
+            "elapsed_ms": 1217.2437678091228,
+            "text": "Ongoing research focus"
+          },
+          {
+            "index": 23,
+            "elapsed_ms": 1266.7561280541122,
+            "text": ":** Researchers are working"
+          },
+          {
+            "index": 24,
+            "elapsed_ms": 1313.934716861695,
+            "text": " to improve efficiency"
+          },
+          {
+            "index": 25,
+            "elapsed_ms": 1363.9000239782035,
+            "text": ", safety"
+          },
+          {
+            "index": 26,
+            "elapsed_ms": 1412.9960099235177,
+            "text": ", and alignment"
+          },
+          {
+            "index": 27,
+            "elapsed_ms": 1463.8705528341234,
+            "text": " to keep these systems"
+          },
+          {
+            "index": 28,
+            "elapsed_ms": 1513.3702880702913,
+            "text": " useful"
+          },
+          {
+            "index": 29,
+            "elapsed_ms": 1565.1351478882134,
+            "text": " and reliable."
+          }
+        ],
+        "tool_calls": [],
+        "tool_latency_ms": null,
+        "prompt_tokens": null,
+        "finish_reason": "stop"
+      },
+      {
+        "output_tokens": 35,
+        "ttft_ms": 135.23916201665998,
+        "total_ms": 1817.8233103826642,
+        "token_timestamps": [
+          {
+            "index": 0,
+            "elapsed_ms": 135.3813181631267,
+            "text": "The"
+          },
+          {
+            "index": 1,
+            "elapsed_ms": 187.93396931141615,
+            "text": " user wants"
+          },
+          {
+            "index": 2,
+            "elapsed_ms": 237.1792970225215,
+            "text": " a three"
+          },
+          {
+            "index": 3,
+            "elapsed_ms": 292.95218735933304,
+            "text": "-bullet summary"
+          },
+          {
+            "index": 4,
+            "elapsed_ms": 337.4042911455035,
+            "text": " of a"
+          },
+          {
+            "index": 5,
+            "elapsed_ms": 386.21568819507957,
+            "text": " short article. Simple"
+          },
+          {
+            "index": 6,
+            "elapsed_ms": 437.93804943561554,
+            "text": "- task."
+          },
+          {
+            "index": 7,
+            "elapsed_ms": 491.0217672586441,
+            "text": " **R"
+          },
+          {
+            "index": 8,
+            "elapsed_ms": 543.224471155554,
+            "text": "apid progress"
+          },
+          {
+            "index": 9,
+            "elapsed_ms": 587.1403124183416,
+            "text": ":** AI has"
+          },
+          {
+            "index": 10,
+            "elapsed_ms": 635.0632230751216,
+            "text": " advanced significantly"
+          },
+          {
+            "index": 11,
+            "elapsed_ms": 685.118016321212,
+            "text": " over the past"
+          },
+          {
+            "index": 12,
+            "elapsed_ms": 735.0087063387036,
+            "text": " decade, with large"
+          },
+          {
+            "index": 13,
+            "elapsed_ms": 783.1525532528758,
+            "text": " language models now"
+          },
+          {
+            "index": 14,
+            "elapsed_ms": 833.1899051554501,
+            "text": " able to produce"
+          },
+          {
+            "index": 15,
+            "elapsed_ms": 886.5492059849203,
+            "text": " coherent text, answer"
+          },
+          {
+            "index": 16,
+            "elapsed_ms": 930.0980363041162,
+            "text": " questions, and"
+          },
+          {
+            "index": 17,
+            "elapsed_ms": 981.6227741539478,
+            "text": " help with coding."
+          },
+          {
+            "index": 18,
+            "elapsed_ms": 1028.1149824149907,
+            "text": "\n- **"
+          },
+          {
+            "index": 19,
+            "elapsed_ms": 1078.110077418387,
+            "text": "Ongoing research"
+          },
+          {
+            "index": 20,
+            "elapsed_ms": 1126.5290421433747,
+            "text": ":**"
+          },
+          {
+            "index": 21,
+            "elapsed_ms": 1176.093022339046,
+            "text": " Researchers are actively working"
+          },
+          {
+            "index": 22,
+            "elapsed_ms": 1224.1225191392004,
+            "text": " to improve these"
+          },
+          {
+            "index": 23,
+            "elapsed_ms": 1273.004709277302,
+            "text": " systems further"
+          },
+          {
+            "index": 24,
+            "elapsed_ms": 1323.4626380726695,
+            "text": ".\n- **"
+          },
+          {
+            "index": 25,
+            "elapsed_ms": 1372.2738870419562,
+            "text": "Key priorities:**"
+          },
+          {
+            "index": 26,
+            "elapsed_ms": 1422.0787822268903,
+            "text": " Efficiency, safety,"
+          },
+          {
+            "index": 27,
+            "elapsed_ms": 1471.2010500952601,
+            "text": " and alignment remain"
+          },
+          {
+            "index": 28,
+            "elapsed_ms": 1520.4127812758088,
+            "text": " the main focus"
+          },
+          {
+            "index": 29,
+            "elapsed_ms": 1572.859036270529,
+            "text": ","
+          },
+          {
+            "index": 30,
+            "elapsed_ms": 1619.9704762548208,
+            "text": " ensuring AI"
+          },
+          {
+            "index": 31,
+            "elapsed_ms": 1670.0178291648626,
+            "text": " stays"
+          },
+          {
+            "index": 32,
+            "elapsed_ms": 1717.0905373059213,
+            "text": " both"
+          },
+          {
+            "index": 33,
+            "elapsed_ms": 1766.2317752838135,
+            "text": " useful and reliable"
+          },
+          {
+            "index": 34,
+            "elapsed_ms": 1816.3072783499956,
+            "text": "."
+          }
+        ],
+        "tool_calls": [],
+        "tool_latency_ms": null,
+        "prompt_tokens": null,
+        "finish_reason": "stop"
+      }
+    ]
+  }
+}

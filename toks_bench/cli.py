@@ -210,6 +210,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.output:
         workspace = Path.cwd()
         output_path = resolve_contained_path(args.output, workspace)
+        output_path.parent.mkdir(parents=True, exist_ok=True)
         output_path.write_text(output_json, encoding="utf-8")
 
     return 0

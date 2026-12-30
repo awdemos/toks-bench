@@ -1,0 +1,5748 @@
+{
+  "vllm-qwen4-spark": {
+    "aggregate": {
+      "runs": 5,
+      "output_tokens_mean": 226.8,
+      "output_tokens_p95": 233,
+      "ttft_ms_mean": 344.17850794270635,
+      "ttft_ms_p95": 236.3515323959291,
+      "tpot_ms_mean": 55.91424637794714,
+      "tpot_ms_p95": 56.22703678977911,
+      "tok_per_sec_mean": 17.50105568925361,
+      "tok_per_sec_median": 17.546301230124694,
+      "tok_per_sec_p95": 17.942427686386406,
+      "tok_per_sec_std": 0.46985542821185744,
+      "tool_calls_mean": 0,
+      "finish_reasons": {
+        "length": 5
+      }
+    },
+    "runs": [
+      {
+        "output_tokens": 233,
+        "ttft_ms": 801.1810462921858,
+        "total_ms": 13759.141988120973,
+        "token_timestamps": [
+          {
+            "index": 0,
+            "elapsed_ms": 801.5053551644087,
+            "text": "The"
+          },
+          {
+            "index": 1,
+            "elapsed_ms": 913.6456791311502,
+            "text": " user wants"
+          },
+          {
+            "index": 2,
+            "elapsed_ms": 913.8531852513552,
+            "text": " a detailed"
+          },
+          {
+            "index": 3,
+            "elapsed_ms": 976.6467120498419,
+            "text": " five-paragraph summary"
+          },
+          {
+            "index": 4,
+            "elapsed_ms": 1018.9497731626034,
+            "text": " of"
+          },
+          {
+            "index": 5,
+            "elapsed_ms": 1073.1552648358047,
+            "text": " the article covering"
+          },
+          {
+            "index": 6,
+            "elapsed_ms": 1126.9056741148233,
+            "text": " background, key"
+          },
+          {
+            "index": 7,
+            "elapsed_ms": 1184.1986859217286,
+            "text": " technical contributions, experimental"
+          },
+          {
+            "index": 8,
+            "elapsed_ms": 1237.7610290423036,
+            "text": " results, limitations"
+          },
+          {
+            "index": 9,
+            "elapsed_ms": 1295.8680549636483,
+            "text": ", and future"
+          },
+          {
+            "index": 10,
+            "elapsed_ms": 1351.5584920533001,
+            "text": " directions. The article"
+          },
+          {
+            "index": 11,
+            "elapsed_ms": 1405.3779989480972,
+            "text": " is short"
+          },
+          {
+            "index": 12,
+            "elapsed_ms": 1459.9747131578624,
+            "text": ","
+          },
+          {
+            "index": 13,
+            "elapsed_ms": 1518.688634969294,
+            "text": " so I should"
+          },
+          {
+            "index": 14,
+            "elapsed_ms": 1569.2999442107975,
+            "text": " summarize faithfully"
+          },
+          {
+            "index": 15,
+            "elapsed_ms": 1627.371053211391,
+            "text": ","
+          },
+          {
+            "index": 16,
+            "elapsed_ms": 1679.3381250463426,
+            "text": " expanding"
+          },
+          {
+            "index": 17,
+            "elapsed_ms": 1733.3605722524226,
+            "text": " into"
+          },
+          {
+            "index": 18,
+            "elapsed_ms": 1788.1959890946746,
+            "text": " five"
+          },
+          {
+            "index": 19,
+            "elapsed_ms": 1845.7063981331885,
+            "text": " paragraphs. I should"
+          },
+          {
+            "index": 20,
+            "elapsed_ms": 1899.3462882936,
+            "text": " be careful not"
+          },
+          {
+            "index": 21,
+            "elapsed_ms": 1953.157803043723,
+            "text": " to invent"
+          },
+          {
+            "index": 22,
+            "elapsed_ms": 2008.658351842314,
+            "text": " details"
+          },
+          {
+            "index": 23,
+            "elapsed_ms": 2062.8492259420455,
+            "text": " beyond"
+          },
+          {
+            "index": 24,
+            "elapsed_ms": 2118.481753859669,
+            "text": " the article"
+          },
+          {
+            "index": 25,
+            "elapsed_ms": 2171.2318658828735,
+            "text": " \u2014 but"
+          },
+          {
+            "index": 26,
+            "elapsed_ms": 2225.3490178845823,
+            "text": " \""
+          },
+          {
+            "index": 27,
+            "elapsed_ms": 2278.362166136503,
+            "text": "detailed\""
+          },
+          {
+            "index": 28,
+            "elapsed_ms": 2332.1839701384306,
+            "text": " summary"
+          },
+          {
+            "index": 29,
+            "elapsed_ms": 2387.5529100187123,
+            "text": " means"
+          },
+          {
+            "index": 30,
+            "elapsed_ms": 2441.173493862152,
+            "text": " covering"
+          },
+          {
+            "index": 31,
+            "elapsed_ms": 2497.259195894003,
+            "text": " each point"
+          },
+          {
+            "index": 32,
+            "elapsed_ms": 2550.0573739409447,
+            "text": "."
+          },
+          {
+            "index": 33,
+            "elapsed_ms": 2610.543218906969,
+            "text": " I can add"
+          },
+          {
+            "index": 34,
+            "elapsed_ms": 2669.601877219975,
+            "text": " mild"
+          },
+          {
+            "index": 35,
+            "elapsed_ms": 2711.1744480207562,
+            "text": " connect"
+          },
+          {
+            "index": 36,
+            "elapsed_ms": 2766.2549959495664,
+            "text": "ive elabor"
+          },
+          {
+            "index": 37,
+            "elapsed_ms": 2823.670540936291,
+            "text": "ation but should"
+          },
+          {
+            "index": 38,
+            "elapsed_ms": 2880.4185120388865,
+            "text": " stay grounded."
+          },
+          {
+            "index": 39,
+            "elapsed_ms": 2934.069882147014,
+            "text": " Maybe"
+          },
+          {
+            "index": 40,
+            "elapsed_ms": 2986.098682973534,
+            "text": " I can"
+          },
+          {
+            "index": 41,
+            "elapsed_ms": 3041.325475089252,
+            "text": " note that the"
+          },
+          {
+            "index": 42,
+            "elapsed_ms": 3095.6912469118834,
+            "text": " article is a"
+          },
+          {
+            "index": 43,
+            "elapsed_ms": 3149.114627856761,
+            "text": " high"
+          },
+          {
+            "index": 44,
+            "elapsed_ms": 3202.1364858374,
+            "text": "-level overview."
+          },
+          {
+            "index": 45,
+            "elapsed_ms": 3258.0683170817792,
+            "text": " Let me write"
+          },
+          {
+            "index": 46,
+            "elapsed_ms": 3312.2106320224702,
+            "text": " five paragraphs, each"
+          },
+          {
+            "index": 47,
+            "elapsed_ms": 3366.7570711113513,
+            "text": " mapped"
+          },
+          {
+            "index": 48,
+            "elapsed_ms": 3419.0855571068823,
+            "text": " to a"
+          },
+          {
+            "index": 49,
+            "elapsed_ms": 3474.857616238296,
+            "text": " requested"
+          },
+          {
+            "index": 50,
+            "elapsed_ms": 3528.1856190413237,
+            "text": " topic"
+          },
+          {
+            "index": 51,
+            "elapsed_ms": 3581.9459329359233,
+            "text": ", with"
+          },
+          {
+            "index": 52,
+            "elapsed_ms": 3639.197124168277,
+            "text": " reasonable"
+          },
+          {
+            "index": 53,
+            "elapsed_ms": 3695.7186642102897,
+            "text": " detail drawn"
+          },
+          {
+            "index": 54,
+            "elapsed_ms": 3752.6422669179738,
+            "text": " from the text."
+          },
+          {
+            "index": 55,
+            "elapsed_ms": 3804.466363042593,
+            "text": "\n\nI should avoid"
+          },
+          {
+            "index": 56,
+            "elapsed_ms": 3857.3449812829494,
+            "text": " fabricating specific"
+          },
+          {
+            "index": 57,
+            "elapsed_ms": 3911.3929830491543,
+            "text": " numbers, model"
+          },
+          {
+            "index": 58,
+            "elapsed_ms": 3965.653793886304,
+            "text": " names, or"
+          },
+          {
+            "index": 59,
+            "elapsed_ms": 4019.2729281261563,
+            "text": " citations not"
+          },
+          {
+            "index": 60,
+            "elapsed_ms": 4073.2096671126783,
+            "text": " in"
+          },
+          {
+            "index": 61,
+            "elapsed_ms": 4126.108300872147,
+            "text": " the article"
+          },
+          {
+            "index": 62,
+            "elapsed_ms": 4180.102713871747,
+            "text": ". I could"
+          },
+          {
+            "index": 63,
+            "elapsed_ms": 4244.90985320881,
+            "text": " note"
+          },
+          {
+            "index": 64,
+            "elapsed_ms": 4290.09298607707,
+            "text": " that the article doesn"
+          },
+          {
+            "index": 65,
+            "elapsed_ms": 4342.022051103413,
+            "text": "'t provide specific"
+          },
+          {
+            "index": 66,
+            "elapsed_ms": 4395.659877918661,
+            "text": " figures"
+          },
+          {
+            "index": 67,
+            "elapsed_ms": 4451.298452913761,
+            "text": " \u2014"
+          },
+          {
+            "index": 68,
+            "elapsed_ms": 4505.093052983284,
+            "text": " that's"
+          },
+          {
+            "index": 69,
+            "elapsed_ms": 4559.34036616236,
+            "text": " honest"
+          },
+          {
+            "index": 70,
+            "elapsed_ms": 4612.141772173345,
+            "text": " and useful."
+          },
+          {
+            "index": 71,
+            "elapsed_ms": 4664.022736251354,
+            "text": "\n\nLet me"
+          },
+          {
+            "index": 72,
+            "elapsed_ms": 4719.104976858944,
+            "text": " write it"
+          },
+          {
+            "index": 73,
+            "elapsed_ms": 4779.276691842824,
+            "text": " well"
+          },
+          {
+            "index": 74,
+            "elapsed_ms": 4831.998146139085,
+            "text": "-structured, perhaps"
+          },
+          {
+            "index": 75,
+            "elapsed_ms": 4886.635520961136,
+            "text": " with brief"
+          },
+          {
+            "index": 76,
+            "elapsed_ms": 4940.158041194081,
+            "text": " lead-ins."
+          },
+          {
+            "index": 77,
+            "elapsed_ms": 4996.270763222128,
+            "text": "##"
+          },
+          {
+            "index": 78,
+            "elapsed_ms": 5049.238826148212,
+            "text": " Summary\n\n"
+          },
+          {
+            "index": 79,
+            "elapsed_ms": 5105.408798903227,
+            "text": "**Background"
+          },
+          {
+            "index": 80,
+            "elapsed_ms": 5160.781923215836,
+            "text": ".**"
+          },
+          {
+            "index": 81,
+            "elapsed_ms": 5217.100854963064,
+            "text": " The article opens"
+          },
+          {
+            "index": 82,
+            "elapsed_ms": 5276.150851044804,
+            "text": " by framing large"
+          },
+          {
+            "index": 83,
+            "elapsed_ms": 5341.3886851631105,
+            "text": " language models ("
+          },
+          {
+            "index": 84,
+            "elapsed_ms": 5391.496458090842,
+            "text": "LLMs)"
+          },
+          {
+            "index": 85,
+            "elapsed_ms": 5455.981960054487,
+            "text": " as the dominant"
+          },
+          {
+            "index": 86,
+            "elapsed_ms": 5487.738037947565,
+            "text": " force in"
+          },
+          {
+            "index": 87,
+            "elapsed_ms": 5542.176828254014,
+            "text": " natural"
+          },
+          {
+            "index": 88,
+            "elapsed_ms": 5599.972049240023,
+            "text": " language processing over the"
+          },
+          {
+            "index": 89,
+            "elapsed_ms": 5658.375524915755,
+            "text": " past several years."
+          },
+          {
+            "index": 90,
+            "elapsed_ms": 5712.351111229509,
+            "text": " It"
+          },
+          {
+            "index": 91,
+            "elapsed_ms": 5767.6501530222595,
+            "text": " traces their"
+          },
+          {
+            "index": 92,
+            "elapsed_ms": 5822.4268378689885,
+            "text": " emergence"
+          },
+          {
+            "index": 93,
+            "elapsed_ms": 5876.359796151519,
+            "text": " to two"
+          },
+          {
+            "index": 94,
+            "elapsed_ms": 5931.257565040141,
+            "text": " foundations"
+          },
+          {
+            "index": 95,
+            "elapsed_ms": 5988.919293973595,
+            "text": ": the transformer architecture"
+          },
+          {
+            "index": 96,
+            "elapsed_ms": 6043.505850248039,
+            "text": " and the observation"
+          },
+          {
+            "index": 97,
+            "elapsed_ms": 6095.916258171201,
+            "text": " of scaling laws."
+          },
+          {
+            "index": 98,
+            "elapsed_ms": 6151.329335290939,
+            "text": " According"
+          },
+          {
+            "index": 99,
+            "elapsed_ms": 6207.279250025749,
+            "text": " to the"
+          },
+          {
+            "index": 100,
+            "elapsed_ms": 6264.187204185873,
+            "text": " piece"
+          },
+          {
+            "index": 101,
+            "elapsed_ms": 6321.128143928945,
+            "text": ", the"
+          },
+          {
+            "index": 102,
+            "elapsed_ms": 6376.369358971715,
+            "text": " critical"
+          },
+          {
+            "index": 103,
+            "elapsed_ms": 6430.666331201792,
+            "text": " discovery"
+          },
+          {
+            "index": 104,
+            "elapsed_ms": 6484.290143940598,
+            "text": " was that"
+          },
+          {
+            "index": 105,
+            "elapsed_ms": 6541.885735001415,
+            "text": " simply"
+          },
+          {
+            "index": 106,
+            "elapsed_ms": 6597.163753118366,
+            "text": " increasing model size and"
+          },
+          {
+            "index": 107,
+            "elapsed_ms": 6660.624511074275,
+            "text": " the volume"
+          },
+          {
+            "index": 108,
+            "elapsed_ms": 6709.2668521218,
+            "text": " of training data"
+          },
+          {
+            "index": 109,
+            "elapsed_ms": 6773.527310229838,
+            "text": " produced *"
+          },
+          {
+            "index": 110,
+            "elapsed_ms": 6830.503181088716,
+            "text": "emergent capabilities"
+          },
+          {
+            "index": 111,
+            "elapsed_ms": 6875.161834992468,
+            "text": "* \u2014"
+          },
+          {
+            "index": 112,
+            "elapsed_ms": 6934.169078245759,
+            "text": " abilities that were"
+          },
+          {
+            "index": 113,
+            "elapsed_ms": 6991.049675270915,
+            "text": " not explicitly"
+          },
+          {
+            "index": 114,
+            "elapsed_ms": 7049.207865260541,
+            "text": " programmed or"
+          },
+          {
+            "index": 115,
+            "elapsed_ms": 7106.254335027188,
+            "text": " directly optimized"
+          },
+          {
+            "index": 116,
+            "elapsed_ms": 7162.61221608147,
+            "text": " for."
+          },
+          {
+            "index": 117,
+            "elapsed_ms": 7223.159098997712,
+            "text": " The"
+          },
+          {
+            "index": 118,
+            "elapsed_ms": 7277.321916073561,
+            "text": " three"
+          },
+          {
+            "index": 119,
+            "elapsed_ms": 7336.929733864963,
+            "text": " examples the"
+          },
+          {
+            "index": 120,
+            "elapsed_ms": 7396.28176484257,
+            "text": " author highlights"
+          },
+          {
+            "index": 121,
+            "elapsed_ms": 7444.425691850483,
+            "text": " are in"
+          },
+          {
+            "index": 122,
+            "elapsed_ms": 7491.039633285254,
+            "text": "-context learning"
+          },
+          {
+            "index": 123,
+            "elapsed_ms": 7541.573835071176,
+            "text": " (perform"
+          },
+          {
+            "index": 124,
+            "elapsed_ms": 7590.096816886216,
+            "text": "ing new"
+          },
+          {
+            "index": 125,
+            "elapsed_ms": 7643.872152082622,
+            "text": " tasks from prompts"
+          },
+          {
+            "index": 126,
+            "elapsed_ms": 7692.158402875066,
+            "text": " alone"
+          },
+          {
+            "index": 127,
+            "elapsed_ms": 7743.084535002708,
+            "text": "), chain-of"
+          },
+          {
+            "index": 128,
+            "elapsed_ms": 7798.408191185445,
+            "text": "-thought reasoning ("
+          },
+          {
+            "index": 129,
+            "elapsed_ms": 7843.675264157355,
+            "text": "gener"
+          },
+          {
+            "index": 130,
+            "elapsed_ms": 7890.149672981352,
+            "text": "ating intermediate"
+          },
+          {
+            "index": 131,
+            "elapsed_ms": 7943.2449522428215,
+            "text": " steps"
+          },
+          {
+            "index": 132,
+            "elapsed_ms": 7989.103152882308,
+            "text": " before an"
+          },
+          {
+            "index": 133,
+            "elapsed_ms": 8040.1448318734765,
+            "text": " answer), and tool"
+          },
+          {
+            "index": 134,
+            "elapsed_ms": 8095.044696237892,
+            "text": " use."
+          },
+          {
+            "index": 135,
+            "elapsed_ms": 8148.089334834367,
+            "text": " Having"
+          },
+          {
+            "index": 136,
+            "elapsed_ms": 8188.124796841294,
+            "text": " identified"
+          },
+          {
+            "index": 137,
+            "elapsed_ms": 8239.278604276478,
+            "text": " these capabilities, the"
+          },
+          {
+            "index": 138,
+            "elapsed_ms": 8289.217445999384,
+            "text": " field moved"
+          },
+          {
+            "index": 139,
+            "elapsed_ms": 8499.109306838363,
+            "text": " from academic curiosity"
+          },
+          {
+            "index": 140,
+            "elapsed_ms": 8687.239599879831,
+            "text": " to deployment"
+          },
+          {
+            "index": 141,
+            "elapsed_ms": 8755.14878705144,
+            "text": ", and"
+          },
+          {
+            "index": 142,
+            "elapsed_ms": 8809.256887994707,
+            "text": " the article"
+          },
+          {
+            "index": 143,
+            "elapsed_ms": 8864.241293165833,
+            "text": " notes that LLM"
+          },
+          {
+            "index": 144,
+            "elapsed_ms": 8917.246382217854,
+            "text": "s are now embedded"
+          },
+          {
+            "index": 145,
+            "elapsed_ms": 8971.993221901357,
+            "text": " in search"
+          },
+          {
+            "index": 146,
+            "elapsed_ms": 9030.181971844286,
+            "text": " engines, coding"
+          },
+          {
+            "index": 147,
+            "elapsed_ms": 9085.248936899006,
+            "text": " assistants, and"
+          },
+          {
+            "index": 148,
+            "elapsed_ms": 9141.484769061208,
+            "text": " conversational agents"
+          },
+          {
+            "index": 149,
+            "elapsed_ms": 9198.420663829893,
+            "text": " \u2014"
+          },
+          {
+            "index": 150,
+            "elapsed_ms": 9251.883324235678,
+            "text": " three"
+          },
+          {
+            "index": 151,
+            "elapsed_ms": 9305.065908003598,
+            "text": " application"
+          },
+          {
+            "index": 152,
+            "elapsed_ms": 9360.163677949458,
+            "text": " domains that"
+          },
+          {
+            "index": 153,
+            "elapsed_ms": 9414.182065986097,
+            "text": " represent"
+          },
+          {
+            "index": 154,
+            "elapsed_ms": 9469.85795814544,
+            "text": " retrieval"
+          },
+          {
+            "index": 155,
+            "elapsed_ms": 9528.675047215074,
+            "text": ", software"
+          },
+          {
+            "index": 156,
+            "elapsed_ms": 9578.191033098847,
+            "text": " development"
+          },
+          {
+            "index": 157,
+            "elapsed_ms": 9635.740234982222,
+            "text": ", and general"
+          },
+          {
+            "index": 158,
+            "elapsed_ms": 9691.88180193305,
+            "text": "-purpose interaction"
+          },
+          {
+            "index": 159,
+            "elapsed_ms": 9747.184357140213,
+            "text": " respectively.\n\n**"
+          },
+          {
+            "index": 160,
+            "elapsed_ms": 9802.531984169036,
+            "text": "Key technical contributions.**"
+          },
+          {
+            "index": 161,
+            "elapsed_ms": 9858.054969925433,
+            "text": " The second"
+          },
+          {
+            "index": 162,
+            "elapsed_ms": 9910.470953211188,
+            "text": " paragraph"
+          },
+          {
+            "index": 163,
+            "elapsed_ms": 9965.18237190321,
+            "text": " identifies"
+          },
+          {
+            "index": 164,
+            "elapsed_ms": 10022.662651259452,
+            "text": " four distinct"
+          },
+          {
+            "index": 165,
+            "elapsed_ms": 10079.82614915818,
+            "text": " advances"
+          },
+          {
+            "index": 166,
+            "elapsed_ms": 10129.501984920353,
+            "text": " that the"
+          },
+          {
+            "index": 167,
+            "elapsed_ms": 10184.188148006797,
+            "text": " author treats as"
+          },
+          {
+            "index": 168,
+            "elapsed_ms": 10237.159091979265,
+            "text": " the pillars of modern"
+          },
+          {
+            "index": 169,
+            "elapsed_ms": 10293.761840090156,
+            "text": " LLM development"
+          },
+          {
+            "index": 170,
+            "elapsed_ms": 10347.250991035253,
+            "text": ". First"
+          },
+          {
+            "index": 171,
+            "elapsed_ms": 10405.188234057277,
+            "text": ", attention mechanisms,"
+          },
+          {
+            "index": 172,
+            "elapsed_ms": 10459.456759970635,
+            "text": " which underpin"
+          },
+          {
+            "index": 173,
+            "elapsed_ms": 10512.15875102207,
+            "text": " the transformer's"
+          },
+          {
+            "index": 174,
+            "elapsed_ms": 10567.17651616782,
+            "text": " ability to weigh"
+          },
+          {
+            "index": 175,
+            "elapsed_ms": 10621.243916917592,
+            "text": " relationships"
+          },
+          {
+            "index": 176,
+            "elapsed_ms": 10691.998364869505,
+            "text": " across a"
+          },
+          {
+            "index": 177,
+            "elapsed_ms": 10733.166729100049,
+            "text": " sequence. Second,"
+          },
+          {
+            "index": 178,
+            "elapsed_ms": 10787.161000072956,
+            "text": " pre-training on"
+          },
+          {
+            "index": 179,
+            "elapsed_ms": 10844.917078968138,
+            "text": " vast unlabeled corpor"
+          },
+          {
+            "index": 180,
+            "elapsed_ms": 10898.480005096644,
+            "text": "a,"
+          },
+          {
+            "index": 181,
+            "elapsed_ms": 10954.888000153005,
+            "text": " which allows"
+          },
+          {
+            "index": 182,
+            "elapsed_ms": 11006.198592018336,
+            "text": " models to"
+          },
+          {
+            "index": 183,
+            "elapsed_ms": 11061.26277288422,
+            "text": " acquire broad"
+          },
+          {
+            "index": 184,
+            "elapsed_ms": 11117.130272090435,
+            "text": " linguistic and factual"
+          },
+          {
+            "index": 185,
+            "elapsed_ms": 11173.240032978356,
+            "text": " competence"
+          },
+          {
+            "index": 186,
+            "elapsed_ms": 11228.119723964483,
+            "text": " without"
+          },
+          {
+            "index": 187,
+            "elapsed_ms": 11279.229898937047,
+            "text": " costly"
+          },
+          {
+            "index": 188,
+            "elapsed_ms": 11334.37130227685,
+            "text": " per"
+          },
+          {
+            "index": 189,
+            "elapsed_ms": 11389.218081254512,
+            "text": "-task annotation"
+          },
+          {
+            "index": 190,
+            "elapsed_ms": 11458.736951928586,
+            "text": ". Third, alignment"
+          },
+          {
+            "index": 191,
+            "elapsed_ms": 11498.131684958935,
+            "text": " via"
+          },
+          {
+            "index": 192,
+            "elapsed_ms": 11553.185059223324,
+            "text": " reinforcement learning from human"
+          },
+          {
+            "index": 193,
+            "elapsed_ms": 11610.609693918377,
+            "text": " feedback ("
+          },
+          {
+            "index": 194,
+            "elapsed_ms": 11671.605939045548,
+            "text": "RLHF),"
+          },
+          {
+            "index": 195,
+            "elapsed_ms": 11724.27760483697,
+            "text": " which ste"
+          },
+          {
+            "index": 196,
+            "elapsed_ms": 11782.557952217758,
+            "text": "ers raw"
+          },
+          {
+            "index": 197,
+            "elapsed_ms": 11833.254107274115,
+            "text": " base"
+          },
+          {
+            "index": 198,
+            "elapsed_ms": 11887.365266215056,
+            "text": " models toward outputs"
+          },
+          {
+            "index": 199,
+            "elapsed_ms": 11941.213930025697,
+            "text": " that are useful"
+          },
+          {
+            "index": 200,
+            "elapsed_ms": 11995.53970200941,
+            "text": " and in"
+          },
+          {
+            "index": 201,
+            "elapsed_ms": 12114.08150009811,
+            "text": " line with human"
+          },
+          {
+            "index": 202,
+            "elapsed_ms": 12114.450389984995,
+            "text": " preferences"
+          },
+          {
+            "index": 203,
+            "elapsed_ms": 12162.740455940366,
+            "text": ". Fourth, mixture"
+          },
+          {
+            "index": 204,
+            "elapsed_ms": 12228.554202243686,
+            "text": "-of-exp"
+          },
+          {
+            "index": 205,
+            "elapsed_ms": 12274.616313166916,
+            "text": "erts ("
+          },
+          {
+            "index": 206,
+            "elapsed_ms": 12332.367585971951,
+            "text": "MoE)"
+          },
+          {
+            "index": 207,
+            "elapsed_ms": 12386.218153871596,
+            "text": " architectures,"
+          },
+          {
+            "index": 208,
+            "elapsed_ms": 12440.287474077195,
+            "text": " described"
+          },
+          {
+            "index": 209,
+            "elapsed_ms": 12495.101606007665,
+            "text": " as dec"
+          },
+          {
+            "index": 210,
+            "elapsed_ms": 12550.430819857866,
+            "text": "oupling"
+          },
+          {
+            "index": 211,
+            "elapsed_ms": 12611.989059019834,
+            "text": " total"
+          },
+          {
+            "index": 212,
+            "elapsed_ms": 12661.609675269574,
+            "text": " parameter count from active"
+          },
+          {
+            "index": 213,
+            "elapsed_ms": 12715.74437012896,
+            "text": " computation \u2014"
+          },
+          {
+            "index": 214,
+            "elapsed_ms": 12777.953767217696,
+            "text": " that"
+          },
+          {
+            "index": 215,
+            "elapsed_ms": 12825.131387915462,
+            "text": " is,"
+          },
+          {
+            "index": 216,
+            "elapsed_ms": 12878.145722206682,
+            "text": " models"
+          },
+          {
+            "index": 217,
+            "elapsed_ms": 12932.146740145981,
+            "text": " can grow in"
+          },
+          {
+            "index": 218,
+            "elapsed_ms": 12985.636570025235,
+            "text": " stored"
+          },
+          {
+            "index": 219,
+            "elapsed_ms": 13040.393344126642,
+            "text": " capacity"
+          },
+          {
+            "index": 220,
+            "elapsed_ms": 13093.305657152086,
+            "text": " without"
+          },
+          {
+            "index": 221,
+            "elapsed_ms": 13151.27305407077,
+            "text": " proportionally increasing"
+          },
+          {
+            "index": 222,
+            "elapsed_ms": 13206.1826470308,
+            "text": " the work"
+          },
+          {
+            "index": 223,
+            "elapsed_ms": 13260.585864074528,
+            "text": " performed per token."
+          },
+          {
+            "index": 224,
+            "elapsed_ms": 13315.431681927294,
+            "text": " The author credits"
+          },
+          {
+            "index": 225,
+            "elapsed_ms": 13370.176638942212,
+            "text": " these"
+          },
+          {
+            "index": 226,
+            "elapsed_ms": 13424.669533967972,
+            "text": " advances"
+          },
+          {
+            "index": 227,
+            "elapsed_ms": 13478.092193137854,
+            "text": " with measurable"
+          },
+          {
+            "index": 228,
+            "elapsed_ms": 13535.555155947804,
+            "text": " gains"
+          },
+          {
+            "index": 229,
+            "elapsed_ms": 13589.078789111227,
+            "text": " in fluency,"
+          },
+          {
+            "index": 230,
+            "elapsed_ms": 13648.065159097314,
+            "text": " factual recall, and"
+          },
+          {
+            "index": 231,
+            "elapsed_ms": 13702.821372076869,
+            "text": " instruction following, while"
+          },
+          {
+            "index": 232,
+            "elapsed_ms": 13758.669895119965,
+            "text": " candid"
+          }
+        ],
+        "tool_calls": [],
+        "tool_latency_ms": null,
+        "prompt_tokens": null,
+        "finish_reason": "length"
+      },
+      {
+        "output_tokens": 225,
+        "ttft_ms": 217.40505192428827,
+        "total_ms": 12523.368366062641,
+        "token_timestamps": [
+          {
+            "index": 0,
+            "elapsed_ms": 217.75319380685687,
+            "text": "The"
+          },
+          {
+            "index": 1,
+            "elapsed_ms": 275.29304288327694,
+            "text": " user wants"
+          },
+          {
+            "index": 2,
+            "elapsed_ms": 328.85398576036096,
+            "text": " a detailed"
+          },
+          {
+            "index": 3,
+            "elapsed_ms": 385.2047389373183,
+            "text": " five-paragraph summary"
+          },
+          {
+            "index": 4,
+            "elapsed_ms": 441.0952948965132,
+            "text": " covering background"
+          },
+          {
+            "index": 5,
+            "elapsed_ms": 495.8836189471185,
+            "text": ", key technical contributions"
+          },
+          {
+            "index": 6,
+            "elapsed_ms": 552.0613640546799,
+            "text": ", experimental results,"
+          },
+          {
+            "index": 7,
+            "elapsed_ms": 608.0463649705052,
+            "text": " limitations, and future"
+          },
+          {
+            "index": 8,
+            "elapsed_ms": 664.428629912436,
+            "text": " directions. The"
+          },
+          {
+            "index": 9,
+            "elapsed_ms": 716.1492500454187,
+            "text": " article is short"
+          },
+          {
+            "index": 10,
+            "elapsed_ms": 775.7695219479501,
+            "text": ","
+          },
+          {
+            "index": 11,
+            "elapsed_ms": 819.9648899026215,
+            "text": " so I should"
+          },
+          {
+            "index": 12,
+            "elapsed_ms": 875.0309757888317,
+            "text": " summarize faithfully"
+          },
+          {
+            "index": 13,
+            "elapsed_ms": 928.0451540835202,
+            "text": " without"
+          },
+          {
+            "index": 14,
+            "elapsed_ms": 990.2012799866498,
+            "text": " adding"
+          },
+          {
+            "index": 15,
+            "elapsed_ms": 1034.0073271654546,
+            "text": " much outside"
+          },
+          {
+            "index": 16,
+            "elapsed_ms": 1089.687863830477,
+            "text": " info"
+          },
+          {
+            "index": 17,
+            "elapsed_ms": 1144.0107389353216,
+            "text": ". Let"
+          },
+          {
+            "index": 18,
+            "elapsed_ms": 1200.085423886776,
+            "text": " me write five"
+          },
+          {
+            "index": 19,
+            "elapsed_ms": 1250.8946219459176,
+            "text": " paragraphs,"
+          },
+          {
+            "index": 20,
+            "elapsed_ms": 1308.496829122305,
+            "text": " one per requested"
+          },
+          {
+            "index": 21,
+            "elapsed_ms": 1358.9924569241703,
+            "text": " aspect, detailed"
+          },
+          {
+            "index": 22,
+            "elapsed_ms": 1413.0085720680654,
+            "text": " but grounded"
+          },
+          {
+            "index": 23,
+            "elapsed_ms": 1469.039629213512,
+            "text": " in the text"
+          },
+          {
+            "index": 24,
+            "elapsed_ms": 1523.971966933459,
+            "text": ".\n\nI should"
+          },
+          {
+            "index": 25,
+            "elapsed_ms": 1578.0505081638694,
+            "text": " be careful not"
+          },
+          {
+            "index": 26,
+            "elapsed_ms": 1631.7162681370974,
+            "text": " to fabric"
+          },
+          {
+            "index": 27,
+            "elapsed_ms": 1684.3633740209043,
+            "text": "ate specifics"
+          },
+          {
+            "index": 28,
+            "elapsed_ms": 1739.0117701143026,
+            "text": " ("
+          },
+          {
+            "index": 29,
+            "elapsed_ms": 1796.2110470980406,
+            "text": "no"
+          },
+          {
+            "index": 30,
+            "elapsed_ms": 1851.0162001475692,
+            "text": " numbers in"
+          },
+          {
+            "index": 31,
+            "elapsed_ms": 1905.911082867533,
+            "text": " the article"
+          },
+          {
+            "index": 32,
+            "elapsed_ms": 1960.392631124705,
+            "text": ")."
+          },
+          {
+            "index": 33,
+            "elapsed_ms": 2013.5361859574914,
+            "text": " Keep"
+          },
+          {
+            "index": 34,
+            "elapsed_ms": 2066.97478890419,
+            "text": " it faithful"
+          },
+          {
+            "index": 35,
+            "elapsed_ms": 2120.006810873747,
+            "text": "**Summary."
+          },
+          {
+            "index": 36,
+            "elapsed_ms": 2175.081431865692,
+            "text": "**\n\n**Background"
+          },
+          {
+            "index": 37,
+            "elapsed_ms": 2230.9385328553617,
+            "text": ".** The article"
+          },
+          {
+            "index": 38,
+            "elapsed_ms": 2283.9010381139815,
+            "text": " frames"
+          },
+          {
+            "index": 39,
+            "elapsed_ms": 2346.3174318894744,
+            "text": " the recent"
+          },
+          {
+            "index": 40,
+            "elapsed_ms": 2393.061552196741,
+            "text": " transformation"
+          },
+          {
+            "index": 41,
+            "elapsed_ms": 2448.032661806792,
+            "text": " of natural"
+          },
+          {
+            "index": 42,
+            "elapsed_ms": 2504.1908100247383,
+            "text": " language processing as"
+          },
+          {
+            "index": 43,
+            "elapsed_ms": 2557.628532871604,
+            "text": " a"
+          },
+          {
+            "index": 44,
+            "elapsed_ms": 2611.8517271243036,
+            "text": " consequence"
+          },
+          {
+            "index": 45,
+            "elapsed_ms": 2663.0322048440576,
+            "text": " of large"
+          },
+          {
+            "index": 46,
+            "elapsed_ms": 2717.8498967550695,
+            "text": " language models built"
+          },
+          {
+            "index": 47,
+            "elapsed_ms": 2771.9547818414867,
+            "text": " on transformer"
+          },
+          {
+            "index": 48,
+            "elapsed_ms": 2828.1216379255056,
+            "text": " architectures and guided"
+          },
+          {
+            "index": 49,
+            "elapsed_ms": 2883.233461994678,
+            "text": " by scaling"
+          },
+          {
+            "index": 50,
+            "elapsed_ms": 2939.6099359728396,
+            "text": " laws. The central"
+          },
+          {
+            "index": 51,
+            "elapsed_ms": 2993.188904132694,
+            "text": " empirical observation"
+          },
+          {
+            "index": 52,
+            "elapsed_ms": 3047.942868899554,
+            "text": " is that increasing"
+          },
+          {
+            "index": 53,
+            "elapsed_ms": 3105.1612868905067,
+            "text": " both model"
+          },
+          {
+            "index": 54,
+            "elapsed_ms": 3157.568932045251,
+            "text": " size and training"
+          },
+          {
+            "index": 55,
+            "elapsed_ms": 3212.9212128929794,
+            "text": " data volume produces"
+          },
+          {
+            "index": 56,
+            "elapsed_ms": 3266.9983827508986,
+            "text": " *"
+          },
+          {
+            "index": 57,
+            "elapsed_ms": 3323.852524161339,
+            "text": "emergent capabilities"
+          },
+          {
+            "index": 58,
+            "elapsed_ms": 3377.9698070138693,
+            "text": "*\u2014abilities"
+          },
+          {
+            "index": 59,
+            "elapsed_ms": 3434.0765131637454,
+            "text": " that were"
+          },
+          {
+            "index": 60,
+            "elapsed_ms": 3489.5462128333747,
+            "text": " not explicitly"
+          },
+          {
+            "index": 61,
+            "elapsed_ms": 3545.2608638443053,
+            "text": " programmed or"
+          },
+          {
+            "index": 62,
+            "elapsed_ms": 3599.9936158768833,
+            "text": " directly"
+          },
+          {
+            "index": 63,
+            "elapsed_ms": 3658.273410052061,
+            "text": " targeted"
+          },
+          {
+            "index": 64,
+            "elapsed_ms": 3711.071435827762,
+            "text": " during"
+          },
+          {
+            "index": 65,
+            "elapsed_ms": 3768.3896711096168,
+            "text": " training."
+          },
+          {
+            "index": 66,
+            "elapsed_ms": 3822.9967239312828,
+            "text": " The"
+          },
+          {
+            "index": 67,
+            "elapsed_ms": 3881.948112975806,
+            "text": " author"
+          },
+          {
+            "index": 68,
+            "elapsed_ms": 3937.9543480463326,
+            "text": " names"
+          },
+          {
+            "index": 69,
+            "elapsed_ms": 3992.076308000833,
+            "text": " three such"
+          },
+          {
+            "index": 70,
+            "elapsed_ms": 4047.904302831739,
+            "text": " capabilities: in-context"
+          },
+          {
+            "index": 71,
+            "elapsed_ms": 4103.037680964917,
+            "text": " learning, chain"
+          },
+          {
+            "index": 72,
+            "elapsed_ms": 4161.192630883306,
+            "text": "-of-thought"
+          },
+          {
+            "index": 73,
+            "elapsed_ms": 4215.001426171511,
+            "text": " reasoning, and tool"
+          },
+          {
+            "index": 74,
+            "elapsed_ms": 4269.978753756732,
+            "text": " use. This"
+          },
+          {
+            "index": 75,
+            "elapsed_ms": 4322.8438990190625,
+            "text": " progression"
+          },
+          {
+            "index": 76,
+            "elapsed_ms": 4378.118054941297,
+            "text": " has"
+          },
+          {
+            "index": 77,
+            "elapsed_ms": 4433.60734404996,
+            "text": " moved large"
+          },
+          {
+            "index": 78,
+            "elapsed_ms": 4489.898543804884,
+            "text": " language models out"
+          },
+          {
+            "index": 79,
+            "elapsed_ms": 4540.879859123379,
+            "text": " of purely"
+          },
+          {
+            "index": 80,
+            "elapsed_ms": 4595.630500931293,
+            "text": " research"
+          },
+          {
+            "index": 81,
+            "elapsed_ms": 4652.260723058134,
+            "text": " settings and into"
+          },
+          {
+            "index": 82,
+            "elapsed_ms": 4707.028897013515,
+            "text": " widely"
+          },
+          {
+            "index": 83,
+            "elapsed_ms": 4760.791862849146,
+            "text": " deployed products"
+          },
+          {
+            "index": 84,
+            "elapsed_ms": 4816.5500410832465,
+            "text": ", specifically"
+          },
+          {
+            "index": 85,
+            "elapsed_ms": 4870.26834487915,
+            "text": " search engines, coding"
+          },
+          {
+            "index": 86,
+            "elapsed_ms": 4924.826841801405,
+            "text": " assistants, and"
+          },
+          {
+            "index": 87,
+            "elapsed_ms": 4981.372248847038,
+            "text": " conversational agents"
+          },
+          {
+            "index": 88,
+            "elapsed_ms": 5036.851787008345,
+            "text": ". The framing"
+          },
+          {
+            "index": 89,
+            "elapsed_ms": 5090.942603070289,
+            "text": " implies"
+          },
+          {
+            "index": 90,
+            "elapsed_ms": 5147.260302212089,
+            "text": " that scale"
+          },
+          {
+            "index": 91,
+            "elapsed_ms": 5202.3122841492295,
+            "text": ","
+          },
+          {
+            "index": 92,
+            "elapsed_ms": 5254.066404886544,
+            "text": " rather than hand"
+          },
+          {
+            "index": 93,
+            "elapsed_ms": 5308.169710915536,
+            "text": "-engine"
+          },
+          {
+            "index": 94,
+            "elapsed_ms": 5359.986902214587,
+            "text": "ered task"
+          },
+          {
+            "index": 95,
+            "elapsed_ms": 5413.047594949603,
+            "text": "-specific"
+          },
+          {
+            "index": 96,
+            "elapsed_ms": 5469.159897882491,
+            "text": " systems"
+          },
+          {
+            "index": 97,
+            "elapsed_ms": 5528.686365112662,
+            "text": ", has"
+          },
+          {
+            "index": 98,
+            "elapsed_ms": 5583.727119024843,
+            "text": " been the primary"
+          },
+          {
+            "index": 99,
+            "elapsed_ms": 5631.60328194499,
+            "text": " driver of both"
+          },
+          {
+            "index": 100,
+            "elapsed_ms": 5686.077613849193,
+            "text": " capability"
+          },
+          {
+            "index": 101,
+            "elapsed_ms": 5737.236888147891,
+            "text": " gains"
+          },
+          {
+            "index": 102,
+            "elapsed_ms": 5792.143343947828,
+            "text": " and commercial"
+          },
+          {
+            "index": 103,
+            "elapsed_ms": 5850.500444881618,
+            "text": " adoption.\n\n**"
+          },
+          {
+            "index": 104,
+            "elapsed_ms": 5914.957548957318,
+            "text": "Key technical contributions.**"
+          },
+          {
+            "index": 105,
+            "elapsed_ms": 5962.516027968377,
+            "text": " Four"
+          },
+          {
+            "index": 106,
+            "elapsed_ms": 6017.650160938501,
+            "text": " advances"
+          },
+          {
+            "index": 107,
+            "elapsed_ms": 6078.685759101063,
+            "text": " are identified as the"
+          },
+          {
+            "index": 108,
+            "elapsed_ms": 6134.760148823261,
+            "text": " principal"
+          },
+          {
+            "index": 109,
+            "elapsed_ms": 6178.3432848751545,
+            "text": " technical drivers"
+          },
+          {
+            "index": 110,
+            "elapsed_ms": 6238.685459829867,
+            "text": ". First"
+          },
+          {
+            "index": 111,
+            "elapsed_ms": 6289.560912176967,
+            "text": ", attention mechanisms form"
+          },
+          {
+            "index": 112,
+            "elapsed_ms": 6341.524725779891,
+            "text": " the architectural"
+          },
+          {
+            "index": 113,
+            "elapsed_ms": 6399.250612128526,
+            "text": " foundation of the transformer"
+          },
+          {
+            "index": 114,
+            "elapsed_ms": 6462.057583965361,
+            "text": "."
+          },
+          {
+            "index": 115,
+            "elapsed_ms": 6506.92037679255,
+            "text": " Second, pre"
+          },
+          {
+            "index": 116,
+            "elapsed_ms": 6560.355537105352,
+            "text": "-training on vast"
+          },
+          {
+            "index": 117,
+            "elapsed_ms": 6621.956467162818,
+            "text": " unlabeled corpor"
+          },
+          {
+            "index": 118,
+            "elapsed_ms": 6676.313096191734,
+            "text": "a allows"
+          },
+          {
+            "index": 119,
+            "elapsed_ms": 6724.3060087785125,
+            "text": " models to"
+          },
+          {
+            "index": 120,
+            "elapsed_ms": 6780.733457766473,
+            "text": " acquire broad"
+          },
+          {
+            "index": 121,
+            "elapsed_ms": 6836.31944283843,
+            "text": " linguistic and factual"
+          },
+          {
+            "index": 122,
+            "elapsed_ms": 6892.7855817601085,
+            "text": " competence"
+          },
+          {
+            "index": 123,
+            "elapsed_ms": 6945.960930082947,
+            "text": " without"
+          },
+          {
+            "index": 124,
+            "elapsed_ms": 7008.261835202575,
+            "text": " per"
+          },
+          {
+            "index": 125,
+            "elapsed_ms": 7053.429985884577,
+            "text": "-example"
+          },
+          {
+            "index": 126,
+            "elapsed_ms": 7109.6678278408945,
+            "text": " supervision"
+          },
+          {
+            "index": 127,
+            "elapsed_ms": 7169.022662099451,
+            "text": ". Third, alignment"
+          },
+          {
+            "index": 128,
+            "elapsed_ms": 7218.676005024463,
+            "text": " via"
+          },
+          {
+            "index": 129,
+            "elapsed_ms": 7273.692172020674,
+            "text": " reinforcement learning from human"
+          },
+          {
+            "index": 130,
+            "elapsed_ms": 7329.528526868671,
+            "text": " feedback shapes"
+          },
+          {
+            "index": 131,
+            "elapsed_ms": 7394.101432990283,
+            "text": " model"
+          },
+          {
+            "index": 132,
+            "elapsed_ms": 7445.134650915861,
+            "text": " behavior toward human"
+          },
+          {
+            "index": 133,
+            "elapsed_ms": 7498.171342071146,
+            "text": " preferences"
+          },
+          {
+            "index": 134,
+            "elapsed_ms": 7550.905160140246,
+            "text": " and instructions"
+          },
+          {
+            "index": 135,
+            "elapsed_ms": 7605.817819945514,
+            "text": ". Fourth, mixture"
+          },
+          {
+            "index": 136,
+            "elapsed_ms": 7661.3170970231295,
+            "text": "-of-exp"
+          },
+          {
+            "index": 137,
+            "elapsed_ms": 7717.8301038220525,
+            "text": "erts architectures dec"
+          },
+          {
+            "index": 138,
+            "elapsed_ms": 7772.13326189667,
+            "text": "ouple total"
+          },
+          {
+            "index": 139,
+            "elapsed_ms": 7828.396584838629,
+            "text": " parameter count from the"
+          },
+          {
+            "index": 140,
+            "elapsed_ms": 7883.813648950309,
+            "text": " computation"
+          },
+          {
+            "index": 141,
+            "elapsed_ms": 7939.233987126499,
+            "text": " actually used"
+          },
+          {
+            "index": 142,
+            "elapsed_ms": 8000.019920058548,
+            "text": " at"
+          },
+          {
+            "index": 143,
+            "elapsed_ms": 8050.219878088683,
+            "text": " inference time"
+          },
+          {
+            "index": 144,
+            "elapsed_ms": 8109.423358924687,
+            "text": ", offering"
+          },
+          {
+            "index": 145,
+            "elapsed_ms": 8161.219588946551,
+            "text": " a route to larger"
+          },
+          {
+            "index": 146,
+            "elapsed_ms": 8216.722413897514,
+            "text": " models without"
+          },
+          {
+            "index": 147,
+            "elapsed_ms": 8272.601537872106,
+            "text": " proportion"
+          },
+          {
+            "index": 148,
+            "elapsed_ms": 8325.377074070275,
+            "text": "ally larger"
+          },
+          {
+            "index": 149,
+            "elapsed_ms": 8381.023679859936,
+            "text": " per"
+          },
+          {
+            "index": 150,
+            "elapsed_ms": 8437.439253088087,
+            "text": "-token cost"
+          },
+          {
+            "index": 151,
+            "elapsed_ms": 8499.21114416793,
+            "text": ". The article"
+          },
+          {
+            "index": 152,
+            "elapsed_ms": 8557.121530175209,
+            "text": " credits these"
+          },
+          {
+            "index": 153,
+            "elapsed_ms": 8600.448192097247,
+            "text": " advances"
+          },
+          {
+            "index": 154,
+            "elapsed_ms": 8672.286992892623,
+            "text": " with measurable"
+          },
+          {
+            "index": 155,
+            "elapsed_ms": 8709.22867115587,
+            "text": " improvements in three areas"
+          },
+          {
+            "index": 156,
+            "elapsed_ms": 8764.955257996917,
+            "text": "\u2014fluency,"
+          },
+          {
+            "index": 157,
+            "elapsed_ms": 8824.403646867722,
+            "text": " factual recall, and"
+          },
+          {
+            "index": 158,
+            "elapsed_ms": 8879.223619122058,
+            "text": " instruction following\u2014"
+          },
+          {
+            "index": 159,
+            "elapsed_ms": 8932.522092945874,
+            "text": "while explicitly"
+          },
+          {
+            "index": 160,
+            "elapsed_ms": 8990.235967095941,
+            "text": " noting that they also"
+          },
+          {
+            "index": 161,
+            "elapsed_ms": 9043.558048084378,
+            "text": " raise concerns about"
+          },
+          {
+            "index": 162,
+            "elapsed_ms": 9107.116161845624,
+            "text": " compute cost and energy"
+          },
+          {
+            "index": 163,
+            "elapsed_ms": 9164.889461826533,
+            "text": " usage"
+          },
+          {
+            "index": 164,
+            "elapsed_ms": 9216.768202837557,
+            "text": "."
+          },
+          {
+            "index": 165,
+            "elapsed_ms": 9265.635619871318,
+            "text": " This"
+          },
+          {
+            "index": 166,
+            "elapsed_ms": 9323.549317196012,
+            "text": " dual framing"
+          },
+          {
+            "index": 167,
+            "elapsed_ms": 9382.983671035618,
+            "text": " is important"
+          },
+          {
+            "index": 168,
+            "elapsed_ms": 9427.93974513188,
+            "text": ": the same"
+          },
+          {
+            "index": 169,
+            "elapsed_ms": 9481.158188078552,
+            "text": " advances"
+          },
+          {
+            "index": 170,
+            "elapsed_ms": 9539.789598900825,
+            "text": " that improve"
+          },
+          {
+            "index": 171,
+            "elapsed_ms": 9589.98252497986,
+            "text": " quality"
+          },
+          {
+            "index": 172,
+            "elapsed_ms": 9646.577640902251,
+            "text": " are the"
+          },
+          {
+            "index": 173,
+            "elapsed_ms": 9708.442575763911,
+            "text": " source of the"
+          },
+          {
+            "index": 174,
+            "elapsed_ms": 9768.077170941979,
+            "text": " field"
+          },
+          {
+            "index": 175,
+            "elapsed_ms": 9816.482556052506,
+            "text": "'s principal sustainability"
+          },
+          {
+            "index": 176,
+            "elapsed_ms": 9875.115456990898,
+            "text": " problem"
+          },
+          {
+            "index": 177,
+            "elapsed_ms": 9934.82196284458,
+            "text": ".\n\n**Experimental"
+          },
+          {
+            "index": 178,
+            "elapsed_ms": 9986.027786973864,
+            "text": " results.** The"
+          },
+          {
+            "index": 179,
+            "elapsed_ms": 10039.145363960415,
+            "text": " reported evidence is"
+          },
+          {
+            "index": 180,
+            "elapsed_ms": 10094.542931765318,
+            "text": " largely qualitative and"
+          },
+          {
+            "index": 181,
+            "elapsed_ms": 10154.276443179697,
+            "text": " directional rather than quantitative"
+          },
+          {
+            "index": 182,
+            "elapsed_ms": 10204.82428278774,
+            "text": ","
+          },
+          {
+            "index": 183,
+            "elapsed_ms": 10309.315341059119,
+            "text": " since no specific"
+          },
+          {
+            "index": 184,
+            "elapsed_ms": 10352.500032167882,
+            "text": " benchmarks, metrics"
+          },
+          {
+            "index": 185,
+            "elapsed_ms": 10474.58444815129,
+            "text": ", or"
+          },
+          {
+            "index": 186,
+            "elapsed_ms": 10522.133907768875,
+            "text": " figures are"
+          },
+          {
+            "index": 187,
+            "elapsed_ms": 10549.968787934631,
+            "text": " given. The article"
+          },
+          {
+            "index": 188,
+            "elapsed_ms": 10591.56833216548,
+            "text": " states"
+          },
+          {
+            "index": 189,
+            "elapsed_ms": 10609.585252124816,
+            "text": " that scaling continues to"
+          },
+          {
+            "index": 190,
+            "elapsed_ms": 10647.00486883521,
+            "text": " yield"
+          },
+          {
+            "index": 191,
+            "elapsed_ms": 10698.926303070039,
+            "text": " improvements in perplex"
+          },
+          {
+            "index": 192,
+            "elapsed_ms": 10761.111158877611,
+            "text": "ity and downstream"
+          },
+          {
+            "index": 193,
+            "elapsed_ms": 10810.1349119097,
+            "text": " benchmark performance,"
+          },
+          {
+            "index": 194,
+            "elapsed_ms": 10863.74617414549,
+            "text": " but that"
+          },
+          {
+            "index": 195,
+            "elapsed_ms": 10921.01998301223,
+            "text": " these gains are diminishing"
+          },
+          {
+            "index": 196,
+            "elapsed_ms": 10996.35026883334,
+            "text": " on certain"
+          },
+          {
+            "index": 197,
+            "elapsed_ms": 11030.186552088708,
+            "text": " reasoning tasks\u2014a"
+          },
+          {
+            "index": 198,
+            "elapsed_ms": 11084.102906752378,
+            "text": " qualification"
+          },
+          {
+            "index": 199,
+            "elapsed_ms": 11138.027274981141,
+            "text": " that complic"
+          },
+          {
+            "index": 200,
+            "elapsed_ms": 11192.0624691993,
+            "text": "ates a"
+          },
+          {
+            "index": 201,
+            "elapsed_ms": 11246.073689777404,
+            "text": " simple \"b"
+          },
+          {
+            "index": 202,
+            "elapsed_ms": 11303.08870319277,
+            "text": "igger is"
+          },
+          {
+            "index": 203,
+            "elapsed_ms": 11357.261960860342,
+            "text": " better\" narrative"
+          },
+          {
+            "index": 204,
+            "elapsed_ms": 11413.007400929928,
+            "text": ". The most"
+          },
+          {
+            "index": 205,
+            "elapsed_ms": 11470.398160163313,
+            "text": " consequential finding is that"
+          },
+          {
+            "index": 206,
+            "elapsed_ms": 11524.412748869509,
+            "text": " smaller models"
+          },
+          {
+            "index": 207,
+            "elapsed_ms": 11580.083682201803,
+            "text": ","
+          },
+          {
+            "index": 208,
+            "elapsed_ms": 11635.364785790443,
+            "text": " when trained longer or"
+          },
+          {
+            "index": 209,
+            "elapsed_ms": 11690.449973102659,
+            "text": " on higher"
+          },
+          {
+            "index": 210,
+            "elapsed_ms": 11745.091455057263,
+            "text": "-quality data,"
+          },
+          {
+            "index": 211,
+            "elapsed_ms": 11803.075855132192,
+            "text": " can rival their"
+          },
+          {
+            "index": 212,
+            "elapsed_ms": 11862.167176790535,
+            "text": " larger predecessors."
+          },
+          {
+            "index": 213,
+            "elapsed_ms": 11920.591013971716,
+            "text": " This result"
+          },
+          {
+            "index": 214,
+            "elapsed_ms": 11979.0467931889,
+            "text": " shifts"
+          },
+          {
+            "index": 215,
+            "elapsed_ms": 12029.267204925418,
+            "text": " the emphasis from"
+          },
+          {
+            "index": 216,
+            "elapsed_ms": 12086.024045944214,
+            "text": " raw parameter"
+          },
+          {
+            "index": 217,
+            "elapsed_ms": 12140.439465176314,
+            "text": " count toward"
+          },
+          {
+            "index": 218,
+            "elapsed_ms": 12196.942549198866,
+            "text": " data curation and"
+          },
+          {
+            "index": 219,
+            "elapsed_ms": 12250.029572751373,
+            "text": " training efficiency"
+          },
+          {
+            "index": 220,
+            "elapsed_ms": 12303.986366838217,
+            "text": ", suggesting"
+          },
+          {
+            "index": 221,
+            "elapsed_ms": 12358.167781028897,
+            "text": " that the field's"
+          },
+          {
+            "index": 222,
+            "elapsed_ms": 12412.058113142848,
+            "text": " binding"
+          },
+          {
+            "index": 223,
+            "elapsed_ms": 12466.959150042385,
+            "text": " constraint"
+          },
+          {
+            "index": 224,
+            "elapsed_ms": 12523.215231020004,
+            "text": " is"
+          }
+        ],
+        "tool_calls": [],
+        "tool_latency_ms": null,
+        "prompt_tokens": null,
+        "finish_reason": "length"
+      },
+      {
+        "output_tokens": 214,
+        "ttft_ms": 230.71047384291887,
+        "total_ms": 11927.037062123418,
+        "token_timestamps": [
+          {
+            "index": 0,
+            "elapsed_ms": 230.82991689443588,
+            "text": "The"
+          },
+          {
+            "index": 1,
+            "elapsed_ms": 290.6776061281562,
+            "text": " user wants"
+          },
+          {
+            "index": 2,
+            "elapsed_ms": 354.373169131577,
+            "text": " a detailed"
+          },
+          {
+            "index": 3,
+            "elapsed_ms": 400.497741997242,
+            "text": " five-paragraph summary"
+          },
+          {
+            "index": 4,
+            "elapsed_ms": 457.58936321362853,
+            "text": " covering background, key"
+          },
+          {
+            "index": 5,
+            "elapsed_ms": 515.5342719517648,
+            "text": " technical contributions, experimental"
+          },
+          {
+            "index": 6,
+            "elapsed_ms": 569.628672208637,
+            "text": " results, limitations"
+          },
+          {
+            "index": 7,
+            "elapsed_ms": 627.2107837721705,
+            "text": ", and future"
+          },
+          {
+            "index": 8,
+            "elapsed_ms": 681.1114861629903,
+            "text": " directions. The article"
+          },
+          {
+            "index": 9,
+            "elapsed_ms": 736.4615998230875,
+            "text": " is short"
+          },
+          {
+            "index": 10,
+            "elapsed_ms": 787.7385099418461,
+            "text": " and generic"
+          },
+          {
+            "index": 11,
+            "elapsed_ms": 842.6748439669609,
+            "text": ". I should produce"
+          },
+          {
+            "index": 12,
+            "elapsed_ms": 901.786969974637,
+            "text": " five"
+          },
+          {
+            "index": 13,
+            "elapsed_ms": 952.7835990302265,
+            "text": " paragraphs,"
+          },
+          {
+            "index": 14,
+            "elapsed_ms": 1006.5642208792269,
+            "text": " one for"
+          },
+          {
+            "index": 15,
+            "elapsed_ms": 1061.5995810367167,
+            "text": " each requested"
+          },
+          {
+            "index": 16,
+            "elapsed_ms": 1115.8569869585335,
+            "text": " aspect, drawing"
+          },
+          {
+            "index": 17,
+            "elapsed_ms": 1174.3294610641897,
+            "text": " on the article content"
+          },
+          {
+            "index": 18,
+            "elapsed_ms": 1224.5085621252656,
+            "text": ". I should be"
+          },
+          {
+            "index": 19,
+            "elapsed_ms": 1279.7661209478974,
+            "text": " careful not"
+          },
+          {
+            "index": 20,
+            "elapsed_ms": 1338.829344138503,
+            "text": " to fabric"
+          },
+          {
+            "index": 21,
+            "elapsed_ms": 1395.597220864147,
+            "text": "ate specifics"
+          },
+          {
+            "index": 22,
+            "elapsed_ms": 1510.6028029695153,
+            "text": " beyond the"
+          },
+          {
+            "index": 23,
+            "elapsed_ms": 1510.7476538978517,
+            "text": " article \u2014 but \""
+          },
+          {
+            "index": 24,
+            "elapsed_ms": 1562.2669849544764,
+            "text": "detailed\""
+          },
+          {
+            "index": 25,
+            "elapsed_ms": 1614.5177390426397,
+            "text": " means"
+          },
+          {
+            "index": 26,
+            "elapsed_ms": 1669.8879348114133,
+            "text": " I should"
+          },
+          {
+            "index": 27,
+            "elapsed_ms": 1723.2313491404057,
+            "text": " elaborate reasonably"
+          },
+          {
+            "index": 28,
+            "elapsed_ms": 1777.5424709543586,
+            "text": ". I should note"
+          },
+          {
+            "index": 29,
+            "elapsed_ms": 1832.2491478174925,
+            "text": " that the article is"
+          },
+          {
+            "index": 30,
+            "elapsed_ms": 1880.6019821204245,
+            "text": " high"
+          },
+          {
+            "index": 31,
+            "elapsed_ms": 1934.5948621630669,
+            "text": "-level and"
+          },
+          {
+            "index": 32,
+            "elapsed_ms": 1995.3855611383915,
+            "text": " doesn't provide"
+          },
+          {
+            "index": 33,
+            "elapsed_ms": 2045.9602638147771,
+            "text": " specific numbers,"
+          },
+          {
+            "index": 34,
+            "elapsed_ms": 2097.9586681351066,
+            "text": " so I shouldn"
+          },
+          {
+            "index": 35,
+            "elapsed_ms": 2152.753546833992,
+            "text": "'t invent"
+          },
+          {
+            "index": 36,
+            "elapsed_ms": 2205.8168849907815,
+            "text": " statistics"
+          },
+          {
+            "index": 37,
+            "elapsed_ms": 2258.6715212091804,
+            "text": ". Let"
+          },
+          {
+            "index": 38,
+            "elapsed_ms": 2312.777533195913,
+            "text": " me write a solid"
+          },
+          {
+            "index": 39,
+            "elapsed_ms": 2368.5497981496155,
+            "text": " five"
+          },
+          {
+            "index": 40,
+            "elapsed_ms": 2422.872006893158,
+            "text": "-paragraph summary"
+          },
+          {
+            "index": 41,
+            "elapsed_ms": 2476.305279880762,
+            "text": ".\n\nI"
+          },
+          {
+            "index": 42,
+            "elapsed_ms": 2531.7670619115233,
+            "text": " could"
+          },
+          {
+            "index": 43,
+            "elapsed_ms": 2585.7446040026844,
+            "text": " add a brief note"
+          },
+          {
+            "index": 44,
+            "elapsed_ms": 2639.73849080503,
+            "text": " that the source"
+          },
+          {
+            "index": 45,
+            "elapsed_ms": 2696.0102608427405,
+            "text": " is a general"
+          },
+          {
+            "index": 46,
+            "elapsed_ms": 2751.868335995823,
+            "text": " overview"
+          },
+          {
+            "index": 47,
+            "elapsed_ms": 2802.550465799868,
+            "text": " without"
+          },
+          {
+            "index": 48,
+            "elapsed_ms": 2857.5942371971905,
+            "text": " specific quantitative"
+          },
+          {
+            "index": 49,
+            "elapsed_ms": 2912.919872906059,
+            "text": " details"
+          },
+          {
+            "index": 50,
+            "elapsed_ms": 2970.3772589564323,
+            "text": ". That"
+          },
+          {
+            "index": 51,
+            "elapsed_ms": 3020.766162779182,
+            "text": "'s honest"
+          },
+          {
+            "index": 52,
+            "elapsed_ms": 3075.6600541062653,
+            "text": " and useful"
+          },
+          {
+            "index": 53,
+            "elapsed_ms": 3130.7179778814316,
+            "text": ".\n\nLet me"
+          },
+          {
+            "index": 54,
+            "elapsed_ms": 3186.695843935013,
+            "text": " write it."
+          },
+          {
+            "index": 55,
+            "elapsed_ms": 3251.0067159309983,
+            "text": "##"
+          },
+          {
+            "index": 56,
+            "elapsed_ms": 3298.930382821709,
+            "text": " Summary\n\n"
+          },
+          {
+            "index": 57,
+            "elapsed_ms": 3354.82513718307,
+            "text": "**Background"
+          },
+          {
+            "index": 58,
+            "elapsed_ms": 3415.0500278919935,
+            "text": ".** The article"
+          },
+          {
+            "index": 59,
+            "elapsed_ms": 3468.9179440028965,
+            "text": " frames"
+          },
+          {
+            "index": 60,
+            "elapsed_ms": 3524.7287428937852,
+            "text": " large"
+          },
+          {
+            "index": 61,
+            "elapsed_ms": 3581.55181678012,
+            "text": " language models ("
+          },
+          {
+            "index": 62,
+            "elapsed_ms": 3637.716384138912,
+            "text": "LLMs)"
+          },
+          {
+            "index": 63,
+            "elapsed_ms": 3689.7592870518565,
+            "text": " as the dominant"
+          },
+          {
+            "index": 64,
+            "elapsed_ms": 3755.1191858947277,
+            "text": " force resh"
+          },
+          {
+            "index": 65,
+            "elapsed_ms": 3798.6678080633283,
+            "text": "aping natural"
+          },
+          {
+            "index": 66,
+            "elapsed_ms": 3853.670109063387,
+            "text": " language processing over the"
+          },
+          {
+            "index": 67,
+            "elapsed_ms": 3909.8979039117694,
+            "text": " past several years."
+          },
+          {
+            "index": 68,
+            "elapsed_ms": 3964.083047118038,
+            "text": " It"
+          },
+          {
+            "index": 69,
+            "elapsed_ms": 4019.610589835793,
+            "text": " traces this transformation"
+          },
+          {
+            "index": 70,
+            "elapsed_ms": 4072.9951770044863,
+            "text": " to two"
+          },
+          {
+            "index": 71,
+            "elapsed_ms": 4128.651207778603,
+            "text": " foundational elements"
+          },
+          {
+            "index": 72,
+            "elapsed_ms": 4182.70543217659,
+            "text": ": the transformer"
+          },
+          {
+            "index": 73,
+            "elapsed_ms": 4239.133877214044,
+            "text": " architecture and"
+          },
+          {
+            "index": 74,
+            "elapsed_ms": 4304.788652807474,
+            "text": " the empirical"
+          },
+          {
+            "index": 75,
+            "elapsed_ms": 4347.649081144482,
+            "text": " scaling"
+          },
+          {
+            "index": 76,
+            "elapsed_ms": 4403.4325908869505,
+            "text": " laws that followed"
+          },
+          {
+            "index": 77,
+            "elapsed_ms": 4459.5147161744535,
+            "text": " from it"
+          },
+          {
+            "index": 78,
+            "elapsed_ms": 4510.898371227086,
+            "text": ". The"
+          },
+          {
+            "index": 79,
+            "elapsed_ms": 4563.755723182112,
+            "text": " central insight the"
+          },
+          {
+            "index": 80,
+            "elapsed_ms": 4617.675994057208,
+            "text": " author emphasizes"
+          },
+          {
+            "index": 81,
+            "elapsed_ms": 4673.843266908079,
+            "text": " is that simply"
+          },
+          {
+            "index": 82,
+            "elapsed_ms": 4727.423097006977,
+            "text": " increasing model size and"
+          },
+          {
+            "index": 83,
+            "elapsed_ms": 4781.037266831845,
+            "text": " the volume of training"
+          },
+          {
+            "index": 84,
+            "elapsed_ms": 4835.662432014942,
+            "text": " data does"
+          },
+          {
+            "index": 85,
+            "elapsed_ms": 4889.254255220294,
+            "text": " more"
+          },
+          {
+            "index": 86,
+            "elapsed_ms": 4941.921249963343,
+            "text": " than produce"
+          },
+          {
+            "index": 87,
+            "elapsed_ms": 4998.743405099958,
+            "text": " incremental improvement"
+          },
+          {
+            "index": 88,
+            "elapsed_ms": 5049.662243109196,
+            "text": " \u2014 it unlocks"
+          },
+          {
+            "index": 89,
+            "elapsed_ms": 5103.746960870922,
+            "text": " *"
+          },
+          {
+            "index": 90,
+            "elapsed_ms": 5159.663022030145,
+            "text": "emergent*"
+          },
+          {
+            "index": 91,
+            "elapsed_ms": 5216.873839031905,
+            "text": " capabilities that were"
+          },
+          {
+            "index": 92,
+            "elapsed_ms": 5278.098210226744,
+            "text": " not explicitly"
+          },
+          {
+            "index": 93,
+            "elapsed_ms": 5327.560573816299,
+            "text": " programmed"
+          },
+          {
+            "index": 94,
+            "elapsed_ms": 5383.653989061713,
+            "text": ","
+          },
+          {
+            "index": 95,
+            "elapsed_ms": 5442.731743212789,
+            "text": " including in-context"
+          },
+          {
+            "index": 96,
+            "elapsed_ms": 5499.987369868904,
+            "text": " learning ("
+          },
+          {
+            "index": 97,
+            "elapsed_ms": 5553.593975957483,
+            "text": "ad"
+          },
+          {
+            "index": 98,
+            "elapsed_ms": 5608.995079062879,
+            "text": "apting"
+          },
+          {
+            "index": 99,
+            "elapsed_ms": 5664.648478850722,
+            "text": " to a task"
+          },
+          {
+            "index": 100,
+            "elapsed_ms": 5719.9623407796025,
+            "text": " from examples"
+          },
+          {
+            "index": 101,
+            "elapsed_ms": 5776.169045828283,
+            "text": " in"
+          },
+          {
+            "index": 102,
+            "elapsed_ms": 5832.136698067188,
+            "text": " the prompt),"
+          },
+          {
+            "index": 103,
+            "elapsed_ms": 5886.616846080869,
+            "text": " chain-of-th"
+          },
+          {
+            "index": 104,
+            "elapsed_ms": 5964.007413946092,
+            "text": "ought reasoning ("
+          },
+          {
+            "index": 105,
+            "elapsed_ms": 5996.542376931757,
+            "text": "gener"
+          },
+          {
+            "index": 106,
+            "elapsed_ms": 6052.782201208174,
+            "text": "ating intermediate"
+          },
+          {
+            "index": 107,
+            "elapsed_ms": 6107.357271946967,
+            "text": " steps before"
+          },
+          {
+            "index": 108,
+            "elapsed_ms": 6162.94297715649,
+            "text": " committing"
+          },
+          {
+            "index": 109,
+            "elapsed_ms": 6226.589797064662,
+            "text": " to an"
+          },
+          {
+            "index": 110,
+            "elapsed_ms": 6273.947965819389,
+            "text": " answer), and tool"
+          },
+          {
+            "index": 111,
+            "elapsed_ms": 6329.030280932784,
+            "text": " use ("
+          },
+          {
+            "index": 112,
+            "elapsed_ms": 6384.979059919715,
+            "text": "invoking external"
+          },
+          {
+            "index": 113,
+            "elapsed_ms": 6437.6974841579795,
+            "text": " functions or"
+          },
+          {
+            "index": 114,
+            "elapsed_ms": 6496.411554981023,
+            "text": " APIs). These"
+          },
+          {
+            "index": 115,
+            "elapsed_ms": 6551.573001779616,
+            "text": " capabilities have"
+          },
+          {
+            "index": 116,
+            "elapsed_ms": 6604.233844205737,
+            "text": " moved L"
+          },
+          {
+            "index": 117,
+            "elapsed_ms": 6657.857202924788,
+            "text": "LMs out"
+          },
+          {
+            "index": 118,
+            "elapsed_ms": 6710.6700032018125,
+            "text": " of the"
+          },
+          {
+            "index": 119,
+            "elapsed_ms": 6764.746450819075,
+            "text": " research setting and"
+          },
+          {
+            "index": 120,
+            "elapsed_ms": 6824.597998056561,
+            "text": " into production"
+          },
+          {
+            "index": 121,
+            "elapsed_ms": 6877.716931980103,
+            "text": " systems"
+          },
+          {
+            "index": 122,
+            "elapsed_ms": 6928.658957127482,
+            "text": ", where the"
+          },
+          {
+            "index": 123,
+            "elapsed_ms": 6982.615562155843,
+            "text": " article notes"
+          },
+          {
+            "index": 124,
+            "elapsed_ms": 7046.062087174505,
+            "text": " they now power"
+          },
+          {
+            "index": 125,
+            "elapsed_ms": 7095.067340880632,
+            "text": " search engines, coding"
+          },
+          {
+            "index": 126,
+            "elapsed_ms": 7145.760357845575,
+            "text": " assistants,"
+          },
+          {
+            "index": 127,
+            "elapsed_ms": 7202.673348132521,
+            "text": " and conversational agents"
+          },
+          {
+            "index": 128,
+            "elapsed_ms": 7257.674873806536,
+            "text": ".\n\n"
+          },
+          {
+            "index": 129,
+            "elapsed_ms": 7321.456885896623,
+            "text": "**Key"
+          },
+          {
+            "index": 130,
+            "elapsed_ms": 7371.673590037972,
+            "text": " technical"
+          },
+          {
+            "index": 131,
+            "elapsed_ms": 7429.841876961291,
+            "text": " contributions.** The"
+          },
+          {
+            "index": 132,
+            "elapsed_ms": 7481.009914074093,
+            "text": " author identifies four distinct"
+          },
+          {
+            "index": 133,
+            "elapsed_ms": 7538.571796845645,
+            "text": " lines"
+          },
+          {
+            "index": 134,
+            "elapsed_ms": 7592.347444035113,
+            "text": " of technical progress"
+          },
+          {
+            "index": 135,
+            "elapsed_ms": 7654.29752599448,
+            "text": ". First, attention"
+          },
+          {
+            "index": 136,
+            "elapsed_ms": 7700.8000877685845,
+            "text": " mechanisms remain"
+          },
+          {
+            "index": 137,
+            "elapsed_ms": 7758.706482127309,
+            "text": " the architectural"
+          },
+          {
+            "index": 138,
+            "elapsed_ms": 7808.7079068645835,
+            "text": " core that"
+          },
+          {
+            "index": 139,
+            "elapsed_ms": 7864.9722607806325,
+            "text": " enables"
+          },
+          {
+            "index": 140,
+            "elapsed_ms": 7918.737866915762,
+            "text": " models"
+          },
+          {
+            "index": 141,
+            "elapsed_ms": 7977.892213966697,
+            "text": " to weigh"
+          },
+          {
+            "index": 142,
+            "elapsed_ms": 8026.8315258435905,
+            "text": " relationships"
+          },
+          {
+            "index": 143,
+            "elapsed_ms": 8080.689832102507,
+            "text": " among"
+          },
+          {
+            "index": 144,
+            "elapsed_ms": 8133.720453828573,
+            "text": " distant tokens."
+          },
+          {
+            "index": 145,
+            "elapsed_ms": 8189.83091507107,
+            "text": " Second, pre"
+          },
+          {
+            "index": 146,
+            "elapsed_ms": 8242.679458111525,
+            "text": "-training on vast"
+          },
+          {
+            "index": 147,
+            "elapsed_ms": 8297.781030181795,
+            "text": " unlabeled corpor"
+          },
+          {
+            "index": 148,
+            "elapsed_ms": 8351.711155846715,
+            "text": "a allows"
+          },
+          {
+            "index": 149,
+            "elapsed_ms": 8410.493412055075,
+            "text": " models to"
+          },
+          {
+            "index": 150,
+            "elapsed_ms": 8461.529151070863,
+            "text": " acquire broad"
+          },
+          {
+            "index": 151,
+            "elapsed_ms": 8512.887889984995,
+            "text": " linguistic and world"
+          },
+          {
+            "index": 152,
+            "elapsed_ms": 8569.187263958156,
+            "text": " knowledge before"
+          },
+          {
+            "index": 153,
+            "elapsed_ms": 8621.977843809873,
+            "text": " any task"
+          },
+          {
+            "index": 154,
+            "elapsed_ms": 8673.92506217584,
+            "text": "-specific fine"
+          },
+          {
+            "index": 155,
+            "elapsed_ms": 8728.937940206379,
+            "text": "-tuning,"
+          },
+          {
+            "index": 156,
+            "elapsed_ms": 8784.232692793012,
+            "text": " removing the need"
+          },
+          {
+            "index": 157,
+            "elapsed_ms": 8836.650135926902,
+            "text": " for hand"
+          },
+          {
+            "index": 158,
+            "elapsed_ms": 8893.068567849696,
+            "text": "-l"
+          },
+          {
+            "index": 159,
+            "elapsed_ms": 8948.200614191592,
+            "text": "abeled supervision"
+          },
+          {
+            "index": 160,
+            "elapsed_ms": 9002.60998820886,
+            "text": " at"
+          },
+          {
+            "index": 161,
+            "elapsed_ms": 9066.04508496821,
+            "text": " scale. Third,"
+          },
+          {
+            "index": 162,
+            "elapsed_ms": 9131.721145939082,
+            "text": " alignment via reinforcement learning"
+          },
+          {
+            "index": 163,
+            "elapsed_ms": 9168.577984906733,
+            "text": " from human feedback ("
+          },
+          {
+            "index": 164,
+            "elapsed_ms": 9247.616355773062,
+            "text": "RLHF)"
+          },
+          {
+            "index": 165,
+            "elapsed_ms": 9281.902343034744,
+            "text": " ste"
+          },
+          {
+            "index": 166,
+            "elapsed_ms": 9335.920475888997,
+            "text": "ers raw"
+          },
+          {
+            "index": 167,
+            "elapsed_ms": 9390.680186916143,
+            "text": " pretrained"
+          },
+          {
+            "index": 168,
+            "elapsed_ms": 9447.409643791616,
+            "text": " models toward outputs"
+          },
+          {
+            "index": 169,
+            "elapsed_ms": 9500.971273053437,
+            "text": " that are useful"
+          },
+          {
+            "index": 170,
+            "elapsed_ms": 9555.194574873894,
+            "text": ", in"
+          },
+          {
+            "index": 171,
+            "elapsed_ms": 9613.695949781686,
+            "text": "offensive"
+          },
+          {
+            "index": 172,
+            "elapsed_ms": 9675.611027050763,
+            "text": ", and responsive"
+          },
+          {
+            "index": 173,
+            "elapsed_ms": 9723.945900797844,
+            "text": " to user"
+          },
+          {
+            "index": 174,
+            "elapsed_ms": 9779.205853119493,
+            "text": " intent. Fourth"
+          },
+          {
+            "index": 175,
+            "elapsed_ms": 9836.3500921987,
+            "text": ", mixture"
+          },
+          {
+            "index": 176,
+            "elapsed_ms": 9889.053584076464,
+            "text": "-of-exp"
+          },
+          {
+            "index": 177,
+            "elapsed_ms": 9947.060285136104,
+            "text": "erts ("
+          },
+          {
+            "index": 178,
+            "elapsed_ms": 9999.631613027304,
+            "text": "MoE)"
+          },
+          {
+            "index": 179,
+            "elapsed_ms": 10057.352119125426,
+            "text": " architectures"
+          },
+          {
+            "index": 180,
+            "elapsed_ms": 10113.090882077813,
+            "text": " decouple total"
+          },
+          {
+            "index": 181,
+            "elapsed_ms": 10167.665726039559,
+            "text": " parameter count from"
+          },
+          {
+            "index": 182,
+            "elapsed_ms": 10222.696484066546,
+            "text": " active"
+          },
+          {
+            "index": 183,
+            "elapsed_ms": 10278.13549619168,
+            "text": " computation per"
+          },
+          {
+            "index": 184,
+            "elapsed_ms": 10333.767137955874,
+            "text": " token"
+          },
+          {
+            "index": 185,
+            "elapsed_ms": 10390.06212214008,
+            "text": ", allowing"
+          },
+          {
+            "index": 186,
+            "elapsed_ms": 10443.398382980376,
+            "text": " models"
+          },
+          {
+            "index": 187,
+            "elapsed_ms": 10500.869999174029,
+            "text": " to grow"
+          },
+          {
+            "index": 188,
+            "elapsed_ms": 10548.70834806934,
+            "text": " in"
+          },
+          {
+            "index": 189,
+            "elapsed_ms": 10604.946545790881,
+            "text": " capacity without a"
+          },
+          {
+            "index": 190,
+            "elapsed_ms": 10656.714771874249,
+            "text": " proportional increase"
+          },
+          {
+            "index": 191,
+            "elapsed_ms": 10710.423693992198,
+            "text": " in inference"
+          },
+          {
+            "index": 192,
+            "elapsed_ms": 10766.571339219809,
+            "text": " cost. The"
+          },
+          {
+            "index": 193,
+            "elapsed_ms": 10820.745484903455,
+            "text": " article credits these"
+          },
+          {
+            "index": 194,
+            "elapsed_ms": 10873.694477137178,
+            "text": " advances with measurable"
+          },
+          {
+            "index": 195,
+            "elapsed_ms": 10940.821906086057,
+            "text": " gains in fluency"
+          },
+          {
+            "index": 196,
+            "elapsed_ms": 10984.894056804478,
+            "text": ", factual recall,"
+          },
+          {
+            "index": 197,
+            "elapsed_ms": 11045.365537051111,
+            "text": " and instruction following,"
+          },
+          {
+            "index": 198,
+            "elapsed_ms": 11094.494971912354,
+            "text": " while candid"
+          },
+          {
+            "index": 199,
+            "elapsed_ms": 11147.152329795063,
+            "text": "ly noting that"
+          },
+          {
+            "index": 200,
+            "elapsed_ms": 11204.102172981948,
+            "text": " they also"
+          },
+          {
+            "index": 201,
+            "elapsed_ms": 11317.322635091841,
+            "text": " raise concerns about"
+          },
+          {
+            "index": 202,
+            "elapsed_ms": 11317.440037149936,
+            "text": " compute cost and energy"
+          },
+          {
+            "index": 203,
+            "elapsed_ms": 11368.728418834507,
+            "text": " consumption.\n\n**"
+          },
+          {
+            "index": 204,
+            "elapsed_ms": 11425.652355886996,
+            "text": "Experimental results.**"
+          },
+          {
+            "index": 205,
+            "elapsed_ms": 11493.600044865161,
+            "text": " On"
+          },
+          {
+            "index": 206,
+            "elapsed_ms": 11533.944664988667,
+            "text": " the empirical"
+          },
+          {
+            "index": 207,
+            "elapsed_ms": 11597.282811067998,
+            "text": " side,"
+          },
+          {
+            "index": 208,
+            "elapsed_ms": 11646.692009177059,
+            "text": " the article reports"
+          },
+          {
+            "index": 209,
+            "elapsed_ms": 11706.887120846659,
+            "text": " that scaling"
+          },
+          {
+            "index": 210,
+            "elapsed_ms": 11759.785865899175,
+            "text": " continues to yield"
+          },
+          {
+            "index": 211,
+            "elapsed_ms": 11813.851822167635,
+            "text": " improvements in perplex"
+          },
+          {
+            "index": 212,
+            "elapsed_ms": 11870.751454960555,
+            "text": "ity and downstream"
+          },
+          {
+            "index": 213,
+            "elapsed_ms": 11926.907876972109,
+            "text": " benchmark performance"
+          }
+        ],
+        "tool_calls": [],
+        "tool_latency_ms": null,
+        "prompt_tokens": null,
+        "finish_reason": "length"
+      },
+      {
+        "output_tokens": 234,
+        "ttft_ms": 235.2444352582097,
+        "total_ms": 13336.144007276744,
+        "token_timestamps": [
+          {
+            "index": 0,
+            "elapsed_ms": 235.3855362161994,
+            "text": "The"
+          },
+          {
+            "index": 1,
+            "elapsed_ms": 293.1540342979133,
+            "text": " user wants"
+          },
+          {
+            "index": 2,
+            "elapsed_ms": 417.993457056582,
+            "text": " a detailed"
+          },
+          {
+            "index": 3,
+            "elapsed_ms": 418.1002778932452,
+            "text": " five-paragraph summary"
+          },
+          {
+            "index": 4,
+            "elapsed_ms": 461.97586227208376,
+            "text": " covering background, key"
+          },
+          {
+            "index": 5,
+            "elapsed_ms": 517.0363909564912,
+            "text": " technical contributions, experimental"
+          },
+          {
+            "index": 6,
+            "elapsed_ms": 575.4800802096725,
+            "text": " results, limitations"
+          },
+          {
+            "index": 7,
+            "elapsed_ms": 628.454543184489,
+            "text": ", and future"
+          },
+          {
+            "index": 8,
+            "elapsed_ms": 683.1385903060436,
+            "text": " directions. The"
+          },
+          {
+            "index": 9,
+            "elapsed_ms": 738.6379139497876,
+            "text": " article is short"
+          },
+          {
+            "index": 10,
+            "elapsed_ms": 794.0567461773753,
+            "text": ","
+          },
+          {
+            "index": 11,
+            "elapsed_ms": 846.4677669107914,
+            "text": " so I should"
+          },
+          {
+            "index": 12,
+            "elapsed_ms": 901.4289421029389,
+            "text": " summarize faithfully"
+          },
+          {
+            "index": 13,
+            "elapsed_ms": 958.7546032853425,
+            "text": " without"
+          },
+          {
+            "index": 14,
+            "elapsed_ms": 1010.0595420226455,
+            "text": " inventing much"
+          },
+          {
+            "index": 15,
+            "elapsed_ms": 1067.9611470550299,
+            "text": ". I"
+          },
+          {
+            "index": 16,
+            "elapsed_ms": 1121.3988452218473,
+            "text": " can elaborate"
+          },
+          {
+            "index": 17,
+            "elapsed_ms": 1177.1474941633642,
+            "text": " a bit but"
+          },
+          {
+            "index": 18,
+            "elapsed_ms": 1241.6817219927907,
+            "text": " should stay grounded"
+          },
+          {
+            "index": 19,
+            "elapsed_ms": 1287.1310892514884,
+            "text": ". Let"
+          },
+          {
+            "index": 20,
+            "elapsed_ms": 1343.627770897001,
+            "text": " me write five"
+          },
+          {
+            "index": 21,
+            "elapsed_ms": 1402.0995432510972,
+            "text": " paragraphs,"
+          },
+          {
+            "index": 22,
+            "elapsed_ms": 1458.402335178107,
+            "text": " each"
+          },
+          {
+            "index": 23,
+            "elapsed_ms": 1513.683682307601,
+            "text": " corresponding to one"
+          },
+          {
+            "index": 24,
+            "elapsed_ms": 1565.6775501556695,
+            "text": " of the requested"
+          },
+          {
+            "index": 25,
+            "elapsed_ms": 1623.520432971418,
+            "text": " aspects."
+          },
+          {
+            "index": 26,
+            "elapsed_ms": 1672.050077933818,
+            "text": "\n\nI should be"
+          },
+          {
+            "index": 27,
+            "elapsed_ms": 1728.3285791054368,
+            "text": " careful not"
+          },
+          {
+            "index": 28,
+            "elapsed_ms": 1783.0206481739879,
+            "text": " to fabric"
+          },
+          {
+            "index": 29,
+            "elapsed_ms": 1839.3271691165864,
+            "text": "ate specifics"
+          },
+          {
+            "index": 30,
+            "elapsed_ms": 1893.3884501457214,
+            "text": " (numbers"
+          },
+          {
+            "index": 31,
+            "elapsed_ms": 1953.42281088233,
+            "text": ", model"
+          },
+          {
+            "index": 32,
+            "elapsed_ms": 2004.2730369605124,
+            "text": " names)"
+          },
+          {
+            "index": 33,
+            "elapsed_ms": 2111.7423912510276,
+            "text": " not"
+          },
+          {
+            "index": 34,
+            "elapsed_ms": 2111.8551222607493,
+            "text": " in the article"
+          },
+          {
+            "index": 35,
+            "elapsed_ms": 2171.7510521411896,
+            "text": ". I can note"
+          },
+          {
+            "index": 36,
+            "elapsed_ms": 2220.3224170953035,
+            "text": " that"
+          },
+          {
+            "index": 37,
+            "elapsed_ms": 2272.4416931159794,
+            "text": " the article is"
+          },
+          {
+            "index": 38,
+            "elapsed_ms": 2327.1117568947375,
+            "text": " high"
+          },
+          {
+            "index": 39,
+            "elapsed_ms": 2382.0733511820436,
+            "text": "-level/s"
+          },
+          {
+            "index": 40,
+            "elapsed_ms": 2439.084933139384,
+            "text": "urvey-like and"
+          },
+          {
+            "index": 41,
+            "elapsed_ms": 2496.944342274219,
+            "text": " doesn"
+          },
+          {
+            "index": 42,
+            "elapsed_ms": 2551.088589243591,
+            "text": "'t report"
+          },
+          {
+            "index": 43,
+            "elapsed_ms": 2606.371995061636,
+            "text": " specific benchmarks"
+          },
+          {
+            "index": 44,
+            "elapsed_ms": 2663.385142106563,
+            "text": " \u2014"
+          },
+          {
+            "index": 45,
+            "elapsed_ms": 2720.2759510837495,
+            "text": " that's"
+          },
+          {
+            "index": 46,
+            "elapsed_ms": 2772.3532360978425,
+            "text": " a fair"
+          },
+          {
+            "index": 47,
+            "elapsed_ms": 2826.070582959801,
+            "text": " observation."
+          },
+          {
+            "index": 48,
+            "elapsed_ms": 2880.2486159838736,
+            "text": "\n\nLet me"
+          },
+          {
+            "index": 49,
+            "elapsed_ms": 2936.07538100332,
+            "text": " write it"
+          },
+          {
+            "index": 50,
+            "elapsed_ms": 2991.7854899540544,
+            "text": "## well."
+          },
+          {
+            "index": 51,
+            "elapsed_ms": 3047.0055150799453,
+            "text": " Summary\n\n"
+          },
+          {
+            "index": 52,
+            "elapsed_ms": 3101.4795531518757,
+            "text": "**Background"
+          },
+          {
+            "index": 53,
+            "elapsed_ms": 3160.4468431323767,
+            "text": ".** The article"
+          },
+          {
+            "index": 54,
+            "elapsed_ms": 3220.574663951993,
+            "text": " frames"
+          },
+          {
+            "index": 55,
+            "elapsed_ms": 3267.2531632706523,
+            "text": " the recent"
+          },
+          {
+            "index": 56,
+            "elapsed_ms": 3320.0854659080505,
+            "text": " transformation"
+          },
+          {
+            "index": 57,
+            "elapsed_ms": 3380.8804182335734,
+            "text": " of natural"
+          },
+          {
+            "index": 58,
+            "elapsed_ms": 3438.2482692599297,
+            "text": " language processing as"
+          },
+          {
+            "index": 59,
+            "elapsed_ms": 3492.399290204048,
+            "text": " a"
+          },
+          {
+            "index": 60,
+            "elapsed_ms": 3547.0920372754335,
+            "text": " story"
+          },
+          {
+            "index": 61,
+            "elapsed_ms": 3603.02490927279,
+            "text": " driven"
+          },
+          {
+            "index": 62,
+            "elapsed_ms": 3659.3556911684573,
+            "text": " by three"
+          },
+          {
+            "index": 63,
+            "elapsed_ms": 3718.1936888955534,
+            "text": " inter"
+          },
+          {
+            "index": 64,
+            "elapsed_ms": 3769.0875441767275,
+            "text": "locking developments"
+          },
+          {
+            "index": 65,
+            "elapsed_ms": 3827.2101171314716,
+            "text": ": the transformer architecture"
+          },
+          {
+            "index": 66,
+            "elapsed_ms": 3885.391753166914,
+            "text": ", the empirical"
+          },
+          {
+            "index": 67,
+            "elapsed_ms": 3941.1246250383556,
+            "text": " regular"
+          },
+          {
+            "index": 68,
+            "elapsed_ms": 3997.1909979358315,
+            "text": "ities of scaling laws"
+          },
+          {
+            "index": 69,
+            "elapsed_ms": 4054.1623029857874,
+            "text": ", and the discovery"
+          },
+          {
+            "index": 70,
+            "elapsed_ms": 4111.370277125388,
+            "text": " that scale"
+          },
+          {
+            "index": 71,
+            "elapsed_ms": 4166.487718001008,
+            "text": " produces emergent capabilities"
+          },
+          {
+            "index": 72,
+            "elapsed_ms": 4223.747686017305,
+            "text": ". As"
+          },
+          {
+            "index": 73,
+            "elapsed_ms": 4284.021750092506,
+            "text": " model"
+          },
+          {
+            "index": 74,
+            "elapsed_ms": 4335.080856923014,
+            "text": " size"
+          },
+          {
+            "index": 75,
+            "elapsed_ms": 4392.116972245276,
+            "text": " and training data"
+          },
+          {
+            "index": 76,
+            "elapsed_ms": 4447.721322067082,
+            "text": " grow,"
+          },
+          {
+            "index": 77,
+            "elapsed_ms": 4503.168919123709,
+            "text": " the author"
+          },
+          {
+            "index": 78,
+            "elapsed_ms": 4558.103897143155,
+            "text": " notes"
+          },
+          {
+            "index": 79,
+            "elapsed_ms": 4614.085960201919,
+            "text": ", systems"
+          },
+          {
+            "index": 80,
+            "elapsed_ms": 4671.476078219712,
+            "text": " begin"
+          },
+          {
+            "index": 81,
+            "elapsed_ms": 4727.084053214639,
+            "text": " to exhibit behaviors"
+          },
+          {
+            "index": 82,
+            "elapsed_ms": 4786.078295204788,
+            "text": " that were"
+          },
+          {
+            "index": 83,
+            "elapsed_ms": 4856.158392038196,
+            "text": " not explicitly"
+          },
+          {
+            "index": 84,
+            "elapsed_ms": 4894.345023203641,
+            "text": " programmed"
+          },
+          {
+            "index": 85,
+            "elapsed_ms": 4950.795330107212,
+            "text": "\u2014"
+          },
+          {
+            "index": 86,
+            "elapsed_ms": 5005.134689155966,
+            "text": "most"
+          },
+          {
+            "index": 87,
+            "elapsed_ms": 5061.137280892581,
+            "text": " notably in-context"
+          },
+          {
+            "index": 88,
+            "elapsed_ms": 5118.4443440288305,
+            "text": " learning, chain"
+          },
+          {
+            "index": 89,
+            "elapsed_ms": 5174.505828879774,
+            "text": "-of-thought"
+          },
+          {
+            "index": 90,
+            "elapsed_ms": 5229.3086550198495,
+            "text": " reasoning, and tool"
+          },
+          {
+            "index": 91,
+            "elapsed_ms": 5286.170967854559,
+            "text": " use. These"
+          },
+          {
+            "index": 92,
+            "elapsed_ms": 5343.3929439634085,
+            "text": " capabilities have"
+          },
+          {
+            "index": 93,
+            "elapsed_ms": 5403.069024905562,
+            "text": " moved large"
+          },
+          {
+            "index": 94,
+            "elapsed_ms": 5459.13359709084,
+            "text": " language models out"
+          },
+          {
+            "index": 95,
+            "elapsed_ms": 5514.163441024721,
+            "text": " of the"
+          },
+          {
+            "index": 96,
+            "elapsed_ms": 5570.062030106783,
+            "text": " research setting and"
+          },
+          {
+            "index": 97,
+            "elapsed_ms": 5625.388938002288,
+            "text": " into widespread"
+          },
+          {
+            "index": 98,
+            "elapsed_ms": 5681.145336013287,
+            "text": " production deployment"
+          },
+          {
+            "index": 99,
+            "elapsed_ms": 5738.740671891719,
+            "text": ", where"
+          },
+          {
+            "index": 100,
+            "elapsed_ms": 5796.981520019472,
+            "text": " they now power"
+          },
+          {
+            "index": 101,
+            "elapsed_ms": 5863.50878700614,
+            "text": " search engines, coding"
+          },
+          {
+            "index": 102,
+            "elapsed_ms": 5908.8100851513445,
+            "text": " assistants,"
+          },
+          {
+            "index": 103,
+            "elapsed_ms": 5966.144799254835,
+            "text": " and conversational agents"
+          },
+          {
+            "index": 104,
+            "elapsed_ms": 6025.349125266075,
+            "text": ". The framing"
+          },
+          {
+            "index": 105,
+            "elapsed_ms": 6082.122212275863,
+            "text": " is"
+          },
+          {
+            "index": 106,
+            "elapsed_ms": 6137.131188996136,
+            "text": " important"
+          },
+          {
+            "index": 107,
+            "elapsed_ms": 6193.740064278245,
+            "text": " because it"
+          },
+          {
+            "index": 108,
+            "elapsed_ms": 6249.23031590879,
+            "text": " positions"
+          },
+          {
+            "index": 109,
+            "elapsed_ms": 6305.776168126613,
+            "text": " emergence"
+          },
+          {
+            "index": 110,
+            "elapsed_ms": 6371.380067896098,
+            "text": ","
+          },
+          {
+            "index": 111,
+            "elapsed_ms": 6416.102315299213,
+            "text": " rather than hand"
+          },
+          {
+            "index": 112,
+            "elapsed_ms": 6473.829715047032,
+            "text": "-engine"
+          },
+          {
+            "index": 113,
+            "elapsed_ms": 6526.5390612185,
+            "text": "ered task"
+          },
+          {
+            "index": 114,
+            "elapsed_ms": 6584.289162885398,
+            "text": "-specific"
+          },
+          {
+            "index": 115,
+            "elapsed_ms": 6638.119128067046,
+            "text": " design"
+          },
+          {
+            "index": 116,
+            "elapsed_ms": 6698.754960205406,
+            "text": ", as the source"
+          },
+          {
+            "index": 117,
+            "elapsed_ms": 6752.30158586055,
+            "text": " of both"
+          },
+          {
+            "index": 118,
+            "elapsed_ms": 6806.134590879083,
+            "text": " the models"
+          },
+          {
+            "index": 119,
+            "elapsed_ms": 6861.230934038758,
+            "text": "' practical"
+          },
+          {
+            "index": 120,
+            "elapsed_ms": 6916.125234216452,
+            "text": " utility and many"
+          },
+          {
+            "index": 121,
+            "elapsed_ms": 6975.450013298541,
+            "text": " of the open problems"
+          },
+          {
+            "index": 122,
+            "elapsed_ms": 7027.062074281275,
+            "text": " discussed later"
+          },
+          {
+            "index": 123,
+            "elapsed_ms": 7089.369102846831,
+            "text": ".\n\n**Key"
+          },
+          {
+            "index": 124,
+            "elapsed_ms": 7141.160819213837,
+            "text": " Technical"
+          },
+          {
+            "index": 125,
+            "elapsed_ms": 7197.493762243539,
+            "text": " Contributions.** The"
+          },
+          {
+            "index": 126,
+            "elapsed_ms": 7261.582325212657,
+            "text": " piece"
+          },
+          {
+            "index": 127,
+            "elapsed_ms": 7309.07931830734,
+            "text": " identifies four principal"
+          },
+          {
+            "index": 128,
+            "elapsed_ms": 7366.161552257836,
+            "text": " advances."
+          },
+          {
+            "index": 129,
+            "elapsed_ms": 7423.342199996114,
+            "text": " Attention"
+          },
+          {
+            "index": 130,
+            "elapsed_ms": 7486.435816157609,
+            "text": " mechanisms remain"
+          },
+          {
+            "index": 131,
+            "elapsed_ms": 7534.055755008012,
+            "text": " the architectural"
+          },
+          {
+            "index": 132,
+            "elapsed_ms": 7590.1234382763505,
+            "text": " foundation."
+          },
+          {
+            "index": 133,
+            "elapsed_ms": 7647.029371000826,
+            "text": " Large"
+          },
+          {
+            "index": 134,
+            "elapsed_ms": 7703.833502251655,
+            "text": "-scale pre-training on"
+          },
+          {
+            "index": 135,
+            "elapsed_ms": 7757.679434958845,
+            "text": " unlabeled corpor"
+          },
+          {
+            "index": 136,
+            "elapsed_ms": 7814.890186302364,
+            "text": "a supplies"
+          },
+          {
+            "index": 137,
+            "elapsed_ms": 7865.145620889962,
+            "text": " the broad"
+          },
+          {
+            "index": 138,
+            "elapsed_ms": 7921.33517190814,
+            "text": " knowledge and"
+          },
+          {
+            "index": 139,
+            "elapsed_ms": 7978.071715217084,
+            "text": " general"
+          },
+          {
+            "index": 140,
+            "elapsed_ms": 8035.192613024265,
+            "text": " competence"
+          },
+          {
+            "index": 141,
+            "elapsed_ms": 8094.056861940771,
+            "text": " that downstream"
+          },
+          {
+            "index": 142,
+            "elapsed_ms": 8149.920387193561,
+            "text": " adaptation"
+          },
+          {
+            "index": 143,
+            "elapsed_ms": 8206.362497992814,
+            "text": " builds"
+          },
+          {
+            "index": 144,
+            "elapsed_ms": 8262.896878179163,
+            "text": " on"
+          },
+          {
+            "index": 145,
+            "elapsed_ms": 8317.191888112575,
+            "text": ". Alignment"
+          },
+          {
+            "index": 146,
+            "elapsed_ms": 8376.075116917491,
+            "text": " via"
+          },
+          {
+            "index": 147,
+            "elapsed_ms": 8428.21385199204,
+            "text": " reinforcement learning from"
+          },
+          {
+            "index": 148,
+            "elapsed_ms": 8484.543877188116,
+            "text": " human feedback shapes"
+          },
+          {
+            "index": 149,
+            "elapsed_ms": 8538.224587216973,
+            "text": " models"
+          },
+          {
+            "index": 150,
+            "elapsed_ms": 8594.329812098294,
+            "text": " toward human"
+          },
+          {
+            "index": 151,
+            "elapsed_ms": 8645.236070267856,
+            "text": "-pre"
+          },
+          {
+            "index": 152,
+            "elapsed_ms": 8700.738036073744,
+            "text": "ferred,"
+          },
+          {
+            "index": 153,
+            "elapsed_ms": 8755.453532095999,
+            "text": " instruction-following behavior"
+          },
+          {
+            "index": 154,
+            "elapsed_ms": 8810.431932099164,
+            "text": ". Finally"
+          },
+          {
+            "index": 155,
+            "elapsed_ms": 8866.847767028958,
+            "text": ", mixture"
+          },
+          {
+            "index": 156,
+            "elapsed_ms": 8921.143067069352,
+            "text": "-of-experts"
+          },
+          {
+            "index": 157,
+            "elapsed_ms": 8976.642179302871,
+            "text": " designs are"
+          },
+          {
+            "index": 158,
+            "elapsed_ms": 9032.973796129227,
+            "text": " highlighted"
+          },
+          {
+            "index": 159,
+            "elapsed_ms": 9085.460823960602,
+            "text": " as a structural"
+          },
+          {
+            "index": 160,
+            "elapsed_ms": 9143.073068931699,
+            "text": " innovation that decouples"
+          },
+          {
+            "index": 161,
+            "elapsed_ms": 9198.246760293841,
+            "text": " total parameter count"
+          },
+          {
+            "index": 162,
+            "elapsed_ms": 9256.43150229007,
+            "text": " from the"
+          },
+          {
+            "index": 163,
+            "elapsed_ms": 9310.186901129782,
+            "text": " computation"
+          },
+          {
+            "index": 164,
+            "elapsed_ms": 9370.399748906493,
+            "text": " actually performed"
+          },
+          {
+            "index": 165,
+            "elapsed_ms": 9436.453345231712,
+            "text": " per token\u2014an"
+          },
+          {
+            "index": 166,
+            "elapsed_ms": 9486.511025112122,
+            "text": " approach"
+          },
+          {
+            "index": 167,
+            "elapsed_ms": 9541.153618134558,
+            "text": " to"
+          },
+          {
+            "index": 168,
+            "elapsed_ms": 9598.140642046928,
+            "text": " growing"
+          },
+          {
+            "index": 169,
+            "elapsed_ms": 9655.10901901871,
+            "text": " capacity"
+          },
+          {
+            "index": 170,
+            "elapsed_ms": 9711.12165087834,
+            "text": " without proportion"
+          },
+          {
+            "index": 171,
+            "elapsed_ms": 9773.024071007967,
+            "text": "ally growing inference"
+          },
+          {
+            "index": 172,
+            "elapsed_ms": 9823.242869228125,
+            "text": " cost. The author"
+          },
+          {
+            "index": 173,
+            "elapsed_ms": 9868.17287094891,
+            "text": " credits these"
+          },
+          {
+            "index": 174,
+            "elapsed_ms": 9916.245927102864,
+            "text": " advances with measurable"
+          },
+          {
+            "index": 175,
+            "elapsed_ms": 9977.748517878354,
+            "text": " gains in fluency"
+          },
+          {
+            "index": 176,
+            "elapsed_ms": 10020.585790276527,
+            "text": ", factual recall,"
+          },
+          {
+            "index": 177,
+            "elapsed_ms": 10070.207268930972,
+            "text": " and instruction following,"
+          },
+          {
+            "index": 178,
+            "elapsed_ms": 10121.257674880326,
+            "text": " while candid"
+          },
+          {
+            "index": 179,
+            "elapsed_ms": 10294.238538015634,
+            "text": "ly noting that"
+          },
+          {
+            "index": 180,
+            "elapsed_ms": 10435.468474868685,
+            "text": " they also"
+          },
+          {
+            "index": 181,
+            "elapsed_ms": 10496.341688092798,
+            "text": " carry"
+          },
+          {
+            "index": 182,
+            "elapsed_ms": 10550.307063851506,
+            "text": " significant"
+          },
+          {
+            "index": 183,
+            "elapsed_ms": 10605.382982175797,
+            "text": " compute"
+          },
+          {
+            "index": 184,
+            "elapsed_ms": 10660.85337428376,
+            "text": " and energy"
+          },
+          {
+            "index": 185,
+            "elapsed_ms": 10727.724775206298,
+            "text": " costs"
+          },
+          {
+            "index": 186,
+            "elapsed_ms": 10769.582605920732,
+            "text": ".\n\n**Experimental"
+          },
+          {
+            "index": 187,
+            "elapsed_ms": 10824.413544964045,
+            "text": " Results.** The"
+          },
+          {
+            "index": 188,
+            "elapsed_ms": 10878.30858817324,
+            "text": " empirical claims"
+          },
+          {
+            "index": 189,
+            "elapsed_ms": 10931.923474185169,
+            "text": " offered"
+          },
+          {
+            "index": 190,
+            "elapsed_ms": 10984.296231064945,
+            "text": " are directional"
+          },
+          {
+            "index": 191,
+            "elapsed_ms": 11040.288153104484,
+            "text": " rather than quantitative"
+          },
+          {
+            "index": 192,
+            "elapsed_ms": 11096.599631942809,
+            "text": ". Continued"
+          },
+          {
+            "index": 193,
+            "elapsed_ms": 11148.208836093545,
+            "text": " scaling is reported"
+          },
+          {
+            "index": 194,
+            "elapsed_ms": 11203.618393279612,
+            "text": " to improve perplexity"
+          },
+          {
+            "index": 195,
+            "elapsed_ms": 11263.837080914527,
+            "text": " and downstream"
+          },
+          {
+            "index": 196,
+            "elapsed_ms": 11312.736682128161,
+            "text": " benchmark performance,"
+          },
+          {
+            "index": 197,
+            "elapsed_ms": 11368.01638128236,
+            "text": " but the"
+          },
+          {
+            "index": 198,
+            "elapsed_ms": 11423.617183230817,
+            "text": " article observes"
+          },
+          {
+            "index": 199,
+            "elapsed_ms": 11476.352642290294,
+            "text": " diminishing"
+          },
+          {
+            "index": 200,
+            "elapsed_ms": 11531.433323863894,
+            "text": " returns on"
+          },
+          {
+            "index": 201,
+            "elapsed_ms": 11587.28951215744,
+            "text": " certain reasoning tasks\u2014a"
+          },
+          {
+            "index": 202,
+            "elapsed_ms": 11640.692288987339,
+            "text": " caveat"
+          },
+          {
+            "index": 203,
+            "elapsed_ms": 11693.435905035585,
+            "text": " that complic"
+          },
+          {
+            "index": 204,
+            "elapsed_ms": 11748.111916240305,
+            "text": "ates a"
+          },
+          {
+            "index": 205,
+            "elapsed_ms": 11806.803480256349,
+            "text": " purely scale-driven"
+          },
+          {
+            "index": 206,
+            "elapsed_ms": 11856.573402881622,
+            "text": " view"
+          },
+          {
+            "index": 207,
+            "elapsed_ms": 11911.447372287512,
+            "text": " of progress"
+          },
+          {
+            "index": 208,
+            "elapsed_ms": 11965.332001913339,
+            "text": ". The more"
+          },
+          {
+            "index": 209,
+            "elapsed_ms": 12018.44120118767,
+            "text": " striking"
+          },
+          {
+            "index": 210,
+            "elapsed_ms": 12073.386726900935,
+            "text": " finding"
+          },
+          {
+            "index": 211,
+            "elapsed_ms": 12128.329305909574,
+            "text": " is that"
+          },
+          {
+            "index": 212,
+            "elapsed_ms": 12184.280207846314,
+            "text": " smaller models"
+          },
+          {
+            "index": 213,
+            "elapsed_ms": 12239.878871943802,
+            "text": ","
+          },
+          {
+            "index": 214,
+            "elapsed_ms": 12292.350703850389,
+            "text": " when trained longer or"
+          },
+          {
+            "index": 215,
+            "elapsed_ms": 12346.75365826115,
+            "text": " on higher"
+          },
+          {
+            "index": 216,
+            "elapsed_ms": 12406.169526278973,
+            "text": "-quality data"
+          },
+          {
+            "index": 217,
+            "elapsed_ms": 12455.364595167339,
+            "text": ", can match"
+          },
+          {
+            "index": 218,
+            "elapsed_ms": 12522.469360847026,
+            "text": " or rival"
+          },
+          {
+            "index": 219,
+            "elapsed_ms": 12564.327496103942,
+            "text": " much"
+          },
+          {
+            "index": 220,
+            "elapsed_ms": 12619.23965299502,
+            "text": " larger predecessors."
+          },
+          {
+            "index": 221,
+            "elapsed_ms": 12675.341789145023,
+            "text": " The"
+          },
+          {
+            "index": 222,
+            "elapsed_ms": 12730.348602868617,
+            "text": " author's interpretation"
+          },
+          {
+            "index": 223,
+            "elapsed_ms": 12785.182904917747,
+            "text": " is that"
+          },
+          {
+            "index": 224,
+            "elapsed_ms": 12840.272085275501,
+            "text": " data curation and"
+          },
+          {
+            "index": 225,
+            "elapsed_ms": 12895.52617399022,
+            "text": " training efficiency"
+          },
+          {
+            "index": 226,
+            "elapsed_ms": 12952.840872108936,
+            "text": " now"
+          },
+          {
+            "index": 227,
+            "elapsed_ms": 13008.17918498069,
+            "text": " rival"
+          },
+          {
+            "index": 228,
+            "elapsed_ms": 13064.078576862812,
+            "text": " raw"
+          },
+          {
+            "index": 229,
+            "elapsed_ms": 13120.220656041056,
+            "text": " parameter count"
+          },
+          {
+            "index": 230,
+            "elapsed_ms": 13175.124950241297,
+            "text": " as determin"
+          },
+          {
+            "index": 231,
+            "elapsed_ms": 13227.228235919029,
+            "text": "ants of capability"
+          },
+          {
+            "index": 232,
+            "elapsed_ms": 13282.250620890409,
+            "text": ", which"
+          },
+          {
+            "index": 233,
+            "elapsed_ms": 13335.614406969398,
+            "text": " shifts the emphasis"
+          }
+        ],
+        "tool_calls": [],
+        "tool_latency_ms": null,
+        "prompt_tokens": null,
+        "finish_reason": "length"
+      },
+      {
+        "output_tokens": 228,
+        "ttft_ms": 236.3515323959291,
+        "total_ms": 13320.91472717002,
+        "token_timestamps": [
+          {
+            "index": 0,
+            "elapsed_ms": 236.47259594872594,
+            "text": "The"
+          },
+          {
+            "index": 1,
+            "elapsed_ms": 296.646224334836,
+            "text": " user wants"
+          },
+          {
+            "index": 2,
+            "elapsed_ms": 350.3147419542074,
+            "text": " a detailed"
+          },
+          {
+            "index": 3,
+            "elapsed_ms": 406.31275810301304,
+            "text": " five-paragraph summary"
+          },
+          {
+            "index": 4,
+            "elapsed_ms": 462.25435100495815,
+            "text": " covering background, key"
+          },
+          {
+            "index": 5,
+            "elapsed_ms": 517.2781650908291,
+            "text": " technical contributions, experimental"
+          },
+          {
+            "index": 6,
+            "elapsed_ms": 582.7068239450455,
+            "text": " results, limitations"
+          },
+          {
+            "index": 7,
+            "elapsed_ms": 630.1490152254701,
+            "text": ", and future"
+          },
+          {
+            "index": 8,
+            "elapsed_ms": 677.1514192223549,
+            "text": " directions. The"
+          },
+          {
+            "index": 9,
+            "elapsed_ms": 726.0975199751556,
+            "text": " article is short"
+          },
+          {
+            "index": 10,
+            "elapsed_ms": 776.0611153207719,
+            "text": " and generic"
+          },
+          {
+            "index": 11,
+            "elapsed_ms": 831.0464574024081,
+            "text": ". I should write"
+          },
+          {
+            "index": 12,
+            "elapsed_ms": 876.1631092056632,
+            "text": " five"
+          },
+          {
+            "index": 13,
+            "elapsed_ms": 925.2395830117166,
+            "text": " paragraphs,"
+          },
+          {
+            "index": 14,
+            "elapsed_ms": 975.2461491152644,
+            "text": " one per topic"
+          },
+          {
+            "index": 15,
+            "elapsed_ms": 1024.2625391110778,
+            "text": ", detailed"
+          },
+          {
+            "index": 16,
+            "elapsed_ms": 1076.3134472072124,
+            "text": " but"
+          },
+          {
+            "index": 17,
+            "elapsed_ms": 1126.2688459828496,
+            "text": " faithful to the"
+          },
+          {
+            "index": 18,
+            "elapsed_ms": 1174.2970822378993,
+            "text": " source. I should"
+          },
+          {
+            "index": 19,
+            "elapsed_ms": 1232.4731312692165,
+            "text": " be careful not"
+          },
+          {
+            "index": 20,
+            "elapsed_ms": 1282.9716331325471,
+            "text": " to invent"
+          },
+          {
+            "index": 21,
+            "elapsed_ms": 1320.248980075121,
+            "text": " specifics"
+          },
+          {
+            "index": 22,
+            "elapsed_ms": 1368.2088861241937,
+            "text": " not"
+          },
+          {
+            "index": 23,
+            "elapsed_ms": 1419.1524451598525,
+            "text": " in the article"
+          },
+          {
+            "index": 24,
+            "elapsed_ms": 1673.2595060020685,
+            "text": " ("
+          },
+          {
+            "index": 25,
+            "elapsed_ms": 1913.3309139870107,
+            "text": "e.g.,"
+          },
+          {
+            "index": 26,
+            "elapsed_ms": 2170.5266693606973,
+            "text": " specific"
+          },
+          {
+            "index": 27,
+            "elapsed_ms": 2306.311988271773,
+            "text": " model names, numbers"
+          },
+          {
+            "index": 28,
+            "elapsed_ms": 2367.496469989419,
+            "text": "). I"
+          },
+          {
+            "index": 29,
+            "elapsed_ms": 2427.888432983309,
+            "text": " can elaborate"
+          },
+          {
+            "index": 30,
+            "elapsed_ms": 2476.983721368015,
+            "text": " on the general"
+          },
+          {
+            "index": 31,
+            "elapsed_ms": 2530.669436324388,
+            "text": " concepts mentioned"
+          },
+          {
+            "index": 32,
+            "elapsed_ms": 2606.2158211134374,
+            "text": " but should stay"
+          },
+          {
+            "index": 33,
+            "elapsed_ms": 2640.4679603874683,
+            "text": " grounded."
+          },
+          {
+            "index": 34,
+            "elapsed_ms": 2694.2706392146647,
+            "text": "\n\n"
+          },
+          {
+            "index": 35,
+            "elapsed_ms": 2755.457523278892,
+            "text": "Let me write it"
+          },
+          {
+            "index": 36,
+            "elapsed_ms": 2806.367153301835,
+            "text": " well."
+          },
+          {
+            "index": 37,
+            "elapsed_ms": 2858.1231930293143,
+            "text": "## Summary"
+          },
+          {
+            "index": 38,
+            "elapsed_ms": 2915.3141621500254,
+            "text": "\n\n**Background.**"
+          },
+          {
+            "index": 39,
+            "elapsed_ms": 2971.2963202036917,
+            "text": " The article frames"
+          },
+          {
+            "index": 40,
+            "elapsed_ms": 3025.2454690635204,
+            "text": " the current"
+          },
+          {
+            "index": 41,
+            "elapsed_ms": 3080.469427164644,
+            "text": " era"
+          },
+          {
+            "index": 42,
+            "elapsed_ms": 3134.416541084647,
+            "text": " of natural language processing"
+          },
+          {
+            "index": 43,
+            "elapsed_ms": 3189.2581963911653,
+            "text": " as a"
+          },
+          {
+            "index": 44,
+            "elapsed_ms": 3243.3121972717345,
+            "text": " direct consequence of two"
+          },
+          {
+            "index": 45,
+            "elapsed_ms": 3297.3132422193885,
+            "text": " conver"
+          },
+          {
+            "index": 46,
+            "elapsed_ms": 3352.3333151824772,
+            "text": "ging developments"
+          },
+          {
+            "index": 47,
+            "elapsed_ms": 3408.485061954707,
+            "text": ": the transformer"
+          },
+          {
+            "index": 48,
+            "elapsed_ms": 3462.310186121613,
+            "text": " architecture and"
+          },
+          {
+            "index": 49,
+            "elapsed_ms": 3528.8602551445365,
+            "text": " the empirical"
+          },
+          {
+            "index": 50,
+            "elapsed_ms": 3573.4446281567216,
+            "text": " scaling laws that"
+          },
+          {
+            "index": 51,
+            "elapsed_ms": 3636.272792238742,
+            "text": " accompanied"
+          },
+          {
+            "index": 52,
+            "elapsed_ms": 3686.0275249928236,
+            "text": " it. As"
+          },
+          {
+            "index": 53,
+            "elapsed_ms": 3738.002985250205,
+            "text": " the"
+          },
+          {
+            "index": 54,
+            "elapsed_ms": 3791.7314441874623,
+            "text": " author"
+          },
+          {
+            "index": 55,
+            "elapsed_ms": 3903.4284381195903,
+            "text": " describes"
+          },
+          {
+            "index": 56,
+            "elapsed_ms": 3903.550658375025,
+            "text": ", researchers"
+          },
+          {
+            "index": 57,
+            "elapsed_ms": 3964.13240628317,
+            "text": " discovered"
+          },
+          {
+            "index": 58,
+            "elapsed_ms": 4010.431504342705,
+            "text": " that simply"
+          },
+          {
+            "index": 59,
+            "elapsed_ms": 4069.72882617265,
+            "text": " increasing model size and"
+          },
+          {
+            "index": 60,
+            "elapsed_ms": 4125.41614100337,
+            "text": " the volume of training"
+          },
+          {
+            "index": 61,
+            "elapsed_ms": 4182.2491232305765,
+            "text": " data produced"
+          },
+          {
+            "index": 62,
+            "elapsed_ms": 4234.824771992862,
+            "text": " not"
+          },
+          {
+            "index": 63,
+            "elapsed_ms": 4288.666147273034,
+            "text": " gradual"
+          },
+          {
+            "index": 64,
+            "elapsed_ms": 4341.659841127694,
+            "text": " improvement"
+          },
+          {
+            "index": 65,
+            "elapsed_ms": 4396.326353307813,
+            "text": " but *emerg"
+          },
+          {
+            "index": 66,
+            "elapsed_ms": 4452.377125155181,
+            "text": "ent* capabilities"
+          },
+          {
+            "index": 67,
+            "elapsed_ms": 4513.274221215397,
+            "text": "\u2014"
+          },
+          {
+            "index": 68,
+            "elapsed_ms": 4561.401579994708,
+            "text": "abilities"
+          },
+          {
+            "index": 69,
+            "elapsed_ms": 4623.8405322656035,
+            "text": " that were"
+          },
+          {
+            "index": 70,
+            "elapsed_ms": 4669.368461240083,
+            "text": " not explicitly"
+          },
+          {
+            "index": 71,
+            "elapsed_ms": 4725.392234977335,
+            "text": " programmed or"
+          },
+          {
+            "index": 72,
+            "elapsed_ms": 4777.677996084094,
+            "text": " anticipated"
+          },
+          {
+            "index": 73,
+            "elapsed_ms": 4832.251774147153,
+            "text": ", including"
+          },
+          {
+            "index": 74,
+            "elapsed_ms": 4890.348645392805,
+            "text": " in-context"
+          },
+          {
+            "index": 75,
+            "elapsed_ms": 4942.451278213412,
+            "text": " learning (perform"
+          },
+          {
+            "index": 76,
+            "elapsed_ms": 5002.4087321944535,
+            "text": "ing new"
+          },
+          {
+            "index": 77,
+            "elapsed_ms": 5059.295650105923,
+            "text": " tasks from examples"
+          },
+          {
+            "index": 78,
+            "elapsed_ms": 5107.497591059655,
+            "text": " placed"
+          },
+          {
+            "index": 79,
+            "elapsed_ms": 5163.338869344443,
+            "text": " in the"
+          },
+          {
+            "index": 80,
+            "elapsed_ms": 5221.968494355679,
+            "text": " prompt), chain"
+          },
+          {
+            "index": 81,
+            "elapsed_ms": 5278.986514080316,
+            "text": "-of-thought"
+          },
+          {
+            "index": 82,
+            "elapsed_ms": 5331.354069057852,
+            "text": " reasoning (gener"
+          },
+          {
+            "index": 83,
+            "elapsed_ms": 5399.695216212422,
+            "text": "ating intermediate"
+          },
+          {
+            "index": 84,
+            "elapsed_ms": 5441.593718249351,
+            "text": " steps"
+          },
+          {
+            "index": 85,
+            "elapsed_ms": 5515.082921367139,
+            "text": " before committing"
+          },
+          {
+            "index": 86,
+            "elapsed_ms": 5552.235962357372,
+            "text": " to an"
+          },
+          {
+            "index": 87,
+            "elapsed_ms": 5623.430897947401,
+            "text": " answer), and tool"
+          },
+          {
+            "index": 88,
+            "elapsed_ms": 5660.5790429748595,
+            "text": " use ("
+          },
+          {
+            "index": 89,
+            "elapsed_ms": 5718.599892221391,
+            "text": "inv"
+          },
+          {
+            "index": 90,
+            "elapsed_ms": 5770.334841217846,
+            "text": "oking external"
+          },
+          {
+            "index": 91,
+            "elapsed_ms": 5823.468170128763,
+            "text": " functions"
+          },
+          {
+            "index": 92,
+            "elapsed_ms": 5877.625215332955,
+            "text": " or"
+          },
+          {
+            "index": 93,
+            "elapsed_ms": 5935.037896968424,
+            "text": " APIs). These discoveries"
+          },
+          {
+            "index": 94,
+            "elapsed_ms": 5987.650058232248,
+            "text": " moved"
+          },
+          {
+            "index": 95,
+            "elapsed_ms": 6045.443055219948,
+            "text": " large"
+          },
+          {
+            "index": 96,
+            "elapsed_ms": 6101.39341512695,
+            "text": " language models from"
+          },
+          {
+            "index": 97,
+            "elapsed_ms": 6166.818610392511,
+            "text": " a"
+          },
+          {
+            "index": 98,
+            "elapsed_ms": 6208.482811227441,
+            "text": " research curiosity to"
+          },
+          {
+            "index": 99,
+            "elapsed_ms": 6264.670126140118,
+            "text": " widely"
+          },
+          {
+            "index": 100,
+            "elapsed_ms": 6317.41335708648,
+            "text": " deployed infrastructure"
+          },
+          {
+            "index": 101,
+            "elapsed_ms": 6371.6560821048915,
+            "text": ","
+          },
+          {
+            "index": 102,
+            "elapsed_ms": 6432.83201334998,
+            "text": " and"
+          },
+          {
+            "index": 103,
+            "elapsed_ms": 6484.059469308704,
+            "text": " the article"
+          },
+          {
+            "index": 104,
+            "elapsed_ms": 6539.381068199873,
+            "text": " identifies three"
+          },
+          {
+            "index": 105,
+            "elapsed_ms": 6594.33892602101,
+            "text": " dominant"
+          },
+          {
+            "index": 106,
+            "elapsed_ms": 6650.248776189983,
+            "text": " application domains:"
+          },
+          {
+            "index": 107,
+            "elapsed_ms": 6706.478642299771,
+            "text": " search engines,"
+          },
+          {
+            "index": 108,
+            "elapsed_ms": 6761.828415095806,
+            "text": " coding assistants, and"
+          },
+          {
+            "index": 109,
+            "elapsed_ms": 6827.223408035934,
+            "text": " conversational agents"
+          },
+          {
+            "index": 110,
+            "elapsed_ms": 6871.318513993174,
+            "text": ". The implicit"
+          },
+          {
+            "index": 111,
+            "elapsed_ms": 6927.664938382804,
+            "text": " argument"
+          },
+          {
+            "index": 112,
+            "elapsed_ms": 6983.50879503414,
+            "text": " of the"
+          },
+          {
+            "index": 113,
+            "elapsed_ms": 7042.293129954487,
+            "text": " background section is that"
+          },
+          {
+            "index": 114,
+            "elapsed_ms": 7093.279091175646,
+            "text": " deployment"
+          },
+          {
+            "index": 115,
+            "elapsed_ms": 7152.907947078347,
+            "text": " at"
+          },
+          {
+            "index": 116,
+            "elapsed_ms": 7201.565224211663,
+            "text": " scale followed"
+          },
+          {
+            "index": 117,
+            "elapsed_ms": 7261.195684317499,
+            "text": " from the"
+          },
+          {
+            "index": 118,
+            "elapsed_ms": 7312.3449720442295,
+            "text": " surprise"
+          },
+          {
+            "index": 119,
+            "elapsed_ms": 7368.316300213337,
+            "text": " of emergence"
+          },
+          {
+            "index": 120,
+            "elapsed_ms": 7421.268626116216,
+            "text": " rather"
+          },
+          {
+            "index": 121,
+            "elapsed_ms": 7474.865503143519,
+            "text": " than from a"
+          },
+          {
+            "index": 122,
+            "elapsed_ms": 7527.92753232643,
+            "text": " pre"
+          },
+          {
+            "index": 123,
+            "elapsed_ms": 7580.340889282525,
+            "text": "-existing"
+          },
+          {
+            "index": 124,
+            "elapsed_ms": 7634.353477973491,
+            "text": " product"
+          },
+          {
+            "index": 125,
+            "elapsed_ms": 7688.375690951943,
+            "text": " roadmap."
+          },
+          {
+            "index": 126,
+            "elapsed_ms": 7742.662002332509,
+            "text": "\n\n**Key"
+          },
+          {
+            "index": 127,
+            "elapsed_ms": 7804.698684252799,
+            "text": " Technical Contributions.** The"
+          },
+          {
+            "index": 128,
+            "elapsed_ms": 7852.5973609648645,
+            "text": " article"
+          },
+          {
+            "index": 129,
+            "elapsed_ms": 7908.82602520287,
+            "text": " organ"
+          },
+          {
+            "index": 130,
+            "elapsed_ms": 7963.7602982111275,
+            "text": "izes the"
+          },
+          {
+            "index": 131,
+            "elapsed_ms": 8020.320812240243,
+            "text": " technical story"
+          },
+          {
+            "index": 132,
+            "elapsed_ms": 8078.3411813899875,
+            "text": " into four distinct"
+          },
+          {
+            "index": 133,
+            "elapsed_ms": 8135.34221611917,
+            "text": " advances"
+          },
+          {
+            "index": 134,
+            "elapsed_ms": 8192.256876267493,
+            "text": "."
+          },
+          {
+            "index": 135,
+            "elapsed_ms": 8245.4474424012,
+            "text": " First, attention mechanisms"
+          },
+          {
+            "index": 136,
+            "elapsed_ms": 8301.505633164197,
+            "text": " remain"
+          },
+          {
+            "index": 137,
+            "elapsed_ms": 8354.333561379462,
+            "text": " the architectural"
+          },
+          {
+            "index": 138,
+            "elapsed_ms": 8410.319247283041,
+            "text": " foundation"
+          },
+          {
+            "index": 139,
+            "elapsed_ms": 8464.308241382241,
+            "text": " on which everything"
+          },
+          {
+            "index": 140,
+            "elapsed_ms": 8521.333849988878,
+            "text": " else rests."
+          },
+          {
+            "index": 141,
+            "elapsed_ms": 8575.611517298967,
+            "text": " Second, pre"
+          },
+          {
+            "index": 142,
+            "elapsed_ms": 8631.442334037274,
+            "text": "-training on vast"
+          },
+          {
+            "index": 143,
+            "elapsed_ms": 8704.94934124872,
+            "text": " unlabeled corpor"
+          },
+          {
+            "index": 144,
+            "elapsed_ms": 8742.194488178939,
+            "text": "a eliminated"
+          },
+          {
+            "index": 145,
+            "elapsed_ms": 8795.507558155805,
+            "text": " the need for"
+          },
+          {
+            "index": 146,
+            "elapsed_ms": 8864.310313947499,
+            "text": " task-specific labeled"
+          },
+          {
+            "index": 147,
+            "elapsed_ms": 8904.81086820364,
+            "text": " datasets"
+          },
+          {
+            "index": 148,
+            "elapsed_ms": 8959.751245100051,
+            "text": ", allowing"
+          },
+          {
+            "index": 149,
+            "elapsed_ms": 9012.714729178697,
+            "text": " a single model to"
+          },
+          {
+            "index": 150,
+            "elapsed_ms": 9066.3141021505,
+            "text": " serve as"
+          },
+          {
+            "index": 151,
+            "elapsed_ms": 9124.277984257787,
+            "text": " a general"
+          },
+          {
+            "index": 152,
+            "elapsed_ms": 9180.2728921175,
+            "text": "-purpose starting"
+          },
+          {
+            "index": 153,
+            "elapsed_ms": 9248.826498165727,
+            "text": " point. Third"
+          },
+          {
+            "index": 154,
+            "elapsed_ms": 9291.349131148309,
+            "text": ", alignment"
+          },
+          {
+            "index": 155,
+            "elapsed_ms": 9346.387173049152,
+            "text": " via"
+          },
+          {
+            "index": 156,
+            "elapsed_ms": 9402.397306170315,
+            "text": " reinforcement learning from human"
+          },
+          {
+            "index": 157,
+            "elapsed_ms": 9456.380843184888,
+            "text": " feedback shaped"
+          },
+          {
+            "index": 158,
+            "elapsed_ms": 9513.164753094316,
+            "text": " raw"
+          },
+          {
+            "index": 159,
+            "elapsed_ms": 9567.375268321484,
+            "text": " pretrained"
+          },
+          {
+            "index": 160,
+            "elapsed_ms": 9621.64167035371,
+            "text": " models into systems"
+          },
+          {
+            "index": 161,
+            "elapsed_ms": 9675.649772398174,
+            "text": " that follow"
+          },
+          {
+            "index": 162,
+            "elapsed_ms": 9731.36836802587,
+            "text": " instructions and"
+          },
+          {
+            "index": 163,
+            "elapsed_ms": 9796.283533331007,
+            "text": " respond"
+          },
+          {
+            "index": 164,
+            "elapsed_ms": 9838.192249182612,
+            "text": " help"
+          },
+          {
+            "index": 165,
+            "elapsed_ms": 9891.459856182337,
+            "text": "fully."
+          },
+          {
+            "index": 166,
+            "elapsed_ms": 9956.090436317027,
+            "text": " Fourth, mixture"
+          },
+          {
+            "index": 167,
+            "elapsed_ms": 10002.297080121934,
+            "text": "-of-exp"
+          },
+          {
+            "index": 168,
+            "elapsed_ms": 10062.216588295996,
+            "text": "erts architectures"
+          },
+          {
+            "index": 169,
+            "elapsed_ms": 10120.78488431871,
+            "text": " are"
+          },
+          {
+            "index": 170,
+            "elapsed_ms": 10174.295668955892,
+            "text": " highlighted"
+          },
+          {
+            "index": 171,
+            "elapsed_ms": 10229.33712694794,
+            "text": " as a structural"
+          },
+          {
+            "index": 172,
+            "elapsed_ms": 10284.223749302328,
+            "text": " innovation that decouples"
+          },
+          {
+            "index": 173,
+            "elapsed_ms": 10343.27801130712,
+            "text": " total parameter count"
+          },
+          {
+            "index": 174,
+            "elapsed_ms": 10395.36552829668,
+            "text": " from active computation per"
+          },
+          {
+            "index": 175,
+            "elapsed_ms": 10450.315437279642,
+            "text": " token"
+          },
+          {
+            "index": 176,
+            "elapsed_ms": 10508.841135073453,
+            "text": "\u2014meaning"
+          },
+          {
+            "index": 177,
+            "elapsed_ms": 10560.740479268134,
+            "text": " a model can hold"
+          },
+          {
+            "index": 178,
+            "elapsed_ms": 10627.00405716896,
+            "text": " more"
+          },
+          {
+            "index": 179,
+            "elapsed_ms": 10672.468166332692,
+            "text": " knowledge without"
+          },
+          {
+            "index": 180,
+            "elapsed_ms": 10727.8245780617,
+            "text": " paying"
+          },
+          {
+            "index": 181,
+            "elapsed_ms": 10784.411534201354,
+            "text": " the full"
+          },
+          {
+            "index": 182,
+            "elapsed_ms": 10841.196862980723,
+            "text": " inference cost of that"
+          },
+          {
+            "index": 183,
+            "elapsed_ms": 10951.796859037131,
+            "text": " knowledge on"
+          },
+          {
+            "index": 184,
+            "elapsed_ms": 10951.934294309467,
+            "text": " every forward pass."
+          },
+          {
+            "index": 185,
+            "elapsed_ms": 11003.043842036277,
+            "text": " The article is careful"
+          },
+          {
+            "index": 186,
+            "elapsed_ms": 11077.40631327033,
+            "text": " to note that these"
+          },
+          {
+            "index": 187,
+            "elapsed_ms": 11111.774563323706,
+            "text": " gains"
+          },
+          {
+            "index": 188,
+            "elapsed_ms": 11187.9639942199,
+            "text": " came"
+          },
+          {
+            "index": 189,
+            "elapsed_ms": 11222.42870228365,
+            "text": " with a cost"
+          },
+          {
+            "index": 190,
+            "elapsed_ms": 11281.112551223487,
+            "text": ": each"
+          },
+          {
+            "index": 191,
+            "elapsed_ms": 11337.38851500675,
+            "text": " advance improved"
+          },
+          {
+            "index": 192,
+            "elapsed_ms": 11395.094431005418,
+            "text": " fluency, factual"
+          },
+          {
+            "index": 193,
+            "elapsed_ms": 11450.785343069583,
+            "text": " recall, and instruction"
+          },
+          {
+            "index": 194,
+            "elapsed_ms": 11501.344428397715,
+            "text": " following, while"
+          },
+          {
+            "index": 195,
+            "elapsed_ms": 11554.401203989983,
+            "text": " simultaneously intens"
+          },
+          {
+            "index": 196,
+            "elapsed_ms": 11608.487628400326,
+            "text": "ifying concerns"
+          },
+          {
+            "index": 197,
+            "elapsed_ms": 11663.508268073201,
+            "text": " about compute"
+          },
+          {
+            "index": 198,
+            "elapsed_ms": 11718.493422959,
+            "text": " expense"
+          },
+          {
+            "index": 199,
+            "elapsed_ms": 11772.623474244028,
+            "text": " and energy consumption."
+          },
+          {
+            "index": 200,
+            "elapsed_ms": 11829.503067303449,
+            "text": "\n\n**Experimental"
+          },
+          {
+            "index": 201,
+            "elapsed_ms": 11883.747232146561,
+            "text": " Results.** On"
+          },
+          {
+            "index": 202,
+            "elapsed_ms": 11939.279410988092,
+            "text": " the empirical side"
+          },
+          {
+            "index": 203,
+            "elapsed_ms": 11993.58134297654,
+            "text": ", the article"
+          },
+          {
+            "index": 204,
+            "elapsed_ms": 12053.296543192118,
+            "text": " reports a nuanced"
+          },
+          {
+            "index": 205,
+            "elapsed_ms": 12107.307270169258,
+            "text": " picture"
+          },
+          {
+            "index": 206,
+            "elapsed_ms": 12161.473093088716,
+            "text": " rather than a"
+          },
+          {
+            "index": 207,
+            "elapsed_ms": 12217.393467202783,
+            "text": " simple endorsement of"
+          },
+          {
+            "index": 208,
+            "elapsed_ms": 12273.284415248781,
+            "text": " \""
+          },
+          {
+            "index": 209,
+            "elapsed_ms": 12328.396052122116,
+            "text": "more is better"
+          },
+          {
+            "index": 210,
+            "elapsed_ms": 12384.709576144814,
+            "text": ".\" Scaling"
+          },
+          {
+            "index": 211,
+            "elapsed_ms": 12440.33844396472,
+            "text": " continues to yield"
+          },
+          {
+            "index": 212,
+            "elapsed_ms": 12499.988071154803,
+            "text": " measurable improvements in both"
+          },
+          {
+            "index": 213,
+            "elapsed_ms": 12548.368939198554,
+            "text": " perplexity and"
+          },
+          {
+            "index": 214,
+            "elapsed_ms": 12604.033078067005,
+            "text": " downstream benchmark"
+          },
+          {
+            "index": 215,
+            "elapsed_ms": 12658.33850717172,
+            "text": " performance, confirming"
+          },
+          {
+            "index": 216,
+            "elapsed_ms": 12712.434533052146,
+            "text": " that the scaling"
+          },
+          {
+            "index": 217,
+            "elapsed_ms": 12768.390668090433,
+            "text": " relationship"
+          },
+          {
+            "index": 218,
+            "elapsed_ms": 12823.39087408036,
+            "text": " has"
+          },
+          {
+            "index": 219,
+            "elapsed_ms": 12877.407781314105,
+            "text": " not yet broken"
+          },
+          {
+            "index": 220,
+            "elapsed_ms": 12931.415470317006,
+            "text": " down."
+          },
+          {
+            "index": 221,
+            "elapsed_ms": 12987.93041612953,
+            "text": " However, the"
+          },
+          {
+            "index": 222,
+            "elapsed_ms": 13041.765876114368,
+            "text": " author notes that"
+          },
+          {
+            "index": 223,
+            "elapsed_ms": 13095.387415960431,
+            "text": " returns"
+          },
+          {
+            "index": 224,
+            "elapsed_ms": 13153.332286980003,
+            "text": " are"
+          },
+          {
+            "index": 225,
+            "elapsed_ms": 13206.641380209476,
+            "text": " *"
+          },
+          {
+            "index": 226,
+            "elapsed_ms": 13265.956236049533,
+            "text": "diminishing"
+          },
+          {
+            "index": 227,
+            "elapsed_ms": 13320.77867211774,
+            "text": "* on"
+          }
+        ],
+        "tool_calls": [],
+        "tool_latency_ms": null,
+        "prompt_tokens": null,
+        "finish_reason": "length"
+      }
+    ]
+  }
+}

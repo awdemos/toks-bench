@@ -4,6 +4,10 @@
 
 ## Example results
 
+Raw per-run JSON and aggregate tables from a Spark Qwen4 run are archived in
+[docs/benchmarks/spark-qwen4/](docs/benchmarks/spark-qwen4/) so the published
+numbers can be inspected and recomputed directly.
+
 Dashboard overview:
 
 <a href="docs/assets/dashboard-screenshot.png"><img src="docs/assets/dashboard-screenshot.png" alt="Dashboard screenshot" width="600"></a>
@@ -57,28 +61,35 @@ ruff check .
 
 ## Quick start
 
+The stock `config.yaml` includes LAN endpoints (such as `192.168.x.x`) that the
+SSRF guard blocks by default, so pass `--allow-internal-urls` when using the
+stock config. You can omit that flag once all provider `base_url` entries use
+`localhost` or loopback addresses.
+
 Run one prompt against one configured provider:
 
 ```bash
-toks-bench --provider llama-server-qwen --prompt short
+toks-bench --allow-internal-urls --provider llama-server-qwen --prompt short
 ```
 
-Sweep every configured provider:
+Sweep every configured provider (endpoints in the stock config that are not
+running on your network will fail unless pruned from `config.yaml`):
 
 ```bash
-toks-bench --prompt short --all
+toks-bench --allow-internal-urls --prompt short --all
 ```
 
-Write JSON so you can aggregate or replot it later:
+Write JSON so you can aggregate or replot it later (parent directories are
+created automatically):
 
 ```bash
-toks-bench --provider llama-server-qwen --prompt short --format json --output results/llama-server-qwen-short.json
+toks-bench --allow-internal-urls --provider llama-server-qwen --prompt short --format json --output results/llama-server-qwen-short.json
 ```
 
 Change the number of runs or the output length for a quick experiment:
 
 ```bash
-toks-bench --provider vllm-qwen-fp8 --prompt long --runs 5 --max-tokens 256
+toks-bench --allow-internal-urls --provider vllm-qwen-fp8 --prompt long --runs 5 --max-tokens 256
 ```
 
 Prompts that have a `tools` block in `config.yaml` are benchmarked in tool-calling mode automatically; `--mode tool` forces it.
@@ -113,7 +124,7 @@ From the repository root, with the virtualenv active:
 mkdir -p results/full
 
 for prompt in short medium long code tool; do
-  toks-bench --prompt "$prompt" --all --format json \
+  toks-bench --allow-internal-urls --prompt "$prompt" --all --format json \
     --output "results/full/all-${prompt}.json"
 done
 
@@ -169,7 +180,10 @@ Throughput depends on driver, CUDA, server version, GPU clocks, quantization, an
 
 ## License
 
-MIT, see [LICENSE](LICENSE). For security issues, see [SECURITY.md](SECURITY.md).
+Source-available under the **MIT + NO CLAUDE + NO OPENAI License (MITNCOAI-1.0)**.
+It is not an OSI-approved open source license. See [LICENSE](LICENSE) for the
+controlling terms, including the Excluded Parties restrictions. For security
+issues, see [SECURITY.md](SECURITY.md).
 
 ---
 

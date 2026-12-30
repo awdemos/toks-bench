@@ -1,0 +1,3758 @@
+{
+  "vllm-qwen4-spark": {
+    "aggregate": {
+      "runs": 5,
+      "output_tokens_mean": 147.2,
+      "output_tokens_p95": 158,
+      "ttft_ms_mean": 252.4517061188817,
+      "ttft_ms_p95": 118.85542888194323,
+      "tpot_ms_mean": 49.23419344438745,
+      "tpot_ms_p95": 49.30525617865361,
+      "tok_per_sec_mean": 19.687762344889293,
+      "tok_per_sec_median": 20.167750082485494,
+      "tok_per_sec_p95": 20.21339528116964,
+      "tok_per_sec_std": 1.1232544827674655,
+      "tool_calls_mean": 0,
+      "finish_reasons": {
+        "stop": 5
+      }
+    },
+    "runs": [
+      {
+        "output_tokens": 112,
+        "ttft_ms": 838.4407889097929,
+        "total_ms": 6333.944891113788,
+        "token_timestamps": [
+          {
+            "index": 0,
+            "elapsed_ms": 838.7100240215659,
+            "text": "The"
+          },
+          {
+            "index": 1,
+            "elapsed_ms": 883.1316251307726,
+            "text": " user wants"
+          },
+          {
+            "index": 2,
+            "elapsed_ms": 986.1810291185975,
+            "text": " a one-"
+          },
+          {
+            "index": 3,
+            "elapsed_ms": 986.3814432173967,
+            "text": "paragraph explanation of"
+          },
+          {
+            "index": 4,
+            "elapsed_ms": 1034.2657011933625,
+            "text": " photosynthesis. Straight"
+          },
+          {
+            "index": 5,
+            "elapsed_ms": 1080.32820886001,
+            "text": "forward:"
+          },
+          {
+            "index": 6,
+            "elapsed_ms": 1130.1579880528152,
+            "text": " give"
+          },
+          {
+            "index": 7,
+            "elapsed_ms": 1177.2184539586306,
+            "text": " a clear, accurate"
+          },
+          {
+            "index": 8,
+            "elapsed_ms": 1225.2191151492298,
+            "text": ", single"
+          },
+          {
+            "index": 9,
+            "elapsed_ms": 1275.5786632187665,
+            "text": "-paragraph"
+          },
+          {
+            "index": 10,
+            "elapsed_ms": 1325.3222182393074,
+            "text": " explanation. Include"
+          },
+          {
+            "index": 11,
+            "elapsed_ms": 1373.5510050319135,
+            "text": " light-dependent"
+          },
+          {
+            "index": 12,
+            "elapsed_ms": 1422.7660209871829,
+            "text": " reactions and Calvin"
+          },
+          {
+            "index": 13,
+            "elapsed_ms": 1472.6613680832088,
+            "text": " cycle, inputs"
+          },
+          {
+            "index": 14,
+            "elapsed_ms": 1520.0846521183848,
+            "text": "/outputs"
+          },
+          {
+            "index": 15,
+            "elapsed_ms": 1569.1589741036296,
+            "text": ", location"
+          },
+          {
+            "index": 16,
+            "elapsed_ms": 1621.1304608732462,
+            "text": " ("
+          },
+          {
+            "index": 17,
+            "elapsed_ms": 1671.153442002833,
+            "text": "chloroplast"
+          },
+          {
+            "index": 18,
+            "elapsed_ms": 1719.3053560331464,
+            "text": "s, th"
+          },
+          {
+            "index": 19,
+            "elapsed_ms": 1771.3784892112017,
+            "text": "ylak"
+          },
+          {
+            "index": 20,
+            "elapsed_ms": 1821.6951028443873,
+            "text": "oids"
+          },
+          {
+            "index": 21,
+            "elapsed_ms": 1868.1192160584033,
+            "text": ", st"
+          },
+          {
+            "index": 22,
+            "elapsed_ms": 1917.0671310275793,
+            "text": "roma), pig"
+          },
+          {
+            "index": 23,
+            "elapsed_ms": 1965.1347808539867,
+            "text": "ments, overall"
+          },
+          {
+            "index": 24,
+            "elapsed_ms": 2017.2275062650442,
+            "text": " equation. Keep"
+          },
+          {
+            "index": 25,
+            "elapsed_ms": 2064.0384540893137,
+            "text": " it one"
+          },
+          {
+            "index": 26,
+            "elapsed_ms": 2118.3389788493514,
+            "text": " paragraph,"
+          },
+          {
+            "index": 27,
+            "elapsed_ms": 2163.397646974772,
+            "text": " reasonably concise but"
+          },
+          {
+            "index": 28,
+            "elapsed_ms": 2214.2299809493124,
+            "text": " complete"
+          },
+          {
+            "index": 29,
+            "elapsed_ms": 2262.145291082561,
+            "text": "Photos."
+          },
+          {
+            "index": 30,
+            "elapsed_ms": 2312.10567522794,
+            "text": "ynthesis is"
+          },
+          {
+            "index": 31,
+            "elapsed_ms": 2359.115146100521,
+            "text": " the process by which"
+          },
+          {
+            "index": 32,
+            "elapsed_ms": 2409.748325124383,
+            "text": " plants, algae"
+          },
+          {
+            "index": 33,
+            "elapsed_ms": 2455.977769102901,
+            "text": ", and"
+          },
+          {
+            "index": 34,
+            "elapsed_ms": 2505.2927820943296,
+            "text": " certain bacteria convert"
+          },
+          {
+            "index": 35,
+            "elapsed_ms": 2553.8332108408213,
+            "text": " light energy into"
+          },
+          {
+            "index": 36,
+            "elapsed_ms": 2603.7365328520536,
+            "text": " chemical energy stored"
+          },
+          {
+            "index": 37,
+            "elapsed_ms": 2650.3422311507165,
+            "text": " in sugars"
+          },
+          {
+            "index": 38,
+            "elapsed_ms": 2699.1010061465204,
+            "text": ". It"
+          },
+          {
+            "index": 39,
+            "elapsed_ms": 2748.2162630185485,
+            "text": " takes"
+          },
+          {
+            "index": 40,
+            "elapsed_ms": 2796.0539450868964,
+            "text": " place in"
+          },
+          {
+            "index": 41,
+            "elapsed_ms": 2845.738868229091,
+            "text": " chlor"
+          },
+          {
+            "index": 42,
+            "elapsed_ms": 2893.0620178580284,
+            "text": "oplasts, using"
+          },
+          {
+            "index": 43,
+            "elapsed_ms": 2941.134728025645,
+            "text": " the"
+          },
+          {
+            "index": 44,
+            "elapsed_ms": 2990.0277671404183,
+            "text": " green"
+          },
+          {
+            "index": 45,
+            "elapsed_ms": 3047.9223700240254,
+            "text": " pigment chlorophyll"
+          },
+          {
+            "index": 46,
+            "elapsed_ms": 3086.140200961381,
+            "text": " to capture sunlight"
+          },
+          {
+            "index": 47,
+            "elapsed_ms": 3136.9557259604335,
+            "text": "."
+          },
+          {
+            "index": 48,
+            "elapsed_ms": 3188.2978109642863,
+            "text": " The process"
+          },
+          {
+            "index": 49,
+            "elapsed_ms": 3233.0474932678044,
+            "text": " occurs in two"
+          },
+          {
+            "index": 50,
+            "elapsed_ms": 3283.895527012646,
+            "text": " linked stages:"
+          },
+          {
+            "index": 51,
+            "elapsed_ms": 3331.137642264366,
+            "text": " first"
+          },
+          {
+            "index": 52,
+            "elapsed_ms": 3380.8957170695066,
+            "text": ", the"
+          },
+          {
+            "index": 53,
+            "elapsed_ms": 3431.3099118880928,
+            "text": " light"
+          },
+          {
+            "index": 54,
+            "elapsed_ms": 3478.0328958295286,
+            "text": "-dependent reactions in"
+          },
+          {
+            "index": 55,
+            "elapsed_ms": 3527.9353060759604,
+            "text": " the thylak"
+          },
+          {
+            "index": 56,
+            "elapsed_ms": 3583.7208149023354,
+            "text": "oid membranes"
+          },
+          {
+            "index": 57,
+            "elapsed_ms": 3628.7211659364402,
+            "text": ", where water"
+          },
+          {
+            "index": 58,
+            "elapsed_ms": 3679.9314841628075,
+            "text": " molecules are"
+          },
+          {
+            "index": 59,
+            "elapsed_ms": 3726.5786449424922,
+            "text": " split by light"
+          },
+          {
+            "index": 60,
+            "elapsed_ms": 3775.036823004484,
+            "text": " energy,"
+          },
+          {
+            "index": 61,
+            "elapsed_ms": 3822.1299862489104,
+            "text": " releasing oxygen as"
+          },
+          {
+            "index": 62,
+            "elapsed_ms": 3874.0830831229687,
+            "text": " a by"
+          },
+          {
+            "index": 63,
+            "elapsed_ms": 3922.9899868369102,
+            "text": "product and"
+          },
+          {
+            "index": 64,
+            "elapsed_ms": 3973.654849920422,
+            "text": " generating energy"
+          },
+          {
+            "index": 65,
+            "elapsed_ms": 4023.084936197847,
+            "text": "-c"
+          },
+          {
+            "index": 66,
+            "elapsed_ms": 4069.252355955541,
+            "text": "arrying molecules"
+          },
+          {
+            "index": 67,
+            "elapsed_ms": 4118.935949169099,
+            "text": " ATP"
+          },
+          {
+            "index": 68,
+            "elapsed_ms": 4169.093715026975,
+            "text": " and NADPH"
+          },
+          {
+            "index": 69,
+            "elapsed_ms": 4215.068670921028,
+            "text": "; then"
+          },
+          {
+            "index": 70,
+            "elapsed_ms": 4265.975323971361,
+            "text": ", the"
+          },
+          {
+            "index": 71,
+            "elapsed_ms": 4316.51712814346,
+            "text": " light-independent reactions"
+          },
+          {
+            "index": 72,
+            "elapsed_ms": 4363.165489863604,
+            "text": " (the"
+          },
+          {
+            "index": 73,
+            "elapsed_ms": 4412.343388888985,
+            "text": " Calvin cycle) in"
+          },
+          {
+            "index": 74,
+            "elapsed_ms": 4467.233628034592,
+            "text": " the stroma"
+          },
+          {
+            "index": 75,
+            "elapsed_ms": 4509.965137112886,
+            "text": ", where that"
+          },
+          {
+            "index": 76,
+            "elapsed_ms": 4558.04947623983,
+            "text": " ATP and N"
+          },
+          {
+            "index": 77,
+            "elapsed_ms": 4615.171138197184,
+            "text": "ADPH power"
+          },
+          {
+            "index": 78,
+            "elapsed_ms": 4657.156670000404,
+            "text": " the fixation"
+          },
+          {
+            "index": 79,
+            "elapsed_ms": 4704.863901250064,
+            "text": " of carbon dioxide"
+          },
+          {
+            "index": 80,
+            "elapsed_ms": 4752.766584046185,
+            "text": " into glucose"
+          },
+          {
+            "index": 81,
+            "elapsed_ms": 4802.746288012713,
+            "text": "."
+          },
+          {
+            "index": 82,
+            "elapsed_ms": 4853.9703958667815,
+            "text": " Sum"
+          },
+          {
+            "index": 83,
+            "elapsed_ms": 4900.035461876541,
+            "text": "marized"
+          },
+          {
+            "index": 84,
+            "elapsed_ms": 4947.054882068187,
+            "text": " overall, the"
+          },
+          {
+            "index": 85,
+            "elapsed_ms": 4997.685695067048,
+            "text": " reaction"
+          },
+          {
+            "index": 86,
+            "elapsed_ms": 5046.619419939816,
+            "text": " is"
+          },
+          {
+            "index": 87,
+            "elapsed_ms": 5094.366024248302,
+            "text": " "
+          },
+          {
+            "index": 88,
+            "elapsed_ms": 5148.9837490953505,
+            "text": "6CO\u2082"
+          },
+          {
+            "index": 89,
+            "elapsed_ms": 5196.954219136387,
+            "text": " + 6H"
+          },
+          {
+            "index": 90,
+            "elapsed_ms": 5241.039379034191,
+            "text": "\u2082O +"
+          },
+          {
+            "index": 91,
+            "elapsed_ms": 5289.649644866586,
+            "text": " light energy \u2192"
+          },
+          {
+            "index": 92,
+            "elapsed_ms": 5338.75391818583,
+            "text": " C\u2086"
+          },
+          {
+            "index": 93,
+            "elapsed_ms": 5390.433764085174,
+            "text": "H\u2081"
+          },
+          {
+            "index": 94,
+            "elapsed_ms": 5436.04248482734,
+            "text": "\u2082O"
+          },
+          {
+            "index": 95,
+            "elapsed_ms": 5484.154853969812,
+            "text": "\u2086 +"
+          },
+          {
+            "index": 96,
+            "elapsed_ms": 5532.990061212331,
+            "text": " 6O\u2082"
+          },
+          {
+            "index": 97,
+            "elapsed_ms": 5583.058235235512,
+            "text": " \u2014"
+          },
+          {
+            "index": 98,
+            "elapsed_ms": 5636.156586930156,
+            "text": " carbon"
+          },
+          {
+            "index": 99,
+            "elapsed_ms": 5685.12857099995,
+            "text": " dioxide and"
+          },
+          {
+            "index": 100,
+            "elapsed_ms": 5733.5255281068385,
+            "text": " water are"
+          },
+          {
+            "index": 101,
+            "elapsed_ms": 5781.493709888309,
+            "text": " transformed into sugar"
+          },
+          {
+            "index": 102,
+            "elapsed_ms": 5829.959922004491,
+            "text": " and oxygen,"
+          },
+          {
+            "index": 103,
+            "elapsed_ms": 5878.033496905118,
+            "text": " forming"
+          },
+          {
+            "index": 104,
+            "elapsed_ms": 5929.993194062263,
+            "text": " the foundation"
+          },
+          {
+            "index": 105,
+            "elapsed_ms": 5977.054325863719,
+            "text": " of nearly all"
+          },
+          {
+            "index": 106,
+            "elapsed_ms": 6028.092227876186,
+            "text": " life"
+          },
+          {
+            "index": 107,
+            "elapsed_ms": 6075.025414116681,
+            "text": " on Earth by"
+          },
+          {
+            "index": 108,
+            "elapsed_ms": 6123.110536951572,
+            "text": " supplying both food"
+          },
+          {
+            "index": 109,
+            "elapsed_ms": 6172.100882045925,
+            "text": " and the"
+          },
+          {
+            "index": 110,
+            "elapsed_ms": 6221.014700829983,
+            "text": " oxygen"
+          },
+          {
+            "index": 111,
+            "elapsed_ms": 6270.988108124584,
+            "text": " we breathe."
+          }
+        ],
+        "tool_calls": [],
+        "tool_latency_ms": null,
+        "prompt_tokens": null,
+        "finish_reason": "stop"
+      },
+      {
+        "output_tokens": 158,
+        "ttft_ms": 100.77287955209613,
+        "total_ms": 7816.5987357497215,
+        "token_timestamps": [
+          {
+            "index": 0,
+            "elapsed_ms": 101.94188077002764,
+            "text": "The"
+          },
+          {
+            "index": 1,
+            "elapsed_ms": 151.70623688027263,
+            "text": " user wants"
+          },
+          {
+            "index": 2,
+            "elapsed_ms": 199.7623206116259,
+            "text": " a one-"
+          },
+          {
+            "index": 3,
+            "elapsed_ms": 250.7072538137436,
+            "text": "paragraph explanation of"
+          },
+          {
+            "index": 4,
+            "elapsed_ms": 300.1247067004442,
+            "text": " photosynthesis. Straight"
+          },
+          {
+            "index": 5,
+            "elapsed_ms": 348.5040576197207,
+            "text": "forward request"
+          },
+          {
+            "index": 6,
+            "elapsed_ms": 448.18743970245123,
+            "text": ". Give"
+          },
+          {
+            "index": 7,
+            "elapsed_ms": 448.3048636466265,
+            "text": " a clear, accurate"
+          },
+          {
+            "index": 8,
+            "elapsed_ms": 492.69276671111584,
+            "text": ", reasonably"
+          },
+          {
+            "index": 9,
+            "elapsed_ms": 542.8735008463264,
+            "text": " complete"
+          },
+          {
+            "index": 10,
+            "elapsed_ms": 591.8421656824648,
+            "text": " paragraph.\n\nKey"
+          },
+          {
+            "index": 11,
+            "elapsed_ms": 641.1516419611871,
+            "text": " elements"
+          },
+          {
+            "index": 12,
+            "elapsed_ms": 689.8236516863108,
+            "text": ": light"
+          },
+          {
+            "index": 13,
+            "elapsed_ms": 738.8753029517829,
+            "text": "-dependent reactions"
+          },
+          {
+            "index": 14,
+            "elapsed_ms": 790.5006627552211,
+            "text": " in th"
+          },
+          {
+            "index": 15,
+            "elapsed_ms": 835.9671528451145,
+            "text": "ylak"
+          },
+          {
+            "index": 16,
+            "elapsed_ms": 883.8464426808059,
+            "text": "oid membranes"
+          },
+          {
+            "index": 17,
+            "elapsed_ms": 932.8380855731666,
+            "text": ", light"
+          },
+          {
+            "index": 18,
+            "elapsed_ms": 980.8832057751715,
+            "text": " energy"
+          },
+          {
+            "index": 19,
+            "elapsed_ms": 1030.0203766673803,
+            "text": " absorbed by chlor"
+          },
+          {
+            "index": 20,
+            "elapsed_ms": 1076.9435069523752,
+            "text": "ophyll"
+          },
+          {
+            "index": 21,
+            "elapsed_ms": 1126.9655455835164,
+            "text": ", water"
+          },
+          {
+            "index": 22,
+            "elapsed_ms": 1176.922789774835,
+            "text": " split"
+          },
+          {
+            "index": 23,
+            "elapsed_ms": 1222.813278902322,
+            "text": " (phot"
+          },
+          {
+            "index": 24,
+            "elapsed_ms": 1271.7625247314572,
+            "text": "olysis) releasing"
+          },
+          {
+            "index": 25,
+            "elapsed_ms": 1324.9872447922826,
+            "text": " O2, ATP"
+          },
+          {
+            "index": 26,
+            "elapsed_ms": 1372.852174565196,
+            "text": " and NAD"
+          },
+          {
+            "index": 27,
+            "elapsed_ms": 1422.276937868446,
+            "text": "PH produced"
+          },
+          {
+            "index": 28,
+            "elapsed_ms": 1469.9006876908243,
+            "text": ","
+          },
+          {
+            "index": 29,
+            "elapsed_ms": 1518.8757539726794,
+            "text": " electron transport chain,"
+          },
+          {
+            "index": 30,
+            "elapsed_ms": 1566.9210627675056,
+            "text": " chem"
+          },
+          {
+            "index": 31,
+            "elapsed_ms": 1617.170324549079,
+            "text": "iosmos"
+          },
+          {
+            "index": 32,
+            "elapsed_ms": 1667.8295396268368,
+            "text": "is;"
+          },
+          {
+            "index": 33,
+            "elapsed_ms": 1716.8557588011026,
+            "text": " Calvin"
+          },
+          {
+            "index": 34,
+            "elapsed_ms": 1769.1914485767484,
+            "text": " cycle in"
+          },
+          {
+            "index": 35,
+            "elapsed_ms": 1814.8114387877285,
+            "text": " stroma fixes"
+          },
+          {
+            "index": 36,
+            "elapsed_ms": 1862.9669356159866,
+            "text": " CO2 via"
+          },
+          {
+            "index": 37,
+            "elapsed_ms": 1911.8982376530766,
+            "text": " RuBis"
+          },
+          {
+            "index": 38,
+            "elapsed_ms": 1959.0003457851708,
+            "text": "CO using"
+          },
+          {
+            "index": 39,
+            "elapsed_ms": 2007.8678079880774,
+            "text": " ATP and"
+          },
+          {
+            "index": 40,
+            "elapsed_ms": 2055.8386775664985,
+            "text": " NADPH to"
+          },
+          {
+            "index": 41,
+            "elapsed_ms": 2104.1724076494575,
+            "text": " make G"
+          },
+          {
+            "index": 42,
+            "elapsed_ms": 2153.677913825959,
+            "text": "3P"
+          },
+          {
+            "index": 43,
+            "elapsed_ms": 2201.7812076956034,
+            "text": "/gl"
+          },
+          {
+            "index": 44,
+            "elapsed_ms": 2257.0004798471928,
+            "text": "ucose."
+          },
+          {
+            "index": 45,
+            "elapsed_ms": 2314.2392467707396,
+            "text": " Overall equation:"
+          },
+          {
+            "index": 46,
+            "elapsed_ms": 2346.900057978928,
+            "text": " 6CO"
+          },
+          {
+            "index": 47,
+            "elapsed_ms": 2395.3007175587118,
+            "text": "2 + "
+          },
+          {
+            "index": 48,
+            "elapsed_ms": 2446.3757988996804,
+            "text": "6H2O"
+          },
+          {
+            "index": 49,
+            "elapsed_ms": 2494.4850727915764,
+            "text": " + light \u2192"
+          },
+          {
+            "index": 50,
+            "elapsed_ms": 2541.2586298771203,
+            "text": " C6H"
+          },
+          {
+            "index": 51,
+            "elapsed_ms": 2588.9440895989537,
+            "text": "12O"
+          },
+          {
+            "index": 52,
+            "elapsed_ms": 2636.873055715114,
+            "text": "6 + "
+          },
+          {
+            "index": 53,
+            "elapsed_ms": 2686.4016139879823,
+            "text": "6O"
+          },
+          {
+            "index": 54,
+            "elapsed_ms": 2735.8950646594167,
+            "text": "2. Mention"
+          },
+          {
+            "index": 55,
+            "elapsed_ms": 2784.8857417702675,
+            "text": " ecological"
+          },
+          {
+            "index": 56,
+            "elapsed_ms": 2834.5042360015213,
+            "text": " significance."
+          },
+          {
+            "index": 57,
+            "elapsed_ms": 2884.479734580964,
+            "text": "\n\nOne"
+          },
+          {
+            "index": 58,
+            "elapsed_ms": 2933.544998988509,
+            "text": " paragraph,"
+          },
+          {
+            "index": 59,
+            "elapsed_ms": 2981.9356026127934,
+            "text": " moderate length \u2014"
+          },
+          {
+            "index": 60,
+            "elapsed_ms": 3031.5910619683564,
+            "text": " maybe "
+          },
+          {
+            "index": 61,
+            "elapsed_ms": 3079.9727495759726,
+            "text": "120-"
+          },
+          {
+            "index": 62,
+            "elapsed_ms": 3129.9773450009525,
+            "text": "18"
+          },
+          {
+            "index": 63,
+            "elapsed_ms": 3180.384183768183,
+            "text": "0 words."
+          },
+          {
+            "index": 64,
+            "elapsed_ms": 3230.201856698841,
+            "text": "Photos"
+          },
+          {
+            "index": 65,
+            "elapsed_ms": 3281.7854089662433,
+            "text": "ynthesis is the"
+          },
+          {
+            "index": 66,
+            "elapsed_ms": 3330.8859458193183,
+            "text": " process by which plants"
+          },
+          {
+            "index": 67,
+            "elapsed_ms": 3378.8595045916736,
+            "text": ", algae"
+          },
+          {
+            "index": 68,
+            "elapsed_ms": 3427.932691760361,
+            "text": ", and"
+          },
+          {
+            "index": 69,
+            "elapsed_ms": 3475.986920762807,
+            "text": " certain bacteria convert"
+          },
+          {
+            "index": 70,
+            "elapsed_ms": 3525.600905995816,
+            "text": " light energy"
+          },
+          {
+            "index": 71,
+            "elapsed_ms": 3575.562182813883,
+            "text": " into chemical"
+          },
+          {
+            "index": 72,
+            "elapsed_ms": 3623.91768489033,
+            "text": " energy stored"
+          },
+          {
+            "index": 73,
+            "elapsed_ms": 3672.2530885599554,
+            "text": " in sugars"
+          },
+          {
+            "index": 74,
+            "elapsed_ms": 3724.8568385839462,
+            "text": ". It"
+          },
+          {
+            "index": 75,
+            "elapsed_ms": 3783.8519969955087,
+            "text": " occurs in chlor"
+          },
+          {
+            "index": 76,
+            "elapsed_ms": 3821.936855558306,
+            "text": "oplasts, whose"
+          },
+          {
+            "index": 77,
+            "elapsed_ms": 3871.672468725592,
+            "text": " th"
+          },
+          {
+            "index": 78,
+            "elapsed_ms": 3920.6022545695305,
+            "text": "ylak"
+          },
+          {
+            "index": 79,
+            "elapsed_ms": 3968.4887719340622,
+            "text": "oid membranes hold"
+          },
+          {
+            "index": 80,
+            "elapsed_ms": 4016.8566475622356,
+            "text": " the"
+          },
+          {
+            "index": 81,
+            "elapsed_ms": 4066.511515993625,
+            "text": " pigment chlorophyll"
+          },
+          {
+            "index": 82,
+            "elapsed_ms": 4117.266280576587,
+            "text": ". In the light"
+          },
+          {
+            "index": 83,
+            "elapsed_ms": 4162.926857825369,
+            "text": "-dependent reactions"
+          },
+          {
+            "index": 84,
+            "elapsed_ms": 4214.581715874374,
+            "text": ", photons"
+          },
+          {
+            "index": 85,
+            "elapsed_ms": 4260.656813625246,
+            "text": " exc"
+          },
+          {
+            "index": 86,
+            "elapsed_ms": 4307.848103810102,
+            "text": "ite electrons"
+          },
+          {
+            "index": 87,
+            "elapsed_ms": 4355.83376372233,
+            "text": " in chlor"
+          },
+          {
+            "index": 88,
+            "elapsed_ms": 4457.278519868851,
+            "text": "ophyll;"
+          },
+          {
+            "index": 89,
+            "elapsed_ms": 4457.3989296332,
+            "text": " these"
+          },
+          {
+            "index": 90,
+            "elapsed_ms": 4500.867944676429,
+            "text": " electrons"
+          },
+          {
+            "index": 91,
+            "elapsed_ms": 4549.402536824346,
+            "text": " pass"
+          },
+          {
+            "index": 92,
+            "elapsed_ms": 4598.207294009626,
+            "text": " down"
+          },
+          {
+            "index": 93,
+            "elapsed_ms": 4645.874866750091,
+            "text": " an electron"
+          },
+          {
+            "index": 94,
+            "elapsed_ms": 4693.834178615361,
+            "text": " transport chain, and"
+          },
+          {
+            "index": 95,
+            "elapsed_ms": 4743.342969566584,
+            "text": " the"
+          },
+          {
+            "index": 96,
+            "elapsed_ms": 4789.946413598955,
+            "text": " energy released"
+          },
+          {
+            "index": 97,
+            "elapsed_ms": 4837.78262976557,
+            "text": " pumps"
+          },
+          {
+            "index": 98,
+            "elapsed_ms": 4886.18750590831,
+            "text": " protons to"
+          },
+          {
+            "index": 99,
+            "elapsed_ms": 4934.831703547388,
+            "text": " drive ATP"
+          },
+          {
+            "index": 100,
+            "elapsed_ms": 4982.9382677562535,
+            "text": " synthesis,"
+          },
+          {
+            "index": 101,
+            "elapsed_ms": 5032.006356865168,
+            "text": " while the"
+          },
+          {
+            "index": 102,
+            "elapsed_ms": 5080.853113904595,
+            "text": " splitting"
+          },
+          {
+            "index": 103,
+            "elapsed_ms": 5127.7715298347175,
+            "text": " of water ("
+          },
+          {
+            "index": 104,
+            "elapsed_ms": 5177.8728337958455,
+            "text": "photolysis)"
+          },
+          {
+            "index": 105,
+            "elapsed_ms": 5225.951291620731,
+            "text": " replaces"
+          },
+          {
+            "index": 106,
+            "elapsed_ms": 5276.413859799504,
+            "text": " the lost electrons and"
+          },
+          {
+            "index": 107,
+            "elapsed_ms": 5335.049645975232,
+            "text": " releases oxygen as"
+          },
+          {
+            "index": 108,
+            "elapsed_ms": 5375.859401654452,
+            "text": " a byproduct,"
+          },
+          {
+            "index": 109,
+            "elapsed_ms": 5424.831378739327,
+            "text": " with"
+          },
+          {
+            "index": 110,
+            "elapsed_ms": 5472.8614976629615,
+            "text": " NADPH also"
+          },
+          {
+            "index": 111,
+            "elapsed_ms": 5521.846490912139,
+            "text": " formed."
+          },
+          {
+            "index": 112,
+            "elapsed_ms": 5570.8198877982795,
+            "text": " The"
+          },
+          {
+            "index": 113,
+            "elapsed_ms": 5620.6228896044195,
+            "text": " ATP and N"
+          },
+          {
+            "index": 114,
+            "elapsed_ms": 5667.825065553188,
+            "text": "ADPH then"
+          },
+          {
+            "index": 115,
+            "elapsed_ms": 5716.822654940188,
+            "text": " power the light-independent"
+          },
+          {
+            "index": 116,
+            "elapsed_ms": 5769.48524499312,
+            "text": " reactions\u2014the"
+          },
+          {
+            "index": 117,
+            "elapsed_ms": 5817.961847875267,
+            "text": " Calvin cycle\u2014in"
+          },
+          {
+            "index": 118,
+            "elapsed_ms": 5870.289037935436,
+            "text": " the chlor"
+          },
+          {
+            "index": 119,
+            "elapsed_ms": 5917.696790769696,
+            "text": "oplast st"
+          },
+          {
+            "index": 120,
+            "elapsed_ms": 5965.932606719434,
+            "text": "roma,"
+          },
+          {
+            "index": 121,
+            "elapsed_ms": 6021.832447964698,
+            "text": " where the"
+          },
+          {
+            "index": 122,
+            "elapsed_ms": 6063.737245742232,
+            "text": " enzyme RuBis"
+          },
+          {
+            "index": 123,
+            "elapsed_ms": 6126.1667418293655,
+            "text": "CO fixes"
+          },
+          {
+            "index": 124,
+            "elapsed_ms": 6161.177685949951,
+            "text": " carbon dioxide onto"
+          },
+          {
+            "index": 125,
+            "elapsed_ms": 6212.876774836332,
+            "text": " the"
+          },
+          {
+            "index": 126,
+            "elapsed_ms": 6261.458013672382,
+            "text": " five"
+          },
+          {
+            "index": 127,
+            "elapsed_ms": 6313.834340777248,
+            "text": "-carbon molecule"
+          },
+          {
+            "index": 128,
+            "elapsed_ms": 6352.935415692627,
+            "text": " Ru"
+          },
+          {
+            "index": 129,
+            "elapsed_ms": 6412.092529702932,
+            "text": "BP, and"
+          },
+          {
+            "index": 130,
+            "elapsed_ms": 6450.3504247404635,
+            "text": " the resulting molecules"
+          },
+          {
+            "index": 131,
+            "elapsed_ms": 6497.9782099835575,
+            "text": " are reduced"
+          },
+          {
+            "index": 132,
+            "elapsed_ms": 6554.279888980091,
+            "text": " into"
+          },
+          {
+            "index": 133,
+            "elapsed_ms": 6594.012312591076,
+            "text": " sugars"
+          },
+          {
+            "index": 134,
+            "elapsed_ms": 6642.212595790625,
+            "text": " such as glucose"
+          },
+          {
+            "index": 135,
+            "elapsed_ms": 6689.951069653034,
+            "text": ", which the"
+          },
+          {
+            "index": 136,
+            "elapsed_ms": 6739.940608851612,
+            "text": " plant uses"
+          },
+          {
+            "index": 137,
+            "elapsed_ms": 6786.898843944073,
+            "text": " for growth"
+          },
+          {
+            "index": 138,
+            "elapsed_ms": 6835.889469832182,
+            "text": " and"
+          },
+          {
+            "index": 139,
+            "elapsed_ms": 6885.718290694058,
+            "text": " energy."
+          },
+          {
+            "index": 140,
+            "elapsed_ms": 6936.497201677412,
+            "text": " Sum"
+          },
+          {
+            "index": 141,
+            "elapsed_ms": 6982.9057096503675,
+            "text": "marized"
+          },
+          {
+            "index": 142,
+            "elapsed_ms": 7037.119997665286,
+            "text": " overall: 6"
+          },
+          {
+            "index": 143,
+            "elapsed_ms": 7079.910882748663,
+            "text": "CO\u2082 + "
+          },
+          {
+            "index": 144,
+            "elapsed_ms": 7129.91405185312,
+            "text": "6H"
+          },
+          {
+            "index": 145,
+            "elapsed_ms": 7177.895617671311,
+            "text": "\u2082O +"
+          },
+          {
+            "index": 146,
+            "elapsed_ms": 7226.900240872055,
+            "text": " light energy \u2192"
+          },
+          {
+            "index": 147,
+            "elapsed_ms": 7277.9215718619525,
+            "text": " C\u2086H"
+          },
+          {
+            "index": 148,
+            "elapsed_ms": 7329.939831979573,
+            "text": "\u2081\u2082O"
+          },
+          {
+            "index": 149,
+            "elapsed_ms": 7378.83602688089,
+            "text": "\u2086 +"
+          },
+          {
+            "index": 150,
+            "elapsed_ms": 7427.857662551105,
+            "text": " 6O\u2082"
+          },
+          {
+            "index": 151,
+            "elapsed_ms": 7478.987994603813,
+            "text": ". This process supplies"
+          },
+          {
+            "index": 152,
+            "elapsed_ms": 7526.1214738711715,
+            "text": " nearly all life"
+          },
+          {
+            "index": 153,
+            "elapsed_ms": 7575.689687859267,
+            "text": "'s"
+          },
+          {
+            "index": 154,
+            "elapsed_ms": 7620.912336744368,
+            "text": " food and"
+          },
+          {
+            "index": 155,
+            "elapsed_ms": 7670.106957666576,
+            "text": " the"
+          },
+          {
+            "index": 156,
+            "elapsed_ms": 7717.948518693447,
+            "text": " atmosphere"
+          },
+          {
+            "index": 157,
+            "elapsed_ms": 7765.925062820315,
+            "text": "'s oxygen."
+          }
+        ],
+        "tool_calls": [],
+        "tool_latency_ms": null,
+        "prompt_tokens": null,
+        "finish_reason": "stop"
+      },
+      {
+        "output_tokens": 147,
+        "ttft_ms": 118.85542888194323,
+        "total_ms": 7317.42283096537,
+        "token_timestamps": [
+          {
+            "index": 0,
+            "elapsed_ms": 118.99435427039862,
+            "text": "The"
+          },
+          {
+            "index": 1,
+            "elapsed_ms": 165.8733249641955,
+            "text": " user wants"
+          },
+          {
+            "index": 2,
+            "elapsed_ms": 220.26286087930202,
+            "text": " a one-"
+          },
+          {
+            "index": 3,
+            "elapsed_ms": 264.78238217532635,
+            "text": "paragraph explanation of"
+          },
+          {
+            "index": 4,
+            "elapsed_ms": 314.8353290744126,
+            "text": " photosynthesis. Simple"
+          },
+          {
+            "index": 5,
+            "elapsed_ms": 363.07005397975445,
+            "text": ", clear"
+          },
+          {
+            "index": 6,
+            "elapsed_ms": 409.7649781033397,
+            "text": ", accurate."
+          },
+          {
+            "index": 7,
+            "elapsed_ms": 461.05876099318266,
+            "text": " Should"
+          },
+          {
+            "index": 8,
+            "elapsed_ms": 507.87090323865414,
+            "text": " cover"
+          },
+          {
+            "index": 9,
+            "elapsed_ms": 556.7314601503313,
+            "text": ":"
+          },
+          {
+            "index": 10,
+            "elapsed_ms": 608.6166212335229,
+            "text": " light energy"
+          },
+          {
+            "index": 11,
+            "elapsed_ms": 654.9103860743344,
+            "text": " \u2192"
+          },
+          {
+            "index": 12,
+            "elapsed_ms": 703.8207771256566,
+            "text": " chemical energy"
+          },
+          {
+            "index": 13,
+            "elapsed_ms": 751.8604532815516,
+            "text": ", inputs"
+          },
+          {
+            "index": 14,
+            "elapsed_ms": 800.7840262725949,
+            "text": " (CO"
+          },
+          {
+            "index": 15,
+            "elapsed_ms": 852.4798383004963,
+            "text": "2,"
+          },
+          {
+            "index": 16,
+            "elapsed_ms": 950.9563711471856,
+            "text": " water),"
+          },
+          {
+            "index": 17,
+            "elapsed_ms": 951.0703850537539,
+            "text": " outputs ("
+          },
+          {
+            "index": 18,
+            "elapsed_ms": 995.6706771627069,
+            "text": "glucose,"
+          },
+          {
+            "index": 19,
+            "elapsed_ms": 1042.7626511082053,
+            "text": " O2),"
+          },
+          {
+            "index": 20,
+            "elapsed_ms": 1091.7489062994719,
+            "text": " where"
+          },
+          {
+            "index": 21,
+            "elapsed_ms": 1139.7877680137753,
+            "text": " it"
+          },
+          {
+            "index": 22,
+            "elapsed_ms": 1188.7175082229078,
+            "text": " happens (chlor"
+          },
+          {
+            "index": 23,
+            "elapsed_ms": 1236.8973540142179,
+            "text": "oplasts, chlor"
+          },
+          {
+            "index": 24,
+            "elapsed_ms": 1284.8014300689101,
+            "text": "ophyll),"
+          },
+          {
+            "index": 25,
+            "elapsed_ms": 1337.478110101074,
+            "text": " two stages ("
+          },
+          {
+            "index": 26,
+            "elapsed_ms": 1433.8149880059063,
+            "text": "light-dependent reactions"
+          },
+          {
+            "index": 27,
+            "elapsed_ms": 1433.9664070867002,
+            "text": " producing ATP"
+          },
+          {
+            "index": 28,
+            "elapsed_ms": 1485.99874926731,
+            "text": "/N"
+          },
+          {
+            "index": 29,
+            "elapsed_ms": 1532.8634111210704,
+            "text": "ADPH"
+          },
+          {
+            "index": 30,
+            "elapsed_ms": 1581.8625520914793,
+            "text": " and splitting"
+          },
+          {
+            "index": 31,
+            "elapsed_ms": 1631.1666909605265,
+            "text": " water releasing"
+          },
+          {
+            "index": 32,
+            "elapsed_ms": 1679.9490852281451,
+            "text": " O2;"
+          },
+          {
+            "index": 33,
+            "elapsed_ms": 1729.0643630549312,
+            "text": " Calvin cycle"
+          },
+          {
+            "index": 34,
+            "elapsed_ms": 1777.8112310916185,
+            "text": " fixing"
+          },
+          {
+            "index": 35,
+            "elapsed_ms": 1826.7100509256124,
+            "text": " carbon"
+          },
+          {
+            "index": 36,
+            "elapsed_ms": 1876.373615115881,
+            "text": " into sugar"
+          },
+          {
+            "index": 37,
+            "elapsed_ms": 1926.7679662443697,
+            "text": "). One"
+          },
+          {
+            "index": 38,
+            "elapsed_ms": 1976.265869103372,
+            "text": " paragraph,"
+          },
+          {
+            "index": 39,
+            "elapsed_ms": 2025.5276951938868,
+            "text": " reasonably concise but"
+          },
+          {
+            "index": 40,
+            "elapsed_ms": 2099.4909228757024,
+            "text": "Photos informative."
+          },
+          {
+            "index": 41,
+            "elapsed_ms": 2126.869047060609,
+            "text": "ynthesis is the"
+          },
+          {
+            "index": 42,
+            "elapsed_ms": 2174.784301314503,
+            "text": " process by which plants"
+          },
+          {
+            "index": 43,
+            "elapsed_ms": 2276.070623192936,
+            "text": ", algae"
+          },
+          {
+            "index": 44,
+            "elapsed_ms": 2276.1962469667196,
+            "text": ", and"
+          },
+          {
+            "index": 45,
+            "elapsed_ms": 2320.723425131291,
+            "text": " certain bacteria convert"
+          },
+          {
+            "index": 46,
+            "elapsed_ms": 2370.3975500538945,
+            "text": " light energy into"
+          },
+          {
+            "index": 47,
+            "elapsed_ms": 2417.7974462509155,
+            "text": " chemical energy stored"
+          },
+          {
+            "index": 48,
+            "elapsed_ms": 2468.19079015404,
+            "text": " in sugar"
+          },
+          {
+            "index": 49,
+            "elapsed_ms": 2515.9304002299905,
+            "text": ". It"
+          },
+          {
+            "index": 50,
+            "elapsed_ms": 2569.4944988936186,
+            "text": " occurs"
+          },
+          {
+            "index": 51,
+            "elapsed_ms": 2614.044291898608,
+            "text": " in chlor"
+          },
+          {
+            "index": 52,
+            "elapsed_ms": 2660.8925140462816,
+            "text": "oplasts,"
+          },
+          {
+            "index": 53,
+            "elapsed_ms": 2709.8185820505023,
+            "text": " where the"
+          },
+          {
+            "index": 54,
+            "elapsed_ms": 2757.8406329266727,
+            "text": " green"
+          },
+          {
+            "index": 55,
+            "elapsed_ms": 2807.2002409026027,
+            "text": " pigment chlor"
+          },
+          {
+            "index": 56,
+            "elapsed_ms": 2855.985604226589,
+            "text": "ophyll absorbs"
+          },
+          {
+            "index": 57,
+            "elapsed_ms": 2905.9799038805068,
+            "text": " sunlight"
+          },
+          {
+            "index": 58,
+            "elapsed_ms": 2954.0516431443393,
+            "text": "\u2014mostly"
+          },
+          {
+            "index": 59,
+            "elapsed_ms": 3002.781918272376,
+            "text": " red"
+          },
+          {
+            "index": 60,
+            "elapsed_ms": 3049.658362288028,
+            "text": " and blue wavelengths"
+          },
+          {
+            "index": 61,
+            "elapsed_ms": 3101.7202301882207,
+            "text": ", which"
+          },
+          {
+            "index": 62,
+            "elapsed_ms": 3146.1243452504277,
+            "text": " is why plants"
+          },
+          {
+            "index": 63,
+            "elapsed_ms": 3195.4433931969106,
+            "text": " appear"
+          },
+          {
+            "index": 64,
+            "elapsed_ms": 3244.9189173057675,
+            "text": " green\u2014and"
+          },
+          {
+            "index": 65,
+            "elapsed_ms": 3293.9349762164056,
+            "text": " channels"
+          },
+          {
+            "index": 66,
+            "elapsed_ms": 3341.8350000865757,
+            "text": " that"
+          },
+          {
+            "index": 67,
+            "elapsed_ms": 3390.8971422351897,
+            "text": " energy into two"
+          },
+          {
+            "index": 68,
+            "elapsed_ms": 3440.819153096527,
+            "text": " linked stages"
+          },
+          {
+            "index": 69,
+            "elapsed_ms": 3493.8486348837614,
+            "text": ". In"
+          },
+          {
+            "index": 70,
+            "elapsed_ms": 3542.471010237932,
+            "text": " the light"
+          },
+          {
+            "index": 71,
+            "elapsed_ms": 3590.9425038844347,
+            "text": "-dependent reactions"
+          },
+          {
+            "index": 72,
+            "elapsed_ms": 3640.484806150198,
+            "text": ", which"
+          },
+          {
+            "index": 73,
+            "elapsed_ms": 3687.7548582851887,
+            "text": " take place in"
+          },
+          {
+            "index": 74,
+            "elapsed_ms": 3741.4004360325634,
+            "text": " the thylak"
+          },
+          {
+            "index": 75,
+            "elapsed_ms": 3786.5307559259236,
+            "text": "oid"
+          },
+          {
+            "index": 76,
+            "elapsed_ms": 3834.94180906564,
+            "text": " membranes, water"
+          },
+          {
+            "index": 77,
+            "elapsed_ms": 3883.1905061379075,
+            "text": " molecules are split"
+          },
+          {
+            "index": 78,
+            "elapsed_ms": 3933.03396506235,
+            "text": ","
+          },
+          {
+            "index": 79,
+            "elapsed_ms": 3980.2142940461636,
+            "text": " releasing electrons"
+          },
+          {
+            "index": 80,
+            "elapsed_ms": 4029.1520301252604,
+            "text": " and"
+          },
+          {
+            "index": 81,
+            "elapsed_ms": 4077.0343262702227,
+            "text": " protons that"
+          },
+          {
+            "index": 82,
+            "elapsed_ms": 4126.32699823007,
+            "text": " drive"
+          },
+          {
+            "index": 83,
+            "elapsed_ms": 4177.744275890291,
+            "text": " the"
+          },
+          {
+            "index": 84,
+            "elapsed_ms": 4231.198583263904,
+            "text": " production of energy"
+          },
+          {
+            "index": 85,
+            "elapsed_ms": 4273.873322177678,
+            "text": "-c"
+          },
+          {
+            "index": 86,
+            "elapsed_ms": 4322.996309027076,
+            "text": "arrying molecules"
+          },
+          {
+            "index": 87,
+            "elapsed_ms": 4423.859587870538,
+            "text": " ("
+          },
+          {
+            "index": 88,
+            "elapsed_ms": 4424.034388270229,
+            "text": "ATP and"
+          },
+          {
+            "index": 89,
+            "elapsed_ms": 4469.260917045176,
+            "text": " NADPH)"
+          },
+          {
+            "index": 90,
+            "elapsed_ms": 4519.590104930103,
+            "text": " while oxygen"
+          },
+          {
+            "index": 91,
+            "elapsed_ms": 4566.003174055368,
+            "text": " is"
+          },
+          {
+            "index": 92,
+            "elapsed_ms": 4613.308958243579,
+            "text": " released as a by"
+          },
+          {
+            "index": 93,
+            "elapsed_ms": 4662.91784401983,
+            "text": "product;"
+          },
+          {
+            "index": 94,
+            "elapsed_ms": 4711.9057439267635,
+            "text": " this oxygen is"
+          },
+          {
+            "index": 95,
+            "elapsed_ms": 4762.170717120171,
+            "text": " what nearly"
+          },
+          {
+            "index": 96,
+            "elapsed_ms": 4808.075778186321,
+            "text": " all life"
+          },
+          {
+            "index": 97,
+            "elapsed_ms": 4856.472878251225,
+            "text": " on Earth breath"
+          },
+          {
+            "index": 98,
+            "elapsed_ms": 4921.38102510944,
+            "text": "es. In"
+          },
+          {
+            "index": 99,
+            "elapsed_ms": 4955.109524074942,
+            "text": " the second stage,"
+          },
+          {
+            "index": 100,
+            "elapsed_ms": 5003.143229987472,
+            "text": " the Calvin cycle,"
+          },
+          {
+            "index": 101,
+            "elapsed_ms": 5066.263174172491,
+            "text": " which runs"
+          },
+          {
+            "index": 102,
+            "elapsed_ms": 5101.545712910593,
+            "text": " in the st"
+          },
+          {
+            "index": 103,
+            "elapsed_ms": 5153.506209142506,
+            "text": "roma,"
+          },
+          {
+            "index": 104,
+            "elapsed_ms": 5198.931543156505,
+            "text": " those"
+          },
+          {
+            "index": 105,
+            "elapsed_ms": 5248.09412797913,
+            "text": " ATP"
+          },
+          {
+            "index": 106,
+            "elapsed_ms": 5297.06186009571,
+            "text": " and NADPH"
+          },
+          {
+            "index": 107,
+            "elapsed_ms": 5345.772353000939,
+            "text": " molecules power"
+          },
+          {
+            "index": 108,
+            "elapsed_ms": 5394.092122092843,
+            "text": " the"
+          },
+          {
+            "index": 109,
+            "elapsed_ms": 5441.965852864087,
+            "text": " fixation"
+          },
+          {
+            "index": 110,
+            "elapsed_ms": 5494.00832131505,
+            "text": " of carbon dioxide"
+          },
+          {
+            "index": 111,
+            "elapsed_ms": 5609.704453963786,
+            "text": " into"
+          },
+          {
+            "index": 112,
+            "elapsed_ms": 5609.836233314127,
+            "text": " glucose"
+          },
+          {
+            "index": 113,
+            "elapsed_ms": 5639.15387308225,
+            "text": " through"
+          },
+          {
+            "index": 114,
+            "elapsed_ms": 5687.648348975927,
+            "text": " an enzyme called"
+          },
+          {
+            "index": 115,
+            "elapsed_ms": 5744.896884076297,
+            "text": " RuBis"
+          },
+          {
+            "index": 116,
+            "elapsed_ms": 5786.61875706166,
+            "text": "CO."
+          },
+          {
+            "index": 117,
+            "elapsed_ms": 5837.008836213499,
+            "text": " The overall"
+          },
+          {
+            "index": 118,
+            "elapsed_ms": 5884.012490045279,
+            "text": " equation is "
+          },
+          {
+            "index": 119,
+            "elapsed_ms": 5933.771171141416,
+            "text": "6CO\u2082"
+          },
+          {
+            "index": 120,
+            "elapsed_ms": 5980.953740887344,
+            "text": " + 6H"
+          },
+          {
+            "index": 121,
+            "elapsed_ms": 6029.954602010548,
+            "text": "\u2082O"
+          },
+          {
+            "index": 122,
+            "elapsed_ms": 6078.939564991742,
+            "text": " + light energy \u2192"
+          },
+          {
+            "index": 123,
+            "elapsed_ms": 6128.724654205143,
+            "text": " C\u2086"
+          },
+          {
+            "index": 124,
+            "elapsed_ms": 6178.843614179641,
+            "text": "H\u2081"
+          },
+          {
+            "index": 125,
+            "elapsed_ms": 6284.579738974571,
+            "text": "\u2082O"
+          },
+          {
+            "index": 126,
+            "elapsed_ms": 6284.714309033006,
+            "text": "\u2086 +"
+          },
+          {
+            "index": 127,
+            "elapsed_ms": 6330.030972138047,
+            "text": " 6O"
+          },
+          {
+            "index": 128,
+            "elapsed_ms": 6379.884491208941,
+            "text": "\u2082:"
+          },
+          {
+            "index": 129,
+            "elapsed_ms": 6428.418362978846,
+            "text": " the glucose"
+          },
+          {
+            "index": 130,
+            "elapsed_ms": 6475.707413163036,
+            "text": " serves"
+          },
+          {
+            "index": 131,
+            "elapsed_ms": 6524.106250144541,
+            "text": " as food"
+          },
+          {
+            "index": 132,
+            "elapsed_ms": 6573.384868912399,
+            "text": " and building material"
+          },
+          {
+            "index": 133,
+            "elapsed_ms": 6622.095108032227,
+            "text": " for the plant"
+          },
+          {
+            "index": 134,
+            "elapsed_ms": 6670.828311238438,
+            "text": " itself, and"
+          },
+          {
+            "index": 135,
+            "elapsed_ms": 6720.408360939473,
+            "text": ","
+          },
+          {
+            "index": 136,
+            "elapsed_ms": 6767.786876298487,
+            "text": " by"
+          },
+          {
+            "index": 137,
+            "elapsed_ms": 6816.029284149408,
+            "text": " moving"
+          },
+          {
+            "index": 138,
+            "elapsed_ms": 6864.13928726688,
+            "text": " up"
+          },
+          {
+            "index": 139,
+            "elapsed_ms": 6914.047813974321,
+            "text": " food"
+          },
+          {
+            "index": 140,
+            "elapsed_ms": 6963.09261303395,
+            "text": " chains, becomes"
+          },
+          {
+            "index": 141,
+            "elapsed_ms": 7011.670510284603,
+            "text": " the ultimate"
+          },
+          {
+            "index": 142,
+            "elapsed_ms": 7058.145530056208,
+            "text": " energy"
+          },
+          {
+            "index": 143,
+            "elapsed_ms": 7106.189677026123,
+            "text": " source for"
+          },
+          {
+            "index": 144,
+            "elapsed_ms": 7156.6854091361165,
+            "text": " virtually"
+          },
+          {
+            "index": 145,
+            "elapsed_ms": 7205.835284199566,
+            "text": " every ecosystem on"
+          },
+          {
+            "index": 146,
+            "elapsed_ms": 7259.466436225921,
+            "text": " the planet."
+          }
+        ],
+        "tool_calls": [],
+        "tool_latency_ms": null,
+        "prompt_tokens": null,
+        "finish_reason": "stop"
+      },
+      {
+        "output_tokens": 165,
+        "ttft_ms": 96.77489008754492,
+        "total_ms": 8181.378652807325,
+        "token_timestamps": [
+          {
+            "index": 0,
+            "elapsed_ms": 96.90158069133759,
+            "text": "The"
+          },
+          {
+            "index": 1,
+            "elapsed_ms": 153.21259293705225,
+            "text": " user wants"
+          },
+          {
+            "index": 2,
+            "elapsed_ms": 199.77703504264355,
+            "text": " a one-"
+          },
+          {
+            "index": 3,
+            "elapsed_ms": 250.4830788820982,
+            "text": "paragraph explanation of"
+          },
+          {
+            "index": 4,
+            "elapsed_ms": 300.5151408724487,
+            "text": " photosynthesis. Straight"
+          },
+          {
+            "index": 5,
+            "elapsed_ms": 347.68147207796574,
+            "text": "forward request"
+          },
+          {
+            "index": 6,
+            "elapsed_ms": 396.72287087887526,
+            "text": ". Provide"
+          },
+          {
+            "index": 7,
+            "elapsed_ms": 445.47943491488695,
+            "text": " a"
+          },
+          {
+            "index": 8,
+            "elapsed_ms": 495.6324966624379,
+            "text": " clear, accurate,"
+          },
+          {
+            "index": 9,
+            "elapsed_ms": 541.1014719866216,
+            "text": " single"
+          },
+          {
+            "index": 10,
+            "elapsed_ms": 590.7577350735664,
+            "text": " paragraph"
+          },
+          {
+            "index": 11,
+            "elapsed_ms": 655.6844068691134,
+            "text": ".\n\n"
+          },
+          {
+            "index": 12,
+            "elapsed_ms": 691.6571380570531,
+            "text": "Let me make"
+          },
+          {
+            "index": 13,
+            "elapsed_ms": 740.1867909356952,
+            "text": " it accurate"
+          },
+          {
+            "index": 14,
+            "elapsed_ms": 788.8456280343235,
+            "text": ": photos"
+          },
+          {
+            "index": 15,
+            "elapsed_ms": 838.119822088629,
+            "text": "ynthesis is the"
+          },
+          {
+            "index": 16,
+            "elapsed_ms": 889.5951909944415,
+            "text": " process by which"
+          },
+          {
+            "index": 17,
+            "elapsed_ms": 937.8097578883171,
+            "text": " plants, algae"
+          },
+          {
+            "index": 18,
+            "elapsed_ms": 987.85579809919,
+            "text": ", and"
+          },
+          {
+            "index": 19,
+            "elapsed_ms": 1035.8237568289042,
+            "text": " some bacteria convert"
+          },
+          {
+            "index": 20,
+            "elapsed_ms": 1085.5296207591891,
+            "text": " light energy into"
+          },
+          {
+            "index": 21,
+            "elapsed_ms": 1132.796345744282,
+            "text": " chemical energy stored"
+          },
+          {
+            "index": 22,
+            "elapsed_ms": 1180.8960218913853,
+            "text": " in glucose"
+          },
+          {
+            "index": 23,
+            "elapsed_ms": 1230.7420489378273,
+            "text": ","
+          },
+          {
+            "index": 24,
+            "elapsed_ms": 1278.775226790458,
+            "text": " using carbon"
+          },
+          {
+            "index": 25,
+            "elapsed_ms": 1328.13142798841,
+            "text": " dioxide and"
+          },
+          {
+            "index": 26,
+            "elapsed_ms": 1375.8952519856393,
+            "text": " water,"
+          },
+          {
+            "index": 27,
+            "elapsed_ms": 1424.8922178521752,
+            "text": " releasing oxygen."
+          },
+          {
+            "index": 28,
+            "elapsed_ms": 1472.8253120556474,
+            "text": " Two"
+          },
+          {
+            "index": 29,
+            "elapsed_ms": 1520.8133896812797,
+            "text": " stages"
+          },
+          {
+            "index": 30,
+            "elapsed_ms": 1571.4019280858338,
+            "text": ": light-dependent"
+          },
+          {
+            "index": 31,
+            "elapsed_ms": 1620.7539290189743,
+            "text": " reactions in"
+          },
+          {
+            "index": 32,
+            "elapsed_ms": 1669.4493759423494,
+            "text": " thylak"
+          },
+          {
+            "index": 33,
+            "elapsed_ms": 1719.0438308753073,
+            "text": "oid membranes"
+          },
+          {
+            "index": 34,
+            "elapsed_ms": 1767.392111942172,
+            "text": " (photosystem"
+          },
+          {
+            "index": 35,
+            "elapsed_ms": 1813.8225809670985,
+            "text": " II and"
+          },
+          {
+            "index": 36,
+            "elapsed_ms": 1861.8168570101261,
+            "text": " I"
+          },
+          {
+            "index": 37,
+            "elapsed_ms": 1910.799358971417,
+            "text": ", electron"
+          },
+          {
+            "index": 38,
+            "elapsed_ms": 1959.5489837229252,
+            "text": " transport chain, water"
+          },
+          {
+            "index": 39,
+            "elapsed_ms": 2008.5905566811562,
+            "text": " splitting produces"
+          },
+          {
+            "index": 40,
+            "elapsed_ms": 2056.5672600641847,
+            "text": " O2,"
+          },
+          {
+            "index": 41,
+            "elapsed_ms": 2105.1384387537837,
+            "text": " generates"
+          },
+          {
+            "index": 42,
+            "elapsed_ms": 2156.754862051457,
+            "text": " ATP and"
+          },
+          {
+            "index": 43,
+            "elapsed_ms": 2208.3012787625194,
+            "text": " NADPH),"
+          },
+          {
+            "index": 44,
+            "elapsed_ms": 2254.7262497246265,
+            "text": " and the"
+          },
+          {
+            "index": 45,
+            "elapsed_ms": 2303.8509460166097,
+            "text": " Calvin cycle in"
+          },
+          {
+            "index": 46,
+            "elapsed_ms": 2351.8245927989483,
+            "text": " the stroma"
+          },
+          {
+            "index": 47,
+            "elapsed_ms": 2401.812934782356,
+            "text": " (CO"
+          },
+          {
+            "index": 48,
+            "elapsed_ms": 2449.8155950568616,
+            "text": "2 fixed"
+          },
+          {
+            "index": 49,
+            "elapsed_ms": 2498.075617942959,
+            "text": " by RuB"
+          },
+          {
+            "index": 50,
+            "elapsed_ms": 2551.1887590400875,
+            "text": "isCO"
+          },
+          {
+            "index": 51,
+            "elapsed_ms": 2603.160034865141,
+            "text": " onto RuBP"
+          },
+          {
+            "index": 52,
+            "elapsed_ms": 2644.6310658939183,
+            "text": ", using ATP and"
+          },
+          {
+            "index": 53,
+            "elapsed_ms": 2693.560871761292,
+            "text": " NADPH to"
+          },
+          {
+            "index": 54,
+            "elapsed_ms": 2791.7814939282835,
+            "text": " make G"
+          },
+          {
+            "index": 55,
+            "elapsed_ms": 2791.898562107235,
+            "text": "3P"
+          },
+          {
+            "index": 56,
+            "elapsed_ms": 2838.346823118627,
+            "text": "/gl"
+          },
+          {
+            "index": 57,
+            "elapsed_ms": 2887.811672873795,
+            "text": "ucose). Overall"
+          },
+          {
+            "index": 58,
+            "elapsed_ms": 2935.7734341174364,
+            "text": " equation: 6"
+          },
+          {
+            "index": 59,
+            "elapsed_ms": 2985.6163058429956,
+            "text": "CO2 +"
+          },
+          {
+            "index": 60,
+            "elapsed_ms": 3037.8595078364015,
+            "text": " 6H"
+          },
+          {
+            "index": 61,
+            "elapsed_ms": 3091.965557076037,
+            "text": "2O"
+          },
+          {
+            "index": 62,
+            "elapsed_ms": 3139.543702825904,
+            "text": " + light \u2192"
+          },
+          {
+            "index": 63,
+            "elapsed_ms": 3185.1080269552767,
+            "text": " C6H"
+          },
+          {
+            "index": 64,
+            "elapsed_ms": 3232.7278796583414,
+            "text": "12O"
+          },
+          {
+            "index": 65,
+            "elapsed_ms": 3281.289091799408,
+            "text": "6 + "
+          },
+          {
+            "index": 66,
+            "elapsed_ms": 3329.8499397933483,
+            "text": "6O2"
+          },
+          {
+            "index": 67,
+            "elapsed_ms": 3380.0748800858855,
+            "text": ".\n\nOne"
+          },
+          {
+            "index": 68,
+            "elapsed_ms": 3431.4145208336413,
+            "text": " paragraph,"
+          },
+          {
+            "index": 69,
+            "elapsed_ms": 3477.132356725633,
+            "text": " reasonably concise but"
+          },
+          {
+            "index": 70,
+            "elapsed_ms": 3526.8884780816734,
+            "text": "Photos informative."
+          },
+          {
+            "index": 71,
+            "elapsed_ms": 3577.9400849714875,
+            "text": "ynthesis is the"
+          },
+          {
+            "index": 72,
+            "elapsed_ms": 3624.842324759811,
+            "text": " process by which plants"
+          },
+          {
+            "index": 73,
+            "elapsed_ms": 3674.0344809368253,
+            "text": ", algae, and"
+          },
+          {
+            "index": 74,
+            "elapsed_ms": 3723.3416638337076,
+            "text": " certain bacteria capture"
+          },
+          {
+            "index": 75,
+            "elapsed_ms": 3771.3564317673445,
+            "text": " light energy\u2014"
+          },
+          {
+            "index": 76,
+            "elapsed_ms": 3820.6214527599514,
+            "text": "usually"
+          },
+          {
+            "index": 77,
+            "elapsed_ms": 3869.342328980565,
+            "text": " sunlight"
+          },
+          {
+            "index": 78,
+            "elapsed_ms": 3917.6825280301273,
+            "text": "\u2014and convert"
+          },
+          {
+            "index": 79,
+            "elapsed_ms": 3965.534216724336,
+            "text": " it into chemical"
+          },
+          {
+            "index": 80,
+            "elapsed_ms": 4013.631865847856,
+            "text": " energy stored in sugars"
+          },
+          {
+            "index": 81,
+            "elapsed_ms": 4062.226989772171,
+            "text": ", using carbon"
+          },
+          {
+            "index": 82,
+            "elapsed_ms": 4109.958935063332,
+            "text": " dioxide and water as"
+          },
+          {
+            "index": 83,
+            "elapsed_ms": 4163.778190035373,
+            "text": " raw materials and"
+          },
+          {
+            "index": 84,
+            "elapsed_ms": 4213.702287059277,
+            "text": " releasing oxygen as"
+          },
+          {
+            "index": 85,
+            "elapsed_ms": 4262.698074802756,
+            "text": " a byproduct."
+          },
+          {
+            "index": 86,
+            "elapsed_ms": 4310.957955662161,
+            "text": " It occurs in specialized"
+          },
+          {
+            "index": 87,
+            "elapsed_ms": 4360.678588040173,
+            "text": " organelles"
+          },
+          {
+            "index": 88,
+            "elapsed_ms": 4406.973972916603,
+            "text": " called chloroplast"
+          },
+          {
+            "index": 89,
+            "elapsed_ms": 4457.874447107315,
+            "text": "s, whose"
+          },
+          {
+            "index": 90,
+            "elapsed_ms": 4507.136296015233,
+            "text": " green"
+          },
+          {
+            "index": 91,
+            "elapsed_ms": 4552.996939048171,
+            "text": " pigment chlorophyll"
+          },
+          {
+            "index": 92,
+            "elapsed_ms": 4602.106975857168,
+            "text": " absorbs light most"
+          },
+          {
+            "index": 93,
+            "elapsed_ms": 4651.004022918642,
+            "text": " strongly in"
+          },
+          {
+            "index": 94,
+            "elapsed_ms": 4698.9243067801,
+            "text": " the blue"
+          },
+          {
+            "index": 95,
+            "elapsed_ms": 4801.3021177612245,
+            "text": " and red wavelengths"
+          },
+          {
+            "index": 96,
+            "elapsed_ms": 4801.522837951779,
+            "text": " ("
+          },
+          {
+            "index": 97,
+            "elapsed_ms": 4846.271106041968,
+            "text": "which is"
+          },
+          {
+            "index": 98,
+            "elapsed_ms": 4894.958779681474,
+            "text": " why leaves"
+          },
+          {
+            "index": 99,
+            "elapsed_ms": 4943.913635797799,
+            "text": " appear"
+          },
+          {
+            "index": 100,
+            "elapsed_ms": 5001.515326090157,
+            "text": " green)."
+          },
+          {
+            "index": 101,
+            "elapsed_ms": 5042.029751930386,
+            "text": " The process happens"
+          },
+          {
+            "index": 102,
+            "elapsed_ms": 5094.728585798293,
+            "text": " in two overlapping"
+          },
+          {
+            "index": 103,
+            "elapsed_ms": 5145.157067105174,
+            "text": " stages: in"
+          },
+          {
+            "index": 104,
+            "elapsed_ms": 5193.516526836902,
+            "text": " the light-dependent reactions"
+          },
+          {
+            "index": 105,
+            "elapsed_ms": 5241.132172755897,
+            "text": ", embedded"
+          },
+          {
+            "index": 106,
+            "elapsed_ms": 5298.632072750479,
+            "text": " in the thyl"
+          },
+          {
+            "index": 107,
+            "elapsed_ms": 5341.259418055415,
+            "text": "akoid"
+          },
+          {
+            "index": 108,
+            "elapsed_ms": 5388.156061060727,
+            "text": " membranes, absorbed"
+          },
+          {
+            "index": 109,
+            "elapsed_ms": 5436.478239949793,
+            "text": " light energ"
+          },
+          {
+            "index": 110,
+            "elapsed_ms": 5485.080224927515,
+            "text": "izes electrons"
+          },
+          {
+            "index": 111,
+            "elapsed_ms": 5534.008261747658,
+            "text": " that are"
+          },
+          {
+            "index": 112,
+            "elapsed_ms": 5581.090475898236,
+            "text": " pulled from"
+          },
+          {
+            "index": 113,
+            "elapsed_ms": 5629.056477919221,
+            "text": " water molecules,"
+          },
+          {
+            "index": 114,
+            "elapsed_ms": 5677.113093901426,
+            "text": " splitting them and"
+          },
+          {
+            "index": 115,
+            "elapsed_ms": 5726.985025685281,
+            "text": " releasing oxygen while"
+          },
+          {
+            "index": 116,
+            "elapsed_ms": 5774.101251736283,
+            "text": " generating"
+          },
+          {
+            "index": 117,
+            "elapsed_ms": 5825.572926085442,
+            "text": " energy"
+          },
+          {
+            "index": 118,
+            "elapsed_ms": 5878.698370885104,
+            "text": " carriers called"
+          },
+          {
+            "index": 119,
+            "elapsed_ms": 5980.2564908750355,
+            "text": " ATP and NAD"
+          },
+          {
+            "index": 120,
+            "elapsed_ms": 5980.578993912786,
+            "text": "PH; in"
+          },
+          {
+            "index": 121,
+            "elapsed_ms": 6019.207792822272,
+            "text": " the light"
+          },
+          {
+            "index": 122,
+            "elapsed_ms": 6067.11085466668,
+            "text": "-independent reactions"
+          },
+          {
+            "index": 123,
+            "elapsed_ms": 6135.912632104009,
+            "text": " (the"
+          },
+          {
+            "index": 124,
+            "elapsed_ms": 6170.610828790814,
+            "text": " Calvin cycle),"
+          },
+          {
+            "index": 125,
+            "elapsed_ms": 6220.984163694084,
+            "text": " which run"
+          },
+          {
+            "index": 126,
+            "elapsed_ms": 6268.626099918038,
+            "text": " in the surrounding"
+          },
+          {
+            "index": 127,
+            "elapsed_ms": 6317.714829929173,
+            "text": " fluid called"
+          },
+          {
+            "index": 128,
+            "elapsed_ms": 6366.013406775892,
+            "text": " the stroma,"
+          },
+          {
+            "index": 129,
+            "elapsed_ms": 6416.415881831199,
+            "text": " that"
+          },
+          {
+            "index": 130,
+            "elapsed_ms": 6464.025875087827,
+            "text": " ATP and N"
+          },
+          {
+            "index": 131,
+            "elapsed_ms": 6513.713530730456,
+            "text": "ADPH power"
+          },
+          {
+            "index": 132,
+            "elapsed_ms": 6622.385560069233,
+            "text": " the fixation"
+          },
+          {
+            "index": 133,
+            "elapsed_ms": 6622.5904407911,
+            "text": " of carbon"
+          },
+          {
+            "index": 134,
+            "elapsed_ms": 6657.471677754074,
+            "text": " dioxide into organic"
+          },
+          {
+            "index": 135,
+            "elapsed_ms": 6727.581920102239,
+            "text": " molecules,"
+          },
+          {
+            "index": 136,
+            "elapsed_ms": 6755.090642720461,
+            "text": " ultimately producing glucose"
+          },
+          {
+            "index": 137,
+            "elapsed_ms": 6822.522543836385,
+            "text": " and other carbohydrates"
+          },
+          {
+            "index": 138,
+            "elapsed_ms": 6859.044092707336,
+            "text": ". Sum"
+          },
+          {
+            "index": 139,
+            "elapsed_ms": 6912.971364799887,
+            "text": "marized chem"
+          },
+          {
+            "index": 140,
+            "elapsed_ms": 6959.337091073394,
+            "text": "ically, six"
+          },
+          {
+            "index": 141,
+            "elapsed_ms": 7011.325902771205,
+            "text": " molecules"
+          },
+          {
+            "index": 142,
+            "elapsed_ms": 7043.908189982176,
+            "text": " of carbon dioxide plus"
+          },
+          {
+            "index": 143,
+            "elapsed_ms": 7094.03480309993,
+            "text": " six of"
+          },
+          {
+            "index": 144,
+            "elapsed_ms": 7160.368544049561,
+            "text": " water,"
+          },
+          {
+            "index": 145,
+            "elapsed_ms": 7194.955379702151,
+            "text": " driven"
+          },
+          {
+            "index": 146,
+            "elapsed_ms": 7243.900828994811,
+            "text": " by light,"
+          },
+          {
+            "index": 147,
+            "elapsed_ms": 7571.3447839953005,
+            "text": " yield one"
+          },
+          {
+            "index": 148,
+            "elapsed_ms": 7571.516526862979,
+            "text": " glucose molecule and"
+          },
+          {
+            "index": 149,
+            "elapsed_ms": 7580.927673727274,
+            "text": " six of"
+          },
+          {
+            "index": 150,
+            "elapsed_ms": 7581.067206803709,
+            "text": " oxygen\u2014and"
+          },
+          {
+            "index": 151,
+            "elapsed_ms": 7581.1950247734785,
+            "text": " this single"
+          },
+          {
+            "index": 152,
+            "elapsed_ms": 7581.301559694111,
+            "text": " process"
+          },
+          {
+            "index": 153,
+            "elapsed_ms": 7587.919584009796,
+            "text": " underpins nearly"
+          },
+          {
+            "index": 154,
+            "elapsed_ms": 7635.315356776118,
+            "text": " all life on Earth"
+          },
+          {
+            "index": 155,
+            "elapsed_ms": 7682.973514776677,
+            "text": ", supplying"
+          },
+          {
+            "index": 156,
+            "elapsed_ms": 7731.657555792481,
+            "text": " both the food bases"
+          },
+          {
+            "index": 157,
+            "elapsed_ms": 7778.8386438041925,
+            "text": " of food"
+          },
+          {
+            "index": 158,
+            "elapsed_ms": 7827.832433860749,
+            "text": " webs"
+          },
+          {
+            "index": 159,
+            "elapsed_ms": 7877.529365941882,
+            "text": " and the atmospheric"
+          },
+          {
+            "index": 160,
+            "elapsed_ms": 7925.197280943394,
+            "text": " oxygen that"
+          },
+          {
+            "index": 161,
+            "elapsed_ms": 7974.95580278337,
+            "text": " most"
+          },
+          {
+            "index": 162,
+            "elapsed_ms": 8024.239776656032,
+            "text": " organisms"
+          },
+          {
+            "index": 163,
+            "elapsed_ms": 8072.915825992823,
+            "text": " breathe"
+          },
+          {
+            "index": 164,
+            "elapsed_ms": 8122.262905817479,
+            "text": "."
+          }
+        ],
+        "tool_calls": [],
+        "tool_latency_ms": null,
+        "prompt_tokens": null,
+        "finish_reason": "stop"
+      },
+      {
+        "output_tokens": 154,
+        "ttft_ms": 107.41454316303134,
+        "total_ms": 7591.396240051836,
+        "token_timestamps": [
+          {
+            "index": 0,
+            "elapsed_ms": 111.50285741314292,
+            "text": "The"
+          },
+          {
+            "index": 1,
+            "elapsed_ms": 154.79176305234432,
+            "text": " user wants"
+          },
+          {
+            "index": 2,
+            "elapsed_ms": 204.62342211976647,
+            "text": " a one-"
+          },
+          {
+            "index": 3,
+            "elapsed_ms": 255.166158080101,
+            "text": "paragraph explanation of"
+          },
+          {
+            "index": 4,
+            "elapsed_ms": 305.0022451207042,
+            "text": " photosynthesis. Straight"
+          },
+          {
+            "index": 5,
+            "elapsed_ms": 354.7984519973397,
+            "text": "forward."
+          },
+          {
+            "index": 6,
+            "elapsed_ms": 415.81656225025654,
+            "text": " Keep it accurate"
+          },
+          {
+            "index": 7,
+            "elapsed_ms": 449.60610335692763,
+            "text": ", reasonably"
+          },
+          {
+            "index": 8,
+            "elapsed_ms": 504.88446233794093,
+            "text": " complete"
+          },
+          {
+            "index": 9,
+            "elapsed_ms": 549.8469551093876,
+            "text": ", single"
+          },
+          {
+            "index": 10,
+            "elapsed_ms": 599.9571019783616,
+            "text": " paragraph.\n\n"
+          },
+          {
+            "index": 11,
+            "elapsed_ms": 649.7195521369576,
+            "text": "Key"
+          },
+          {
+            "index": 12,
+            "elapsed_ms": 697.9541899636388,
+            "text": " elements"
+          },
+          {
+            "index": 13,
+            "elapsed_ms": 747.0904663205147,
+            "text": ": light"
+          },
+          {
+            "index": 14,
+            "elapsed_ms": 796.142945997417,
+            "text": " energy"
+          },
+          {
+            "index": 15,
+            "elapsed_ms": 843.7679042108357,
+            "text": " captured"
+          },
+          {
+            "index": 16,
+            "elapsed_ms": 892.0834590680897,
+            "text": " by chlor"
+          },
+          {
+            "index": 17,
+            "elapsed_ms": 942.2943750396371,
+            "text": "ophyll in"
+          },
+          {
+            "index": 18,
+            "elapsed_ms": 989.9180782958865,
+            "text": " chloroplasts,"
+          },
+          {
+            "index": 19,
+            "elapsed_ms": 1041.7783642187715,
+            "text": " light"
+          },
+          {
+            "index": 20,
+            "elapsed_ms": 1089.7053591907024,
+            "text": "-dependent reactions split"
+          },
+          {
+            "index": 21,
+            "elapsed_ms": 1137.925127055496,
+            "text": " water releasing"
+          },
+          {
+            "index": 22,
+            "elapsed_ms": 1186.627582181245,
+            "text": " O2,"
+          },
+          {
+            "index": 23,
+            "elapsed_ms": 1235.289057251066,
+            "text": " produce ATP and"
+          },
+          {
+            "index": 24,
+            "elapsed_ms": 1290.7258560881019,
+            "text": " NADPH,"
+          },
+          {
+            "index": 25,
+            "elapsed_ms": 1332.283828407526,
+            "text": " Calvin"
+          },
+          {
+            "index": 26,
+            "elapsed_ms": 1381.439481396228,
+            "text": " cycle fixes"
+          },
+          {
+            "index": 27,
+            "elapsed_ms": 1430.7112623937428,
+            "text": " CO2 into"
+          },
+          {
+            "index": 28,
+            "elapsed_ms": 1477.658491116017,
+            "text": " sugars"
+          },
+          {
+            "index": 29,
+            "elapsed_ms": 1527.6261973194778,
+            "text": " using Rub"
+          },
+          {
+            "index": 30,
+            "elapsed_ms": 1575.9707409888506,
+            "text": "isco,"
+          },
+          {
+            "index": 31,
+            "elapsed_ms": 1624.6613040566444,
+            "text": " overall"
+          },
+          {
+            "index": 32,
+            "elapsed_ms": 1673.7008444033563,
+            "text": " equation "
+          },
+          {
+            "index": 33,
+            "elapsed_ms": 1728.523408062756,
+            "text": "6CO"
+          },
+          {
+            "index": 34,
+            "elapsed_ms": 1770.7175551913679,
+            "text": "2 + 6"
+          },
+          {
+            "index": 35,
+            "elapsed_ms": 1820.301182102412,
+            "text": "H2O"
+          },
+          {
+            "index": 36,
+            "elapsed_ms": 1868.2122621685266,
+            "text": " + light \u2192"
+          },
+          {
+            "index": 37,
+            "elapsed_ms": 1916.6624932549894,
+            "text": " C6H"
+          },
+          {
+            "index": 38,
+            "elapsed_ms": 1975.884661078453,
+            "text": "12O"
+          },
+          {
+            "index": 39,
+            "elapsed_ms": 2018.1898269802332,
+            "text": "6 + "
+          },
+          {
+            "index": 40,
+            "elapsed_ms": 2068.6669521965086,
+            "text": "6O"
+          },
+          {
+            "index": 41,
+            "elapsed_ms": 2119.524836074561,
+            "text": "2. Mention"
+          },
+          {
+            "index": 42,
+            "elapsed_ms": 2167.5234981812537,
+            "text": " it's the"
+          },
+          {
+            "index": 43,
+            "elapsed_ms": 2214.3015321344137,
+            "text": " foundation"
+          },
+          {
+            "index": 44,
+            "elapsed_ms": 2262.596281245351,
+            "text": " of most food"
+          },
+          {
+            "index": 45,
+            "elapsed_ms": 2310.6214832514524,
+            "text": " chains"
+          },
+          {
+            "index": 46,
+            "elapsed_ms": 2360.8131580986083,
+            "text": " and oxygenates"
+          },
+          {
+            "index": 47,
+            "elapsed_ms": 2408.6841363459826,
+            "text": " atmosphere.\n\nOne"
+          },
+          {
+            "index": 48,
+            "elapsed_ms": 2458.6728741414845,
+            "text": " paragraph,"
+          },
+          {
+            "index": 49,
+            "elapsed_ms": 2508.663444314152,
+            "text": " maybe "
+          },
+          {
+            "index": 50,
+            "elapsed_ms": 2556.706715375185,
+            "text": "5"
+          },
+          {
+            "index": 51,
+            "elapsed_ms": 2605.3208061493933,
+            "text": "-8"
+          },
+          {
+            "index": 52,
+            "elapsed_ms": 2654.7917663119733,
+            "text": "Photos sentences."
+          },
+          {
+            "index": 53,
+            "elapsed_ms": 2702.6439723558724,
+            "text": "ynthesis is the"
+          },
+          {
+            "index": 54,
+            "elapsed_ms": 2751.659533008933,
+            "text": " process by which plants"
+          },
+          {
+            "index": 55,
+            "elapsed_ms": 2800.5630471743643,
+            "text": ", algae"
+          },
+          {
+            "index": 56,
+            "elapsed_ms": 2850.5365452729166,
+            "text": ", and"
+          },
+          {
+            "index": 57,
+            "elapsed_ms": 2897.8402824141085,
+            "text": " certain bacteria convert"
+          },
+          {
+            "index": 58,
+            "elapsed_ms": 2947.716571390629,
+            "text": " light energy into"
+          },
+          {
+            "index": 59,
+            "elapsed_ms": 3014.2662981525064,
+            "text": " chemical energy stored"
+          },
+          {
+            "index": 60,
+            "elapsed_ms": 3044.1280882805586,
+            "text": " in sugars"
+          },
+          {
+            "index": 61,
+            "elapsed_ms": 3097.148646134883,
+            "text": ". It"
+          },
+          {
+            "index": 62,
+            "elapsed_ms": 3146.2661339901388,
+            "text": " begins"
+          },
+          {
+            "index": 63,
+            "elapsed_ms": 3193.601342383772,
+            "text": " when pig"
+          },
+          {
+            "index": 64,
+            "elapsed_ms": 3242.5797982141376,
+            "text": "ments such"
+          },
+          {
+            "index": 65,
+            "elapsed_ms": 3290.5671349726617,
+            "text": " as chlorophyll"
+          },
+          {
+            "index": 66,
+            "elapsed_ms": 3338.802867103368,
+            "text": "\u2014h"
+          },
+          {
+            "index": 67,
+            "elapsed_ms": 3388.6247663758695,
+            "text": "oused in the th"
+          },
+          {
+            "index": 68,
+            "elapsed_ms": 3437.9261820577085,
+            "text": "ylak"
+          },
+          {
+            "index": 69,
+            "elapsed_ms": 3486.578749027103,
+            "text": "oid membranes"
+          },
+          {
+            "index": 70,
+            "elapsed_ms": 3534.6301873214543,
+            "text": " of chloroplast"
+          },
+          {
+            "index": 71,
+            "elapsed_ms": 3583.6434164084494,
+            "text": "s\u2014abs"
+          },
+          {
+            "index": 72,
+            "elapsed_ms": 3639.4262639805675,
+            "text": "orb photons"
+          },
+          {
+            "index": 73,
+            "elapsed_ms": 3682.6862921006978,
+            "text": ","
+          },
+          {
+            "index": 74,
+            "elapsed_ms": 3733.2777990959585,
+            "text": " energ"
+          },
+          {
+            "index": 75,
+            "elapsed_ms": 3777.755983173847,
+            "text": "izing electrons"
+          },
+          {
+            "index": 76,
+            "elapsed_ms": 3826.8859540112317,
+            "text": " that travel"
+          },
+          {
+            "index": 77,
+            "elapsed_ms": 3873.6357833258808,
+            "text": " through an"
+          },
+          {
+            "index": 78,
+            "elapsed_ms": 3922.6822280324996,
+            "text": " electron transport chain"
+          },
+          {
+            "index": 79,
+            "elapsed_ms": 3975.750028155744,
+            "text": ". This \""
+          },
+          {
+            "index": 80,
+            "elapsed_ms": 4039.4330080598593,
+            "text": "light-dependent\""
+          },
+          {
+            "index": 81,
+            "elapsed_ms": 4077.574633061886,
+            "text": " stage uses"
+          },
+          {
+            "index": 82,
+            "elapsed_ms": 4122.142224106938,
+            "text": " that"
+          },
+          {
+            "index": 83,
+            "elapsed_ms": 4169.5907870307565,
+            "text": " flow"
+          },
+          {
+            "index": 84,
+            "elapsed_ms": 4217.76858298108,
+            "text": " of"
+          },
+          {
+            "index": 85,
+            "elapsed_ms": 4266.621837392449,
+            "text": " electrons"
+          },
+          {
+            "index": 86,
+            "elapsed_ms": 4314.60467306897,
+            "text": " to pump pro"
+          },
+          {
+            "index": 87,
+            "elapsed_ms": 4363.888555206358,
+            "text": "tons and"
+          },
+          {
+            "index": 88,
+            "elapsed_ms": 4411.474303342402,
+            "text": " generate ATP and N"
+          },
+          {
+            "index": 89,
+            "elapsed_ms": 4514.174348209053,
+            "text": "ADPH,"
+          },
+          {
+            "index": 90,
+            "elapsed_ms": 4514.291155152023,
+            "text": " and"
+          },
+          {
+            "index": 91,
+            "elapsed_ms": 4558.601593133062,
+            "text": " it splits"
+          },
+          {
+            "index": 92,
+            "elapsed_ms": 4616.8636763468385,
+            "text": " water molecules to"
+          },
+          {
+            "index": 93,
+            "elapsed_ms": 4654.495160095394,
+            "text": " replace the lost"
+          },
+          {
+            "index": 94,
+            "elapsed_ms": 4705.252001993358,
+            "text": " electrons,"
+          },
+          {
+            "index": 95,
+            "elapsed_ms": 4751.758189406246,
+            "text": " releasing oxygen as"
+          },
+          {
+            "index": 96,
+            "elapsed_ms": 4805.420816410333,
+            "text": " a by"
+          },
+          {
+            "index": 97,
+            "elapsed_ms": 4849.646458402276,
+            "text": "product ("
+          },
+          {
+            "index": 98,
+            "elapsed_ms": 4901.21380938217,
+            "text": "which is why"
+          },
+          {
+            "index": 99,
+            "elapsed_ms": 4946.720260195434,
+            "text": " the O"
+          },
+          {
+            "index": 100,
+            "elapsed_ms": 4994.672012981027,
+            "text": "\u2082 we"
+          },
+          {
+            "index": 101,
+            "elapsed_ms": 5043.614642228931,
+            "text": " breathe comes"
+          },
+          {
+            "index": 102,
+            "elapsed_ms": 5092.907565180212,
+            "text": " from water"
+          },
+          {
+            "index": 103,
+            "elapsed_ms": 5144.569383002818,
+            "text": ", not carbon"
+          },
+          {
+            "index": 104,
+            "elapsed_ms": 5195.393251255155,
+            "text": " dioxide). The ATP"
+          },
+          {
+            "index": 105,
+            "elapsed_ms": 5242.800265084952,
+            "text": " and N"
+          },
+          {
+            "index": 106,
+            "elapsed_ms": 5292.525489348918,
+            "text": "ADPH then"
+          },
+          {
+            "index": 107,
+            "elapsed_ms": 5339.684462174773,
+            "text": " power the \"light"
+          },
+          {
+            "index": 108,
+            "elapsed_ms": 5390.045436099172,
+            "text": "-independent\" reactions"
+          },
+          {
+            "index": 109,
+            "elapsed_ms": 5438.826625235379,
+            "text": ", or Calvin cycle"
+          },
+          {
+            "index": 110,
+            "elapsed_ms": 5486.7633120156825,
+            "text": ", in the st"
+          },
+          {
+            "index": 111,
+            "elapsed_ms": 5538.450196385384,
+            "text": "roma,"
+          },
+          {
+            "index": 112,
+            "elapsed_ms": 5585.694350302219,
+            "text": " where the"
+          },
+          {
+            "index": 113,
+            "elapsed_ms": 5635.636077262461,
+            "text": " enzyme RuB"
+          },
+          {
+            "index": 114,
+            "elapsed_ms": 5687.018388416618,
+            "text": "isCO"
+          },
+          {
+            "index": 115,
+            "elapsed_ms": 5732.935558073223,
+            "text": " attaches"
+          },
+          {
+            "index": 116,
+            "elapsed_ms": 5779.9625541083515,
+            "text": " CO"
+          },
+          {
+            "index": 117,
+            "elapsed_ms": 5828.7281934171915,
+            "text": "\u2082 to"
+          },
+          {
+            "index": 118,
+            "elapsed_ms": 5876.021376345307,
+            "text": " a five"
+          },
+          {
+            "index": 119,
+            "elapsed_ms": 5924.656250048429,
+            "text": "-carbon molecule"
+          },
+          {
+            "index": 120,
+            "elapsed_ms": 5979.041125159711,
+            "text": " and a"
+          },
+          {
+            "index": 121,
+            "elapsed_ms": 6027.137499302626,
+            "text": " series of reactions"
+          },
+          {
+            "index": 122,
+            "elapsed_ms": 6073.651617392898,
+            "text": " ultimately produces"
+          },
+          {
+            "index": 123,
+            "elapsed_ms": 6121.70777330175,
+            "text": " glucose and other"
+          },
+          {
+            "index": 124,
+            "elapsed_ms": 6171.6011529788375,
+            "text": " carbohydrates. Sum"
+          },
+          {
+            "index": 125,
+            "elapsed_ms": 6221.31094802171,
+            "text": "marized overall"
+          },
+          {
+            "index": 126,
+            "elapsed_ms": 6268.588877283037,
+            "text": ", the process"
+          },
+          {
+            "index": 127,
+            "elapsed_ms": 6318.567235022783,
+            "text": " is 6CO"
+          },
+          {
+            "index": 128,
+            "elapsed_ms": 6367.608358152211,
+            "text": "\u2082 + 6"
+          },
+          {
+            "index": 129,
+            "elapsed_ms": 6417.022094130516,
+            "text": "H\u2082O +"
+          },
+          {
+            "index": 130,
+            "elapsed_ms": 6465.350466314703,
+            "text": " light energy \u2192"
+          },
+          {
+            "index": 131,
+            "elapsed_ms": 6514.675974380225,
+            "text": " C\u2086"
+          },
+          {
+            "index": 132,
+            "elapsed_ms": 6563.6052172631025,
+            "text": "H\u2081"
+          },
+          {
+            "index": 133,
+            "elapsed_ms": 6612.62524407357,
+            "text": "\u2082O"
+          },
+          {
+            "index": 134,
+            "elapsed_ms": 6660.658880136907,
+            "text": "\u2086 +"
+          },
+          {
+            "index": 135,
+            "elapsed_ms": 6710.629028268158,
+            "text": " 6O\u2082"
+          },
+          {
+            "index": 136,
+            "elapsed_ms": 6762.123157270253,
+            "text": ". Beyond"
+          },
+          {
+            "index": 137,
+            "elapsed_ms": 6810.704292263836,
+            "text": " fuel"
+          },
+          {
+            "index": 138,
+            "elapsed_ms": 6864.869577344507,
+            "text": "ing the"
+          },
+          {
+            "index": 139,
+            "elapsed_ms": 6906.6581493243575,
+            "text": " plant itself"
+          },
+          {
+            "index": 140,
+            "elapsed_ms": 6966.901357285678,
+            "text": ", photos"
+          },
+          {
+            "index": 141,
+            "elapsed_ms": 7028.791758231819,
+            "text": "ynthesis forms"
+          },
+          {
+            "index": 142,
+            "elapsed_ms": 7064.828052185476,
+            "text": " the base of"
+          },
+          {
+            "index": 143,
+            "elapsed_ms": 7102.96883713454,
+            "text": " nearly every"
+          },
+          {
+            "index": 144,
+            "elapsed_ms": 7162.1413649991155,
+            "text": " food chain on"
+          },
+          {
+            "index": 145,
+            "elapsed_ms": 7221.841137390584,
+            "text": " Earth and"
+          },
+          {
+            "index": 146,
+            "elapsed_ms": 7267.484460026026,
+            "text": " has"
+          },
+          {
+            "index": 147,
+            "elapsed_ms": 7310.7319520786405,
+            "text": " historically"
+          },
+          {
+            "index": 148,
+            "elapsed_ms": 7346.313841175288,
+            "text": " shaped"
+          },
+          {
+            "index": 149,
+            "elapsed_ms": 7395.021675154567,
+            "text": " the"
+          },
+          {
+            "index": 150,
+            "elapsed_ms": 7444.011298008263,
+            "text": " atmosphere by oxygenating"
+          },
+          {
+            "index": 151,
+            "elapsed_ms": 7491.713376250118,
+            "text": " it and drawing"
+          },
+          {
+            "index": 152,
+            "elapsed_ms": 7540.478490293026,
+            "text": " down carbon"
+          },
+          {
+            "index": 153,
+            "elapsed_ms": 7590.965011157095,
+            "text": " dioxide."
+          }
+        ],
+        "tool_calls": [],
+        "tool_latency_ms": null,
+        "prompt_tokens": null,
+        "finish_reason": "stop"
+      }
+    ]
+  }
+}

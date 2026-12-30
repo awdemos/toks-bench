@@ -90,3 +90,43 @@ def test_aggregate_csv_sanitizes_formula_injection(tmp_path: Path, monkeypatch) 
     assert aggregate_cli([str(results_dir)]) == 0
     csv_text = (tmp_path / "results" / "aggregate.csv").read_text(encoding="utf-8")
     assert "'=cmd|'/C calc'!A0" in csv_text
+
+
+def test_main_creates_output_parent_dirs(tmp_path: Path, monkeypatch) -> None:
+    from types import SimpleNamespace
+
+    import toks_bench.cli as cli_mod
+
+    cfg_path = tmp_path / "config.yaml"
+    cfg_path.write_text(
+        """
+defaults:
+  runs: 1
+providers:
+  p:
+    kind: llama-server
+    base_url: http://localhost:8080/v1
+    model: m
+prompts:
+  short:
+    messages:
+      - role: user
+        content: hi
+""",
+        encoding="utf-8",
+    )
+    fake_result = SimpleNamespace(aggregate={"tok_per_sec_mean": 10.0})
+    monkeypatch.setattr(cli_mod, "_run_benchmark", lambda args, config: [("p", fake_result)])
+    monkeypatch.setattr(cli_mod, "_format_json", lambda results: '{"ok": true}')
+    monkeypatch.setattr(cli_mod, "_format_table", lambda rows: "ok")
+    monkeypatch.chdir(tmp_path)
+    assert cli_mod.main([
+        "--config", str(cfg_path),
+        "--provider", "p",
+        "--prompt", "short",
+        "--format", "json",
+        "--output", "results/nested/run.json",
+    ]) == 0
+    out = tmp_path / "results" / "nested" / "run.json"
+    assert out.exists()
+    assert json.loads(out.read_text(encoding="utf-8"))

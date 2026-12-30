@@ -1,0 +1,4983 @@
+{
+  "vllm-qwen4-spark": {
+    "aggregate": {
+      "runs": 5,
+      "output_tokens_mean": 196.2,
+      "output_tokens_p95": 201,
+      "ttft_ms_mean": 137.54033809527755,
+      "ttft_ms_p95": 109.34793017804623,
+      "tpot_ms_mean": 50.09506579191014,
+      "tpot_ms_p95": 49.42730410799089,
+      "tok_per_sec_mean": 19.80019907215974,
+      "tok_per_sec_median": 20.111635656448566,
+      "tok_per_sec_p95": 20.113700606812582,
+      "tok_per_sec_std": 0.5523584338961298,
+      "tool_calls_mean": 0,
+      "finish_reasons": {
+        "length": 5
+      }
+    },
+    "runs": [
+      {
+        "output_tokens": 201,
+        "ttft_ms": 305.4422438144684,
+        "total_ms": 10171.737782191485,
+        "token_timestamps": [
+          {
+            "index": 0,
+            "elapsed_ms": 305.61690917238593,
+            "text": "The"
+          },
+          {
+            "index": 1,
+            "elapsed_ms": 352.1173261106014,
+            "text": " user wants"
+          },
+          {
+            "index": 2,
+            "elapsed_ms": 402.2783008404076,
+            "text": " a Python function to"
+          },
+          {
+            "index": 3,
+            "elapsed_ms": 450.8034368045628,
+            "text": " flatten a nested list"
+          },
+          {
+            "index": 4,
+            "elapsed_ms": 500.1970990560949,
+            "text": " of integers. Let"
+          },
+          {
+            "index": 5,
+            "elapsed_ms": 550.8550847880542,
+            "text": " me provide a clean"
+          },
+          {
+            "index": 6,
+            "elapsed_ms": 598.1682310812175,
+            "text": " solution"
+          },
+          {
+            "index": 7,
+            "elapsed_ms": 646.186004858464,
+            "text": " with explanation"
+          },
+          {
+            "index": 8,
+            "elapsed_ms": 697.998802177608,
+            "text": ", maybe multiple"
+          },
+          {
+            "index": 9,
+            "elapsed_ms": 747.2155629657209,
+            "text": " approaches ("
+          },
+          {
+            "index": 10,
+            "elapsed_ms": 795.1751658692956,
+            "text": "recursive,"
+          },
+          {
+            "index": 11,
+            "elapsed_ms": 845.9102138876915,
+            "text": " iterative with"
+          },
+          {
+            "index": 12,
+            "elapsed_ms": 890.0428568013012,
+            "text": " stack),"
+          },
+          {
+            "index": 13,
+            "elapsed_ms": 938.9333031140268,
+            "text": " handle"
+          },
+          {
+            "index": 14,
+            "elapsed_ms": 988.2830600254238,
+            "text": " edge cases, and"
+          },
+          {
+            "index": 15,
+            "elapsed_ms": 1037.244648206979,
+            "text": " include"
+          },
+          {
+            "index": 16,
+            "elapsed_ms": 1087.2996067628264,
+            "text": " examples"
+          },
+          {
+            "index": 17,
+            "elapsed_ms": 1136.159862857312,
+            "text": "/tests"
+          },
+          {
+            "index": 18,
+            "elapsed_ms": 1186.1461191438138,
+            "text": ".\n\nLet"
+          },
+          {
+            "index": 19,
+            "elapsed_ms": 1237.5579942017794,
+            "text": " me write"
+          },
+          {
+            "index": 20,
+            "elapsed_ms": 1284.1325900517404,
+            "text": " good code."
+          },
+          {
+            "index": 21,
+            "elapsed_ms": 1332.1762061677873,
+            "text": "\n\nBasic"
+          },
+          {
+            "index": 22,
+            "elapsed_ms": 1382.560078985989,
+            "text": " recursive:"
+          },
+          {
+            "index": 23,
+            "elapsed_ms": 1430.1742920652032,
+            "text": "\n\n```python"
+          },
+          {
+            "index": 24,
+            "elapsed_ms": 1480.5003590881824,
+            "text": "\nfrom"
+          },
+          {
+            "index": 25,
+            "elapsed_ms": 1529.2037772014737,
+            "text": " typing import Any"
+          },
+          {
+            "index": 26,
+            "elapsed_ms": 1576.134136877954,
+            "text": ", Iterable, Iterator"
+          },
+          {
+            "index": 27,
+            "elapsed_ms": 1628.0855550430715,
+            "text": ","
+          },
+          {
+            "index": 28,
+            "elapsed_ms": 1677.1748191677034,
+            "text": " List\n\n"
+          },
+          {
+            "index": 29,
+            "elapsed_ms": 1728.1916160136461,
+            "text": "def flatten(n"
+          },
+          {
+            "index": 30,
+            "elapsed_ms": 1775.854661129415,
+            "text": "ested):"
+          },
+          {
+            "index": 31,
+            "elapsed_ms": 1825.0318858772516,
+            "text": "\n    for"
+          },
+          {
+            "index": 32,
+            "elapsed_ms": 1873.324291780591,
+            "text": " item in"
+          },
+          {
+            "index": 33,
+            "elapsed_ms": 1922.742135822773,
+            "text": " nested:\n       "
+          },
+          {
+            "index": 34,
+            "elapsed_ms": 1971.247616223991,
+            "text": " if isinstance(item"
+          },
+          {
+            "index": 35,
+            "elapsed_ms": 2033.3696617744863,
+            "text": ", ("
+          },
+          {
+            "index": 36,
+            "elapsed_ms": 2074.2345498874784,
+            "text": "list,"
+          },
+          {
+            "index": 37,
+            "elapsed_ms": 2122.167356777936,
+            "text": " tuple)):"
+          },
+          {
+            "index": 38,
+            "elapsed_ms": 2171.1665308102965,
+            "text": "\n           "
+          },
+          {
+            "index": 39,
+            "elapsed_ms": 2221.343438141048,
+            "text": " yield from flatten(item"
+          },
+          {
+            "index": 40,
+            "elapsed_ms": 2269.246024079621,
+            "text": ")\n       "
+          },
+          {
+            "index": 41,
+            "elapsed_ms": 2319.1870218142867,
+            "text": " else:\n           "
+          },
+          {
+            "index": 42,
+            "elapsed_ms": 2369.758964050561,
+            "text": " yield item\n"
+          },
+          {
+            "index": 43,
+            "elapsed_ms": 2422.2420058213174,
+            "text": "```\n\n"
+          },
+          {
+            "index": 44,
+            "elapsed_ms": 2470.2271171845496,
+            "text": "That"
+          },
+          {
+            "index": 45,
+            "elapsed_ms": 2518.2781340554357,
+            "text": "'s a"
+          },
+          {
+            "index": 46,
+            "elapsed_ms": 2576.5027292072773,
+            "text": " generator \u2014 lazy,"
+          },
+          {
+            "index": 47,
+            "elapsed_ms": 2617.6761658862233,
+            "text": " works for arbitrary depth"
+          },
+          {
+            "index": 48,
+            "elapsed_ms": 2667.498474009335,
+            "text": ","
+          },
+          {
+            "index": 49,
+            "elapsed_ms": 2714.761660899967,
+            "text": " no"
+          },
+          {
+            "index": 50,
+            "elapsed_ms": 2764.1674908809364,
+            "text": " recursion limit"
+          },
+          {
+            "index": 51,
+            "elapsed_ms": 2813.1713150069118,
+            "text": " issues for"
+          },
+          {
+            "index": 52,
+            "elapsed_ms": 2865.842482075095,
+            "text": " shallow nesting"
+          },
+          {
+            "index": 53,
+            "elapsed_ms": 2911.2164829857647,
+            "text": " ("
+          },
+          {
+            "index": 54,
+            "elapsed_ms": 2960.1509580388665,
+            "text": "still"
+          },
+          {
+            "index": 55,
+            "elapsed_ms": 3008.291426114738,
+            "text": " recursion for"
+          },
+          {
+            "index": 56,
+            "elapsed_ms": 3058.179432991892,
+            "text": " depth)."
+          },
+          {
+            "index": 57,
+            "elapsed_ms": 3108.187486883253,
+            "text": " Also"
+          },
+          {
+            "index": 58,
+            "elapsed_ms": 3158.123859204352,
+            "text": " an"
+          },
+          {
+            "index": 59,
+            "elapsed_ms": 3207.186682149768,
+            "text": " iterative version to"
+          },
+          {
+            "index": 60,
+            "elapsed_ms": 3258.0718700774014,
+            "text": " avoid recursion"
+          },
+          {
+            "index": 61,
+            "elapsed_ms": 3306.614965200424,
+            "text": " limits.\n\nLet"
+          },
+          {
+            "index": 62,
+            "elapsed_ms": 3356.1785989440978,
+            "text": " me provide"
+          },
+          {
+            "index": 63,
+            "elapsed_ms": 3406.0911810956895,
+            "text": ":\n"
+          },
+          {
+            "index": 64,
+            "elapsed_ms": 3454.2413991875947,
+            "text": "1. Simple"
+          },
+          {
+            "index": 65,
+            "elapsed_ms": 3503.3328188583255,
+            "text": " recursive version returning"
+          },
+          {
+            "index": 66,
+            "elapsed_ms": 3551.1635979637504,
+            "text": " a"
+          },
+          {
+            "index": 67,
+            "elapsed_ms": 3601.2431238777936,
+            "text": " list.\n2"
+          },
+          {
+            "index": 68,
+            "elapsed_ms": 3650.250867009163,
+            "text": ". Generator"
+          },
+          {
+            "index": 69,
+            "elapsed_ms": 3703.215879853815,
+            "text": " version (lazy)."
+          },
+          {
+            "index": 70,
+            "elapsed_ms": 3753.2079238444567,
+            "text": "\n3"
+          },
+          {
+            "index": 71,
+            "elapsed_ms": 3803.2240690663457,
+            "text": ". Iter"
+          },
+          {
+            "index": 72,
+            "elapsed_ms": 3852.547540795058,
+            "text": "ative version with"
+          },
+          {
+            "index": 73,
+            "elapsed_ms": 3901.085809804499,
+            "text": " stack"
+          },
+          {
+            "index": 74,
+            "elapsed_ms": 3961.994514800608,
+            "text": " (no recursion"
+          },
+          {
+            "index": 75,
+            "elapsed_ms": 4002.1235798485577,
+            "text": " limit).\n\nInclude"
+          },
+          {
+            "index": 76,
+            "elapsed_ms": 4054.670067038387,
+            "text": " type"
+          },
+          {
+            "index": 77,
+            "elapsed_ms": 4103.756721131504,
+            "text": " hints,"
+          },
+          {
+            "index": 78,
+            "elapsed_ms": 4151.210361160338,
+            "text": " docstrings, examples"
+          },
+          {
+            "index": 79,
+            "elapsed_ms": 4200.194479897618,
+            "text": "."
+          },
+          {
+            "index": 80,
+            "elapsed_ms": 4249.261999968439,
+            "text": "\n\nAlso"
+          },
+          {
+            "index": 81,
+            "elapsed_ms": 4298.173266928643,
+            "text": " mention handling other"
+          },
+          {
+            "index": 82,
+            "elapsed_ms": 4346.537357196212,
+            "text": " iterables ("
+          },
+          {
+            "index": 83,
+            "elapsed_ms": 4401.80668188259,
+            "text": "strings should"
+          },
+          {
+            "index": 84,
+            "elapsed_ms": 4512.940141838044,
+            "text": " be treated"
+          },
+          {
+            "index": 85,
+            "elapsed_ms": 4513.057962059975,
+            "text": " as atoms"
+          },
+          {
+            "index": 86,
+            "elapsed_ms": 4542.033439967781,
+            "text": " probably"
+          },
+          {
+            "index": 87,
+            "elapsed_ms": 4591.27834206447,
+            "text": " \u2014"
+          },
+          {
+            "index": 88,
+            "elapsed_ms": 4640.160257928073,
+            "text": " for integers only"
+          },
+          {
+            "index": 89,
+            "elapsed_ms": 4688.457928132266,
+            "text": " it"
+          },
+          {
+            "index": 90,
+            "elapsed_ms": 4737.124956212938,
+            "text": " doesn't matter)."
+          },
+          {
+            "index": 91,
+            "elapsed_ms": 4787.178770173341,
+            "text": "\n\nLet"
+          },
+          {
+            "index": 92,
+            "elapsed_ms": 4837.1606902219355,
+            "text": " me write"
+          },
+          {
+            "index": 93,
+            "elapsed_ms": 4885.130024049431,
+            "text": " it out"
+          },
+          {
+            "index": 94,
+            "elapsed_ms": 4937.269931193441,
+            "text": "##."
+          },
+          {
+            "index": 95,
+            "elapsed_ms": 4984.173275064677,
+            "text": " Simple recursive version\n\n"
+          },
+          {
+            "index": 96,
+            "elapsed_ms": 5032.177629880607,
+            "text": "```python\nfrom"
+          },
+          {
+            "index": 97,
+            "elapsed_ms": 5081.161811947823,
+            "text": " typing import"
+          },
+          {
+            "index": 98,
+            "elapsed_ms": 5129.1583920829,
+            "text": " Any, List"
+          },
+          {
+            "index": 99,
+            "elapsed_ms": 5179.151685908437,
+            "text": "\n\n\n"
+          },
+          {
+            "index": 100,
+            "elapsed_ms": 5229.172869119793,
+            "text": "def flatten(n"
+          },
+          {
+            "index": 101,
+            "elapsed_ms": 5278.1423279084265,
+            "text": "ested: List"
+          },
+          {
+            "index": 102,
+            "elapsed_ms": 5327.20996113494,
+            "text": "[Any]) ->"
+          },
+          {
+            "index": 103,
+            "elapsed_ms": 5376.257686875761,
+            "text": " List[int]:"
+          },
+          {
+            "index": 104,
+            "elapsed_ms": 5425.21652393043,
+            "text": "\n    \"\"\""
+          },
+          {
+            "index": 105,
+            "elapsed_ms": 5474.192006979138,
+            "text": "\n    Return"
+          },
+          {
+            "index": 106,
+            "elapsed_ms": 5524.147237185389,
+            "text": " a new"
+          },
+          {
+            "index": 107,
+            "elapsed_ms": 5570.27031108737,
+            "text": " flat"
+          },
+          {
+            "index": 108,
+            "elapsed_ms": 5620.831440202892,
+            "text": " list containing"
+          },
+          {
+            "index": 109,
+            "elapsed_ms": 5673.282545991242,
+            "text": " the"
+          },
+          {
+            "index": 110,
+            "elapsed_ms": 5717.3428209498525,
+            "text": " integers from"
+          },
+          {
+            "index": 111,
+            "elapsed_ms": 5768.263983074576,
+            "text": " `nested`,"
+          },
+          {
+            "index": 112,
+            "elapsed_ms": 5822.093939874321,
+            "text": "\n    at"
+          },
+          {
+            "index": 113,
+            "elapsed_ms": 5866.910512093455,
+            "text": " any level"
+          },
+          {
+            "index": 114,
+            "elapsed_ms": 5915.17578298226,
+            "text": " of nesting"
+          },
+          {
+            "index": 115,
+            "elapsed_ms": 5965.145057067275,
+            "text": ".\n\n    >>>"
+          },
+          {
+            "index": 116,
+            "elapsed_ms": 6018.222189042717,
+            "text": " flatten(["
+          },
+          {
+            "index": 117,
+            "elapsed_ms": 6067.291169892997,
+            "text": "1, [2"
+          },
+          {
+            "index": 118,
+            "elapsed_ms": 6114.232636988163,
+            "text": ", "
+          },
+          {
+            "index": 119,
+            "elapsed_ms": 6163.069501053542,
+            "text": "3],"
+          },
+          {
+            "index": 120,
+            "elapsed_ms": 6216.737757902592,
+            "text": " [4, ["
+          },
+          {
+            "index": 121,
+            "elapsed_ms": 6259.21920593828,
+            "text": "5, "
+          },
+          {
+            "index": 122,
+            "elapsed_ms": 6311.926793772727,
+            "text": "6]]])"
+          },
+          {
+            "index": 123,
+            "elapsed_ms": 6358.152321074158,
+            "text": "\n    [1"
+          },
+          {
+            "index": 124,
+            "elapsed_ms": 6410.091343801469,
+            "text": ", 2,"
+          },
+          {
+            "index": 125,
+            "elapsed_ms": 6458.232535980642,
+            "text": " 3, "
+          },
+          {
+            "index": 126,
+            "elapsed_ms": 6509.57966176793,
+            "text": "4, "
+          },
+          {
+            "index": 127,
+            "elapsed_ms": 6559.154488146305,
+            "text": "5, "
+          },
+          {
+            "index": 128,
+            "elapsed_ms": 6609.254145994782,
+            "text": "6]\n   "
+          },
+          {
+            "index": 129,
+            "elapsed_ms": 6659.9373877979815,
+            "text": " \"\"\"\n"
+          },
+          {
+            "index": 130,
+            "elapsed_ms": 6708.840174134821,
+            "text": "    result"
+          },
+          {
+            "index": 131,
+            "elapsed_ms": 6779.298945795745,
+            "text": " ="
+          },
+          {
+            "index": 132,
+            "elapsed_ms": 6806.737028993666,
+            "text": " []\n   "
+          },
+          {
+            "index": 133,
+            "elapsed_ms": 6863.904385827482,
+            "text": " for item in"
+          },
+          {
+            "index": 134,
+            "elapsed_ms": 6906.2209678813815,
+            "text": " nested:\n       "
+          },
+          {
+            "index": 135,
+            "elapsed_ms": 6954.345763195306,
+            "text": " if isinstance(item,"
+          },
+          {
+            "index": 136,
+            "elapsed_ms": 7004.299626220018,
+            "text": " (list,"
+          },
+          {
+            "index": 137,
+            "elapsed_ms": 7105.0989869982,
+            "text": " tuple)):\n           "
+          },
+          {
+            "index": 138,
+            "elapsed_ms": 7105.2148579619825,
+            "text": " result.extend(fl"
+          },
+          {
+            "index": 139,
+            "elapsed_ms": 7153.389003127813,
+            "text": "atten(item))"
+          },
+          {
+            "index": 140,
+            "elapsed_ms": 7201.520072761923,
+            "text": "\n        else"
+          },
+          {
+            "index": 141,
+            "elapsed_ms": 7252.2121369838715,
+            "text": ":\n            result"
+          },
+          {
+            "index": 142,
+            "elapsed_ms": 7300.106421113014,
+            "text": ".append(item)\n"
+          },
+          {
+            "index": 143,
+            "elapsed_ms": 7417.821043170989,
+            "text": "    return result\n"
+          },
+          {
+            "index": 144,
+            "elapsed_ms": 7417.943648062646,
+            "text": "```\n\n"
+          },
+          {
+            "index": 145,
+            "elapsed_ms": 7449.154886882752,
+            "text": "`"
+          },
+          {
+            "index": 146,
+            "elapsed_ms": 7498.167978134006,
+            "text": "extend`"
+          },
+          {
+            "index": 147,
+            "elapsed_ms": 7548.221739940345,
+            "text": " (rather"
+          },
+          {
+            "index": 148,
+            "elapsed_ms": 7597.235464025289,
+            "text": " than `append"
+          },
+          {
+            "index": 149,
+            "elapsed_ms": 7647.219724953175,
+            "text": "`) is the"
+          },
+          {
+            "index": 150,
+            "elapsed_ms": 7696.352696046233,
+            "text": " key detail"
+          },
+          {
+            "index": 151,
+            "elapsed_ms": 7756.333102937788,
+            "text": " \u2014 it splices"
+          },
+          {
+            "index": 152,
+            "elapsed_ms": 7796.768703963608,
+            "text": " the flattened"
+          },
+          {
+            "index": 153,
+            "elapsed_ms": 7854.812730103731,
+            "text": " sub"
+          },
+          {
+            "index": 154,
+            "elapsed_ms": 7897.572339978069,
+            "text": "-list into"
+          },
+          {
+            "index": 155,
+            "elapsed_ms": 7950.585221871734,
+            "text": " `"
+          },
+          {
+            "index": 156,
+            "elapsed_ms": 8004.835263825953,
+            "text": "result`"
+          },
+          {
+            "index": 157,
+            "elapsed_ms": 8058.974610175937,
+            "text": " instead of nesting"
+          },
+          {
+            "index": 158,
+            "elapsed_ms": 8098.23591588065,
+            "text": " it"
+          },
+          {
+            "index": 159,
+            "elapsed_ms": 8150.7630459964275,
+            "text": " one more"
+          },
+          {
+            "index": 160,
+            "elapsed_ms": 8200.93300100416,
+            "text": " level.\n\n##"
+          },
+          {
+            "index": 161,
+            "elapsed_ms": 8246.259756851941,
+            "text": " Generator version ("
+          },
+          {
+            "index": 162,
+            "elapsed_ms": 8302.787967026234,
+            "text": "lazy,"
+          },
+          {
+            "index": 163,
+            "elapsed_ms": 8345.504094846547,
+            "text": " memory-friendly)\n\n"
+          },
+          {
+            "index": 164,
+            "elapsed_ms": 8404.746600892395,
+            "text": "If"
+          },
+          {
+            "index": 165,
+            "elapsed_ms": 8444.139385130256,
+            "text": " the"
+          },
+          {
+            "index": 166,
+            "elapsed_ms": 8493.720800150186,
+            "text": " input is huge"
+          },
+          {
+            "index": 167,
+            "elapsed_ms": 8556.731704156846,
+            "text": ","
+          },
+          {
+            "index": 168,
+            "elapsed_ms": 8589.191424194723,
+            "text": " yield"
+          },
+          {
+            "index": 169,
+            "elapsed_ms": 8638.5100139305,
+            "text": " values"
+          },
+          {
+            "index": 170,
+            "elapsed_ms": 8687.898443080485,
+            "text": " one"
+          },
+          {
+            "index": 171,
+            "elapsed_ms": 8736.268482170999,
+            "text": " at a"
+          },
+          {
+            "index": 172,
+            "elapsed_ms": 8784.242202993482,
+            "text": " time instead of building"
+          },
+          {
+            "index": 173,
+            "elapsed_ms": 8833.301031962037,
+            "text": " a list"
+          },
+          {
+            "index": 174,
+            "elapsed_ms": 8884.001308120787,
+            "text": ":\n\n```python"
+          },
+          {
+            "index": 175,
+            "elapsed_ms": 8931.252779904753,
+            "text": "\nfrom typing import"
+          },
+          {
+            "index": 176,
+            "elapsed_ms": 8979.209269862622,
+            "text": " Any, Iterable,"
+          },
+          {
+            "index": 177,
+            "elapsed_ms": 9028.349372092634,
+            "text": " Iterator\n\n\ndef flatten"
+          },
+          {
+            "index": 178,
+            "elapsed_ms": 9078.505400102586,
+            "text": "_iter(nested"
+          },
+          {
+            "index": 179,
+            "elapsed_ms": 9127.219553105533,
+            "text": ": Iterable[Any"
+          },
+          {
+            "index": 180,
+            "elapsed_ms": 9177.724942099303,
+            "text": "]) -> Iterator"
+          },
+          {
+            "index": 181,
+            "elapsed_ms": 9228.147881105542,
+            "text": "[int]:\n   "
+          },
+          {
+            "index": 182,
+            "elapsed_ms": 9277.354159858078,
+            "text": " \"\"\"Y"
+          },
+          {
+            "index": 183,
+            "elapsed_ms": 9326.855351217091,
+            "text": "ield integers"
+          },
+          {
+            "index": 184,
+            "elapsed_ms": 9379.711898975074,
+            "text": " from arbitrarily"
+          },
+          {
+            "index": 185,
+            "elapsed_ms": 9423.210230190307,
+            "text": " nested iter"
+          },
+          {
+            "index": 186,
+            "elapsed_ms": 9473.21373410523,
+            "text": "ables, in"
+          },
+          {
+            "index": 187,
+            "elapsed_ms": 9523.489721119404,
+            "text": " order.\"\"\"\n   "
+          },
+          {
+            "index": 188,
+            "elapsed_ms": 9573.086470831186,
+            "text": " for item in nested"
+          },
+          {
+            "index": 189,
+            "elapsed_ms": 9621.436128858477,
+            "text": ":\n        if"
+          },
+          {
+            "index": 190,
+            "elapsed_ms": 9669.780003838241,
+            "text": " isinstance(item,"
+          },
+          {
+            "index": 191,
+            "elapsed_ms": 9719.626488164067,
+            "text": " Iterable) and"
+          },
+          {
+            "index": 192,
+            "elapsed_ms": 9767.301142215729,
+            "text": " not isinstance(item,"
+          },
+          {
+            "index": 193,
+            "elapsed_ms": 9818.992801010609,
+            "text": " (str,"
+          },
+          {
+            "index": 194,
+            "elapsed_ms": 9877.24843621254,
+            "text": " bytes)):"
+          },
+          {
+            "index": 195,
+            "elapsed_ms": 9919.42195687443,
+            "text": "\n           "
+          },
+          {
+            "index": 196,
+            "elapsed_ms": 9967.911702115089,
+            "text": " yield from flatten"
+          },
+          {
+            "index": 197,
+            "elapsed_ms": 10020.942599978298,
+            "text": "_iter(item)\n"
+          },
+          {
+            "index": 198,
+            "elapsed_ms": 10079.010181128979,
+            "text": "        else:\n"
+          },
+          {
+            "index": 199,
+            "elapsed_ms": 10123.272419907153,
+            "text": "            yield"
+          },
+          {
+            "index": 200,
+            "elapsed_ms": 10171.546392142773,
+            "text": " item\n"
+          }
+        ],
+        "tool_calls": [],
+        "tool_latency_ms": null,
+        "prompt_tokens": null,
+        "finish_reason": "length"
+      },
+      {
+        "output_tokens": 188,
+        "ttft_ms": 109.34793017804623,
+        "total_ms": 9347.822485025972,
+        "token_timestamps": [
+          {
+            "index": 0,
+            "elapsed_ms": 110.38400838151574,
+            "text": "The"
+          },
+          {
+            "index": 1,
+            "elapsed_ms": 160.44290736317635,
+            "text": " user wants"
+          },
+          {
+            "index": 2,
+            "elapsed_ms": 210.2683912962675,
+            "text": " a Python function to"
+          },
+          {
+            "index": 3,
+            "elapsed_ms": 259.7912712953985,
+            "text": " flatten a nested list"
+          },
+          {
+            "index": 4,
+            "elapsed_ms": 311.9408474303782,
+            "text": " of integers. Let"
+          },
+          {
+            "index": 5,
+            "elapsed_ms": 359.22314738854766,
+            "text": " me write"
+          },
+          {
+            "index": 6,
+            "elapsed_ms": 407.81233506277204,
+            "text": " a clean, well"
+          },
+          {
+            "index": 7,
+            "elapsed_ms": 457.45076006278396,
+            "text": "-documented solution"
+          },
+          {
+            "index": 8,
+            "elapsed_ms": 508.8293254375458,
+            "text": ". I"
+          },
+          {
+            "index": 9,
+            "elapsed_ms": 553.3987651579082,
+            "text": " should probably provide"
+          },
+          {
+            "index": 10,
+            "elapsed_ms": 603.3632811158895,
+            "text": " a simple"
+          },
+          {
+            "index": 11,
+            "elapsed_ms": 651.403684169054,
+            "text": " recursive version and"
+          },
+          {
+            "index": 12,
+            "elapsed_ms": 701.4064793474972,
+            "text": " maybe an iterative one"
+          },
+          {
+            "index": 13,
+            "elapsed_ms": 751.8204860389233,
+            "text": ", plus notes"
+          },
+          {
+            "index": 14,
+            "elapsed_ms": 799.440158996731,
+            "text": " on edge"
+          },
+          {
+            "index": 15,
+            "elapsed_ms": 849.2876500822604,
+            "text": " cases.\n\nLet"
+          },
+          {
+            "index": 16,
+            "elapsed_ms": 898.3270414173603,
+            "text": " me write"
+          },
+          {
+            "index": 17,
+            "elapsed_ms": 949.0217710845172,
+            "text": " good code.\n\n"
+          },
+          {
+            "index": 18,
+            "elapsed_ms": 997.3528780974448,
+            "text": "Key considerations:\n"
+          },
+          {
+            "index": 19,
+            "elapsed_ms": 1054.8940813168883,
+            "text": "- Arbitrary"
+          },
+          {
+            "index": 20,
+            "elapsed_ms": 1097.0417293719947,
+            "text": " nesting depth\n"
+          },
+          {
+            "index": 21,
+            "elapsed_ms": 1146.8022833578289,
+            "text": "- Preserve"
+          },
+          {
+            "index": 22,
+            "elapsed_ms": 1194.2816590890288,
+            "text": " order\n"
+          },
+          {
+            "index": 23,
+            "elapsed_ms": 1243.7232290394604,
+            "text": "- Handle"
+          },
+          {
+            "index": 24,
+            "elapsed_ms": 1292.2966610640287,
+            "text": " non-list"
+          },
+          {
+            "index": 25,
+            "elapsed_ms": 1342.4035152420402,
+            "text": " iter"
+          },
+          {
+            "index": 26,
+            "elapsed_ms": 1392.0865021646023,
+            "text": "ables ("
+          },
+          {
+            "index": 27,
+            "elapsed_ms": 1440.95254316926,
+            "text": "tuples)?"
+          },
+          {
+            "index": 28,
+            "elapsed_ms": 1490.2898631989956,
+            "text": " Maybe"
+          },
+          {
+            "index": 29,
+            "elapsed_ms": 1538.367030210793,
+            "text": " mention.\n-"
+          },
+          {
+            "index": 30,
+            "elapsed_ms": 1589.048907160759,
+            "text": " Recursion limit"
+          },
+          {
+            "index": 31,
+            "elapsed_ms": 1642.0355211012065,
+            "text": " for very"
+          },
+          {
+            "index": 32,
+            "elapsed_ms": 1687.357793096453,
+            "text": " deep lists"
+          },
+          {
+            "index": 33,
+            "elapsed_ms": 1738.0614774301648,
+            "text": " \u2014 iterative"
+          },
+          {
+            "index": 34,
+            "elapsed_ms": 1790.985407307744,
+            "text": " version with"
+          },
+          {
+            "index": 35,
+            "elapsed_ms": 1844.0158530138433,
+            "text": " stack"
+          },
+          {
+            "index": 36,
+            "elapsed_ms": 1894.5531114004552,
+            "text": " avoids that"
+          },
+          {
+            "index": 37,
+            "elapsed_ms": 1943.2422732934356,
+            "text": ".\n\nLet"
+          },
+          {
+            "index": 38,
+            "elapsed_ms": 1993.3620342053473,
+            "text": " me provide"
+          },
+          {
+            "index": 39,
+            "elapsed_ms": 2043.2750494219363,
+            "text": ":\n\n1"
+          },
+          {
+            "index": 40,
+            "elapsed_ms": 2093.00976106897,
+            "text": ". Recursive"
+          },
+          {
+            "index": 41,
+            "elapsed_ms": 2140.3567362576723,
+            "text": " one"
+          },
+          {
+            "index": 42,
+            "elapsed_ms": 2189.495353028178,
+            "text": "-liner-ish"
+          },
+          {
+            "index": 43,
+            "elapsed_ms": 2239.47825236246,
+            "text": " version\n2."
+          },
+          {
+            "index": 44,
+            "elapsed_ms": 2287.309531122446,
+            "text": " Iterative version"
+          },
+          {
+            "index": 45,
+            "elapsed_ms": 2338.321297429502,
+            "text": " (no"
+          },
+          {
+            "index": 46,
+            "elapsed_ms": 2399.6477434411645,
+            "text": " recursion limit)"
+          },
+          {
+            "index": 47,
+            "elapsed_ms": 2435.3965800255537,
+            "text": "\n3."
+          },
+          {
+            "index": 48,
+            "elapsed_ms": 2485.3253890760243,
+            "text": " Generator version for"
+          },
+          {
+            "index": 49,
+            "elapsed_ms": 2536.2847703509033,
+            "text": " laz"
+          },
+          {
+            "index": 50,
+            "elapsed_ms": 2585.3155683726072,
+            "text": "iness\n4."
+          },
+          {
+            "index": 51,
+            "elapsed_ms": 2635.152267292142,
+            "text": " Tests/examples"
+          },
+          {
+            "index": 52,
+            "elapsed_ms": 2685.151195153594,
+            "text": "\n\nKeep it"
+          },
+          {
+            "index": 53,
+            "elapsed_ms": 2732.4869791045785,
+            "text": " reasonably concise but complete"
+          },
+          {
+            "index": 54,
+            "elapsed_ms": 2781.3203134573996,
+            "text": "##."
+          },
+          {
+            "index": 55,
+            "elapsed_ms": 2831.40066312626,
+            "text": " Recursive"
+          },
+          {
+            "index": 56,
+            "elapsed_ms": 2881.554156076163,
+            "text": " solution ("
+          },
+          {
+            "index": 57,
+            "elapsed_ms": 2931.3639462925494,
+            "text": "simple and"
+          },
+          {
+            "index": 58,
+            "elapsed_ms": 2978.383078239858,
+            "text": " readable)\n\n```"
+          },
+          {
+            "index": 59,
+            "elapsed_ms": 3028.3662043511868,
+            "text": "python\nfrom"
+          },
+          {
+            "index": 60,
+            "elapsed_ms": 3077.5299654342234,
+            "text": " typing import"
+          },
+          {
+            "index": 61,
+            "elapsed_ms": 3126.3209842145443,
+            "text": " Any, Iterable"
+          },
+          {
+            "index": 62,
+            "elapsed_ms": 3174.408377148211,
+            "text": ", Iterator"
+          },
+          {
+            "index": 63,
+            "elapsed_ms": 3222.379378043115,
+            "text": ", List\n\n\ndef"
+          },
+          {
+            "index": 64,
+            "elapsed_ms": 3276.923227123916,
+            "text": " flatten(n"
+          },
+          {
+            "index": 65,
+            "elapsed_ms": 3321.1801713332534,
+            "text": "ested:"
+          },
+          {
+            "index": 66,
+            "elapsed_ms": 3368.3299431577325,
+            "text": " Iterable[Any"
+          },
+          {
+            "index": 67,
+            "elapsed_ms": 3419.1745901480317,
+            "text": "]) -> List"
+          },
+          {
+            "index": 68,
+            "elapsed_ms": 3466.323286294937,
+            "text": "[int"
+          },
+          {
+            "index": 69,
+            "elapsed_ms": 3515.405429061502,
+            "text": "]:\n    \"\"\""
+          },
+          {
+            "index": 70,
+            "elapsed_ms": 3565.353441052139,
+            "text": "\n"
+          },
+          {
+            "index": 71,
+            "elapsed_ms": 3614.255900029093,
+            "text": "    Flatten"
+          },
+          {
+            "index": 72,
+            "elapsed_ms": 3663.2538801059127,
+            "text": " an"
+          },
+          {
+            "index": 73,
+            "elapsed_ms": 3714.2080990597606,
+            "text": " arbitrarily nested list of"
+          },
+          {
+            "index": 74,
+            "elapsed_ms": 3761.280688457191,
+            "text": " integers into a single"
+          },
+          {
+            "index": 75,
+            "elapsed_ms": 3812.3162081465125,
+            "text": " flat"
+          },
+          {
+            "index": 76,
+            "elapsed_ms": 3867.331013083458,
+            "text": " list.\n\n   "
+          },
+          {
+            "index": 77,
+            "elapsed_ms": 3918.6766650527716,
+            "text": " Args:\n"
+          },
+          {
+            "index": 78,
+            "elapsed_ms": 3967.516217380762,
+            "text": "        nested"
+          },
+          {
+            "index": 79,
+            "elapsed_ms": 4016.641098074615,
+            "text": ": A"
+          },
+          {
+            "index": 80,
+            "elapsed_ms": 4066.324000246823,
+            "text": " list ("
+          },
+          {
+            "index": 81,
+            "elapsed_ms": 4113.449860364199,
+            "text": "or any"
+          },
+          {
+            "index": 82,
+            "elapsed_ms": 4162.491587456316,
+            "text": " iterable) whose"
+          },
+          {
+            "index": 83,
+            "elapsed_ms": 4214.270343072712,
+            "text": " elements are"
+          },
+          {
+            "index": 84,
+            "elapsed_ms": 4259.468805044889,
+            "text": " ints or"
+          },
+          {
+            "index": 85,
+            "elapsed_ms": 4309.3304224312305,
+            "text": " further"
+          },
+          {
+            "index": 86,
+            "elapsed_ms": 4358.750258106738,
+            "text": "\n               "
+          },
+          {
+            "index": 87,
+            "elapsed_ms": 4407.444907352328,
+            "text": " nested lists/t"
+          },
+          {
+            "index": 88,
+            "elapsed_ms": 4456.575605086982,
+            "text": "uples.\n\n   "
+          },
+          {
+            "index": 89,
+            "elapsed_ms": 4507.519698236138,
+            "text": " Returns:\n"
+          },
+          {
+            "index": 90,
+            "elapsed_ms": 4555.44915003702,
+            "text": "        A"
+          },
+          {
+            "index": 91,
+            "elapsed_ms": 4605.734002310783,
+            "text": " new list containing"
+          },
+          {
+            "index": 92,
+            "elapsed_ms": 4653.507540002465,
+            "text": " all"
+          },
+          {
+            "index": 93,
+            "elapsed_ms": 4700.584902428091,
+            "text": " integers in their"
+          },
+          {
+            "index": 94,
+            "elapsed_ms": 4756.715783383697,
+            "text": " original order."
+          },
+          {
+            "index": 95,
+            "elapsed_ms": 4798.382873181254,
+            "text": "\n\n    Examples"
+          },
+          {
+            "index": 96,
+            "elapsed_ms": 4847.9674640111625,
+            "text": ":\n       "
+          },
+          {
+            "index": 97,
+            "elapsed_ms": 4906.565291341394,
+            "text": " >>> flatten([1"
+          },
+          {
+            "index": 98,
+            "elapsed_ms": 4944.462724030018,
+            "text": ", [2"
+          },
+          {
+            "index": 99,
+            "elapsed_ms": 4992.989771999419,
+            "text": ", "
+          },
+          {
+            "index": 100,
+            "elapsed_ms": 5043.753130361438,
+            "text": "3], [4"
+          },
+          {
+            "index": 101,
+            "elapsed_ms": 5091.20339108631,
+            "text": ", [5,"
+          },
+          {
+            "index": 102,
+            "elapsed_ms": 5139.644818380475,
+            "text": " 6]]])"
+          },
+          {
+            "index": 103,
+            "elapsed_ms": 5200.22798422724,
+            "text": "\n        [1"
+          },
+          {
+            "index": 104,
+            "elapsed_ms": 5239.570705220103,
+            "text": ", 2,"
+          },
+          {
+            "index": 105,
+            "elapsed_ms": 5289.5610220730305,
+            "text": " 3, "
+          },
+          {
+            "index": 106,
+            "elapsed_ms": 5339.5283771678805,
+            "text": "4, "
+          },
+          {
+            "index": 107,
+            "elapsed_ms": 5392.441749107093,
+            "text": "5,"
+          },
+          {
+            "index": 108,
+            "elapsed_ms": 5439.521060325205,
+            "text": " 6]"
+          },
+          {
+            "index": 109,
+            "elapsed_ms": 5488.547584041953,
+            "text": "\n        >>>"
+          },
+          {
+            "index": 110,
+            "elapsed_ms": 5538.4781043976545,
+            "text": " flatten([]"
+          },
+          {
+            "index": 111,
+            "elapsed_ms": 5587.450045160949,
+            "text": ")\n        []"
+          },
+          {
+            "index": 112,
+            "elapsed_ms": 5638.2482424378395,
+            "text": "\n   "
+          },
+          {
+            "index": 113,
+            "elapsed_ms": 5685.583959333599,
+            "text": " \"\"\"\n    result"
+          },
+          {
+            "index": 114,
+            "elapsed_ms": 5735.103383194655,
+            "text": ": List[int"
+          },
+          {
+            "index": 115,
+            "elapsed_ms": 5837.543824221939,
+            "text": "] = []"
+          },
+          {
+            "index": 116,
+            "elapsed_ms": 5837.706109043211,
+            "text": "\n    for"
+          },
+          {
+            "index": 117,
+            "elapsed_ms": 5888.592037372291,
+            "text": " item in"
+          },
+          {
+            "index": 118,
+            "elapsed_ms": 5943.616512231529,
+            "text": " nested:\n       "
+          },
+          {
+            "index": 119,
+            "elapsed_ms": 5987.572989426553,
+            "text": " if isinstance(item"
+          },
+          {
+            "index": 120,
+            "elapsed_ms": 6036.388287320733,
+            "text": ", ("
+          },
+          {
+            "index": 121,
+            "elapsed_ms": 6086.799412034452,
+            "text": "list,"
+          },
+          {
+            "index": 122,
+            "elapsed_ms": 6135.354152414948,
+            "text": " tuple)):\n           "
+          },
+          {
+            "index": 123,
+            "elapsed_ms": 6185.744107235223,
+            "text": " result.extend(fl"
+          },
+          {
+            "index": 124,
+            "elapsed_ms": 6232.508325017989,
+            "text": "atten(item))"
+          },
+          {
+            "index": 125,
+            "elapsed_ms": 6291.062330361456,
+            "text": "\n        else"
+          },
+          {
+            "index": 126,
+            "elapsed_ms": 6331.45690523088,
+            "text": ":\n            result"
+          },
+          {
+            "index": 127,
+            "elapsed_ms": 6381.339642219245,
+            "text": ".append(item)\n"
+          },
+          {
+            "index": 128,
+            "elapsed_ms": 6431.640753056854,
+            "text": "    return result"
+          },
+          {
+            "index": 129,
+            "elapsed_ms": 6480.457493104041,
+            "text": "\n```\n\n"
+          },
+          {
+            "index": 130,
+            "elapsed_ms": 6533.453138079494,
+            "text": "## Iter"
+          },
+          {
+            "index": 131,
+            "elapsed_ms": 6583.076040260494,
+            "text": "ative version ("
+          },
+          {
+            "index": 132,
+            "elapsed_ms": 6630.995448213071,
+            "text": "no recursion limit)"
+          },
+          {
+            "index": 133,
+            "elapsed_ms": 6678.486875258386,
+            "text": "\n\nDeep"
+          },
+          {
+            "index": 134,
+            "elapsed_ms": 6730.529704131186,
+            "text": "ly nested"
+          },
+          {
+            "index": 135,
+            "elapsed_ms": 6777.647954411805,
+            "text": " lists can blow"
+          },
+          {
+            "index": 136,
+            "elapsed_ms": 6825.357037130743,
+            "text": " Python"
+          },
+          {
+            "index": 137,
+            "elapsed_ms": 6876.21218431741,
+            "text": "'s recursion limit (~"
+          },
+          {
+            "index": 138,
+            "elapsed_ms": 6925.312061328441,
+            "text": "100"
+          },
+          {
+            "index": 139,
+            "elapsed_ms": 6971.505205146968,
+            "text": "0 frames"
+          },
+          {
+            "index": 140,
+            "elapsed_ms": 7021.4487123303115,
+            "text": "). An"
+          },
+          {
+            "index": 141,
+            "elapsed_ms": 7070.878920145333,
+            "text": " explicit stack avoids"
+          },
+          {
+            "index": 142,
+            "elapsed_ms": 7120.823547244072,
+            "text": " that:"
+          },
+          {
+            "index": 143,
+            "elapsed_ms": 7176.568736322224,
+            "text": "\n\n```python"
+          },
+          {
+            "index": 144,
+            "elapsed_ms": 7219.394427258521,
+            "text": "\ndef flatten_iter"
+          },
+          {
+            "index": 145,
+            "elapsed_ms": 7269.390106201172,
+            "text": "(nested: Iterable"
+          },
+          {
+            "index": 146,
+            "elapsed_ms": 7318.549054209143,
+            "text": "[Any]) ->"
+          },
+          {
+            "index": 147,
+            "elapsed_ms": 7368.867892306298,
+            "text": " List[int]:"
+          },
+          {
+            "index": 148,
+            "elapsed_ms": 7418.538187164813,
+            "text": "\n    \"\"\""
+          },
+          {
+            "index": 149,
+            "elapsed_ms": 7468.488339334726,
+            "text": "Flatten using"
+          },
+          {
+            "index": 150,
+            "elapsed_ms": 7516.469465103,
+            "text": " an explicit stack \u2014"
+          },
+          {
+            "index": 151,
+            "elapsed_ms": 7566.089834086597,
+            "text": " safe for very"
+          },
+          {
+            "index": 152,
+            "elapsed_ms": 7615.480311214924,
+            "text": " deep nesting.\"\"\""
+          },
+          {
+            "index": 153,
+            "elapsed_ms": 7664.651531260461,
+            "text": "\n    result"
+          },
+          {
+            "index": 154,
+            "elapsed_ms": 7728.646460454911,
+            "text": ": List"
+          },
+          {
+            "index": 155,
+            "elapsed_ms": 7763.6041743680835,
+            "text": "[int] ="
+          },
+          {
+            "index": 156,
+            "elapsed_ms": 7813.468642998487,
+            "text": " []\n    stack"
+          },
+          {
+            "index": 157,
+            "elapsed_ms": 7864.62362203747,
+            "text": ":"
+          },
+          {
+            "index": 158,
+            "elapsed_ms": 7914.50360417366,
+            "text": " List[Any"
+          },
+          {
+            "index": 159,
+            "elapsed_ms": 7965.66344704479,
+            "text": "] = [iter"
+          },
+          {
+            "index": 160,
+            "elapsed_ms": 8015.816034283489,
+            "text": "(nested)]"
+          },
+          {
+            "index": 161,
+            "elapsed_ms": 8063.495125155896,
+            "text": "\n\n    while"
+          },
+          {
+            "index": 162,
+            "elapsed_ms": 8112.508060410619,
+            "text": " stack:\n       "
+          },
+          {
+            "index": 163,
+            "elapsed_ms": 8161.384569015354,
+            "text": " for item in"
+          },
+          {
+            "index": 164,
+            "elapsed_ms": 8209.335003048182,
+            "text": " stack[-"
+          },
+          {
+            "index": 165,
+            "elapsed_ms": 8262.612465303391,
+            "text": "1]:"
+          },
+          {
+            "index": 166,
+            "elapsed_ms": 8307.478852104396,
+            "text": "\n            if"
+          },
+          {
+            "index": 167,
+            "elapsed_ms": 8356.51139728725,
+            "text": " isinstance(item, ("
+          },
+          {
+            "index": 168,
+            "elapsed_ms": 8405.582589097321,
+            "text": "list, tuple"
+          },
+          {
+            "index": 169,
+            "elapsed_ms": 8455.508947372437,
+            "text": ")):\n               "
+          },
+          {
+            "index": 170,
+            "elapsed_ms": 8504.610257223248,
+            "text": " stack.append(iter"
+          },
+          {
+            "index": 171,
+            "elapsed_ms": 8553.574585355818,
+            "text": "(item))\n"
+          },
+          {
+            "index": 172,
+            "elapsed_ms": 8603.55049232021,
+            "text": "                break         "
+          },
+          {
+            "index": 173,
+            "elapsed_ms": 8653.492538258433,
+            "text": " # descend"
+          },
+          {
+            "index": 174,
+            "elapsed_ms": 8701.562791131437,
+            "text": " into the nested"
+          },
+          {
+            "index": 175,
+            "elapsed_ms": 8752.585160080343,
+            "text": " iterable"
+          },
+          {
+            "index": 176,
+            "elapsed_ms": 8802.500715013593,
+            "text": "\n           "
+          },
+          {
+            "index": 177,
+            "elapsed_ms": 8852.862671017647,
+            "text": " result"
+          },
+          {
+            "index": 178,
+            "elapsed_ms": 8901.100524235517,
+            "text": ".append(item)\n"
+          },
+          {
+            "index": 179,
+            "elapsed_ms": 8950.500023085624,
+            "text": "        else"
+          },
+          {
+            "index": 180,
+            "elapsed_ms": 8999.490267131478,
+            "text": ":\n            stack"
+          },
+          {
+            "index": 181,
+            "elapsed_ms": 9048.383487388492,
+            "text": ".pop()       "
+          },
+          {
+            "index": 182,
+            "elapsed_ms": 9097.316571045667,
+            "text": " # current"
+          },
+          {
+            "index": 183,
+            "elapsed_ms": 9146.299383137375,
+            "text": " iterable exhausted"
+          },
+          {
+            "index": 184,
+            "elapsed_ms": 9197.438715025783,
+            "text": "\n\n    return result"
+          },
+          {
+            "index": 185,
+            "elapsed_ms": 9299.297268036753,
+            "text": "\n```\n\n"
+          },
+          {
+            "index": 186,
+            "elapsed_ms": 9299.44761423394,
+            "text": "## Generator"
+          },
+          {
+            "index": 187,
+            "elapsed_ms": 9347.648019436747,
+            "text": " version"
+          }
+        ],
+        "tool_calls": [],
+        "tool_latency_ms": null,
+        "prompt_tokens": null,
+        "finish_reason": "length"
+      },
+      {
+        "output_tokens": 203,
+        "ttft_ms": 84.98643198981881,
+        "total_ms": 10069.301861803979,
+        "token_timestamps": [
+          {
+            "index": 0,
+            "elapsed_ms": 86.07991319149733,
+            "text": "The"
+          },
+          {
+            "index": 1,
+            "elapsed_ms": 134.98756010085344,
+            "text": " user wants"
+          },
+          {
+            "index": 2,
+            "elapsed_ms": 184.00040920823812,
+            "text": " a Python function that"
+          },
+          {
+            "index": 3,
+            "elapsed_ms": 235.91257818043232,
+            "text": " flattens a"
+          },
+          {
+            "index": 4,
+            "elapsed_ms": 281.89771296456456,
+            "text": " nested list of integers"
+          },
+          {
+            "index": 5,
+            "elapsed_ms": 334.1384488157928,
+            "text": ". Simple"
+          },
+          {
+            "index": 6,
+            "elapsed_ms": 381.89404318109155,
+            "text": " request. I should"
+          },
+          {
+            "index": 7,
+            "elapsed_ms": 431.81669199839234,
+            "text": " provide a clear"
+          },
+          {
+            "index": 8,
+            "elapsed_ms": 484.04598515480757,
+            "text": " solution"
+          },
+          {
+            "index": 9,
+            "elapsed_ms": 534.6016930416226,
+            "text": ", maybe"
+          },
+          {
+            "index": 10,
+            "elapsed_ms": 583.0366387963295,
+            "text": " a"
+          },
+          {
+            "index": 11,
+            "elapsed_ms": 636.0487658530474,
+            "text": " couple of"
+          },
+          {
+            "index": 12,
+            "elapsed_ms": 687.3523439280689,
+            "text": " variants ("
+          },
+          {
+            "index": 13,
+            "elapsed_ms": 735.0060120224953,
+            "text": "iter"
+          },
+          {
+            "index": 14,
+            "elapsed_ms": 790.1112791150808,
+            "text": "ative with"
+          },
+          {
+            "index": 15,
+            "elapsed_ms": 832.0137038826942,
+            "text": " explicit stack to"
+          },
+          {
+            "index": 16,
+            "elapsed_ms": 886.163657065481,
+            "text": " avoid recursion limits"
+          },
+          {
+            "index": 17,
+            "elapsed_ms": 931.312772911042,
+            "text": ", and recursive"
+          },
+          {
+            "index": 18,
+            "elapsed_ms": 980.1081139594316,
+            "text": "),"
+          },
+          {
+            "index": 19,
+            "elapsed_ms": 1029.0535781532526,
+            "text": " plus notes"
+          },
+          {
+            "index": 20,
+            "elapsed_ms": 1079.5984398573637,
+            "text": " on edge"
+          },
+          {
+            "index": 21,
+            "elapsed_ms": 1128.3820848912,
+            "text": " cases. Keep"
+          },
+          {
+            "index": 22,
+            "elapsed_ms": 1186.284122057259,
+            "text": " it reasonably"
+          },
+          {
+            "index": 23,
+            "elapsed_ms": 1229.4195629656315,
+            "text": " concise but useful"
+          },
+          {
+            "index": 24,
+            "elapsed_ms": 1273.783235810697,
+            "text": ".\n\nLet"
+          },
+          {
+            "index": 25,
+            "elapsed_ms": 1325.1883960328996,
+            "text": " me write"
+          },
+          {
+            "index": 26,
+            "elapsed_ms": 1373.1197989545763,
+            "text": " good"
+          },
+          {
+            "index": 27,
+            "elapsed_ms": 1421.998145058751,
+            "text": " code.\n\nBasic"
+          },
+          {
+            "index": 28,
+            "elapsed_ms": 1472.083677072078,
+            "text": " recursive:"
+          },
+          {
+            "index": 29,
+            "elapsed_ms": 1523.3395718969405,
+            "text": "\n\n```python"
+          },
+          {
+            "index": 30,
+            "elapsed_ms": 1569.0244161523879,
+            "text": "\ndef flatten(n"
+          },
+          {
+            "index": 31,
+            "elapsed_ms": 1618.1223150342703,
+            "text": "ested):"
+          },
+          {
+            "index": 32,
+            "elapsed_ms": 1666.0489682108164,
+            "text": "\n    for"
+          },
+          {
+            "index": 33,
+            "elapsed_ms": 1716.237341053784,
+            "text": " item in"
+          },
+          {
+            "index": 34,
+            "elapsed_ms": 1763.8002438470721,
+            "text": " nested:\n       "
+          },
+          {
+            "index": 35,
+            "elapsed_ms": 1813.0090609192848,
+            "text": " if isinstance(item"
+          },
+          {
+            "index": 36,
+            "elapsed_ms": 1881.3330470584333,
+            "text": ", ("
+          },
+          {
+            "index": 37,
+            "elapsed_ms": 1911.9578679092228,
+            "text": "list,"
+          },
+          {
+            "index": 38,
+            "elapsed_ms": 1960.0785789079964,
+            "text": " tuple)):"
+          },
+          {
+            "index": 39,
+            "elapsed_ms": 2009.0889851562679,
+            "text": "\n           "
+          },
+          {
+            "index": 40,
+            "elapsed_ms": 2060.6652880087495,
+            "text": " yield from flatten(item"
+          },
+          {
+            "index": 41,
+            "elapsed_ms": 2108.019535895437,
+            "text": ")\n       "
+          },
+          {
+            "index": 42,
+            "elapsed_ms": 2157.3626371100545,
+            "text": " else:\n           "
+          },
+          {
+            "index": 43,
+            "elapsed_ms": 2214.4734552130103,
+            "text": " yield item"
+          },
+          {
+            "index": 44,
+            "elapsed_ms": 2256.06834795326,
+            "text": "\n```\n\n"
+          },
+          {
+            "index": 45,
+            "elapsed_ms": 2304.952559992671,
+            "text": "Then `"
+          },
+          {
+            "index": 46,
+            "elapsed_ms": 2355.527870822698,
+            "text": "list"
+          },
+          {
+            "index": 47,
+            "elapsed_ms": 2403.990163002163,
+            "text": "(flatten(..."
+          },
+          {
+            "index": 48,
+            "elapsed_ms": 2454.0495011024177,
+            "text": "))`.\n\nIter"
+          },
+          {
+            "index": 49,
+            "elapsed_ms": 2505.982135888189,
+            "text": "ative version"
+          },
+          {
+            "index": 50,
+            "elapsed_ms": 2557.0102860219777,
+            "text": " with"
+          },
+          {
+            "index": 51,
+            "elapsed_ms": 2606.079861987382,
+            "text": " stack"
+          },
+          {
+            "index": 52,
+            "elapsed_ms": 2655.783955939114,
+            "text": " ("
+          },
+          {
+            "index": 53,
+            "elapsed_ms": 2703.98949412629,
+            "text": "preserving"
+          },
+          {
+            "index": 54,
+            "elapsed_ms": 2759.9943340756,
+            "text": " order):\n\n```"
+          },
+          {
+            "index": 55,
+            "elapsed_ms": 2807.9802352003753,
+            "text": "python\ndef"
+          },
+          {
+            "index": 56,
+            "elapsed_ms": 2860.449491068721,
+            "text": " flatten_iter"
+          },
+          {
+            "index": 57,
+            "elapsed_ms": 2907.5763528235257,
+            "text": "(n"
+          },
+          {
+            "index": 58,
+            "elapsed_ms": 2955.3200262598693,
+            "text": "ested):"
+          },
+          {
+            "index": 59,
+            "elapsed_ms": 3004.540686029941,
+            "text": "\n    stack"
+          },
+          {
+            "index": 60,
+            "elapsed_ms": 3102.9605232179165,
+            "text": " = ["
+          },
+          {
+            "index": 61,
+            "elapsed_ms": 3103.0966439284384,
+            "text": "iter(n"
+          },
+          {
+            "index": 62,
+            "elapsed_ms": 3149.3799658492208,
+            "text": "ested)]\n"
+          },
+          {
+            "index": 63,
+            "elapsed_ms": 3197.9614649899304,
+            "text": "    result"
+          },
+          {
+            "index": 64,
+            "elapsed_ms": 3247.017059009522,
+            "text": " = []\n   "
+          },
+          {
+            "index": 65,
+            "elapsed_ms": 3298.1349299661815,
+            "text": " while stack:"
+          },
+          {
+            "index": 66,
+            "elapsed_ms": 3346.043037250638,
+            "text": "\n       "
+          },
+          {
+            "index": 67,
+            "elapsed_ms": 3395.000027026981,
+            "text": " for item in"
+          },
+          {
+            "index": 68,
+            "elapsed_ms": 3443.975348956883,
+            "text": " stack[-"
+          },
+          {
+            "index": 69,
+            "elapsed_ms": 3495.647943112999,
+            "text": "1]:\n           "
+          },
+          {
+            "index": 70,
+            "elapsed_ms": 3542.235602159053,
+            "text": " if isinstance(item"
+          },
+          {
+            "index": 71,
+            "elapsed_ms": 3593.4030059725046,
+            "text": ", ("
+          },
+          {
+            "index": 72,
+            "elapsed_ms": 3639.979146886617,
+            "text": "list, tuple"
+          },
+          {
+            "index": 73,
+            "elapsed_ms": 3689.977840986103,
+            "text": ")):\n               "
+          },
+          {
+            "index": 74,
+            "elapsed_ms": 3737.956067081541,
+            "text": " stack.append(iter"
+          },
+          {
+            "index": 75,
+            "elapsed_ms": 3787.0125202462077,
+            "text": "(item))\n               "
+          },
+          {
+            "index": 76,
+            "elapsed_ms": 3836.9808229617774,
+            "text": " break\n           "
+          },
+          {
+            "index": 77,
+            "elapsed_ms": 3885.9801841899753,
+            "text": " result"
+          },
+          {
+            "index": 78,
+            "elapsed_ms": 3934.928954113275,
+            "text": ".append(item)\n"
+          },
+          {
+            "index": 79,
+            "elapsed_ms": 3985.058972146362,
+            "text": "        else:"
+          },
+          {
+            "index": 80,
+            "elapsed_ms": 4042.5533950328827,
+            "text": "\n            stack"
+          },
+          {
+            "index": 81,
+            "elapsed_ms": 4085.314081981778,
+            "text": ".pop()\n   "
+          },
+          {
+            "index": 82,
+            "elapsed_ms": 4134.105862118304,
+            "text": " return result\n"
+          },
+          {
+            "index": 83,
+            "elapsed_ms": 4182.986534200609,
+            "text": "```\n\n"
+          },
+          {
+            "index": 84,
+            "elapsed_ms": 4233.098546043038,
+            "text": "Hmm"
+          },
+          {
+            "index": 85,
+            "elapsed_ms": 4282.072042115033,
+            "text": ", that's"
+          },
+          {
+            "index": 86,
+            "elapsed_ms": 4329.085918143392,
+            "text": " the"
+          },
+          {
+            "index": 87,
+            "elapsed_ms": 4385.19133022055,
+            "text": " classic pattern"
+          },
+          {
+            "index": 88,
+            "elapsed_ms": 4428.0492048710585,
+            "text": ". Let"
+          },
+          {
+            "index": 89,
+            "elapsed_ms": 4481.048306915909,
+            "text": " me double"
+          },
+          {
+            "index": 90,
+            "elapsed_ms": 4530.068134889007,
+            "text": " check"
+          },
+          {
+            "index": 91,
+            "elapsed_ms": 4580.1388351246715,
+            "text": ": while"
+          },
+          {
+            "index": 92,
+            "elapsed_ms": 4628.0148648656905,
+            "text": " stack:"
+          },
+          {
+            "index": 93,
+            "elapsed_ms": 4677.044010255486,
+            "text": " iterate over top"
+          },
+          {
+            "index": 94,
+            "elapsed_ms": 4725.963332224637,
+            "text": " iterator"
+          },
+          {
+            "index": 95,
+            "elapsed_ms": 4776.58034209162,
+            "text": "; if we"
+          },
+          {
+            "index": 96,
+            "elapsed_ms": 4831.432277802378,
+            "text": " hit a"
+          },
+          {
+            "index": 97,
+            "elapsed_ms": 4881.543831899762,
+            "text": " list"
+          },
+          {
+            "index": 98,
+            "elapsed_ms": 4927.122433204204,
+            "text": ", push it"
+          },
+          {
+            "index": 99,
+            "elapsed_ms": 4976.32653824985,
+            "text": " and break ("
+          },
+          {
+            "index": 100,
+            "elapsed_ms": 5027.0249540917575,
+            "text": "restart loop"
+          },
+          {
+            "index": 101,
+            "elapsed_ms": 5074.74444899708,
+            "text": ");"
+          },
+          {
+            "index": 102,
+            "elapsed_ms": 5123.149572871625,
+            "text": " else append"
+          },
+          {
+            "index": 103,
+            "elapsed_ms": 5172.184341121465,
+            "text": ". If"
+          },
+          {
+            "index": 104,
+            "elapsed_ms": 5222.136665135622,
+            "text": " inner"
+          },
+          {
+            "index": 105,
+            "elapsed_ms": 5271.066235844046,
+            "text": " for"
+          },
+          {
+            "index": 106,
+            "elapsed_ms": 5319.02149412781,
+            "text": " completes"
+          },
+          {
+            "index": 107,
+            "elapsed_ms": 5368.084367830306,
+            "text": " without break"
+          },
+          {
+            "index": 108,
+            "elapsed_ms": 5416.967666242272,
+            "text": ", pop"
+          },
+          {
+            "index": 109,
+            "elapsed_ms": 5473.124401178211,
+            "text": ". Yes"
+          },
+          {
+            "index": 110,
+            "elapsed_ms": 5521.159443072975,
+            "text": " correct"
+          },
+          {
+            "index": 111,
+            "elapsed_ms": 5565.108369104564,
+            "text": ".\n\nS"
+          },
+          {
+            "index": 112,
+            "elapsed_ms": 5615.220895968378,
+            "text": "impler"
+          },
+          {
+            "index": 113,
+            "elapsed_ms": 5664.983870927244,
+            "text": " stack"
+          },
+          {
+            "index": 114,
+            "elapsed_ms": 5712.140548974276,
+            "text": " approach"
+          },
+          {
+            "index": 115,
+            "elapsed_ms": 5762.689049821347,
+            "text": " with"
+          },
+          {
+            "index": 116,
+            "elapsed_ms": 5813.15581779927,
+            "text": " reversed:"
+          },
+          {
+            "index": 117,
+            "elapsed_ms": 5861.152503173798,
+            "text": "\n\n```python\n"
+          },
+          {
+            "index": 118,
+            "elapsed_ms": 5911.246264819056,
+            "text": "def flatten_iter"
+          },
+          {
+            "index": 119,
+            "elapsed_ms": 5959.232956171036,
+            "text": "(nested):"
+          },
+          {
+            "index": 120,
+            "elapsed_ms": 6010.905078146607,
+            "text": "\n    stack"
+          },
+          {
+            "index": 121,
+            "elapsed_ms": 6057.0541131310165,
+            "text": " = list(re"
+          },
+          {
+            "index": 122,
+            "elapsed_ms": 6106.080431956798,
+            "text": "versed(n"
+          },
+          {
+            "index": 123,
+            "elapsed_ms": 6155.252517201006,
+            "text": "ested))\n"
+          },
+          {
+            "index": 124,
+            "elapsed_ms": 6204.5955350622535,
+            "text": "    result"
+          },
+          {
+            "index": 125,
+            "elapsed_ms": 6253.013100940734,
+            "text": " = []\n   "
+          },
+          {
+            "index": 126,
+            "elapsed_ms": 6303.097881842405,
+            "text": " while stack:"
+          },
+          {
+            "index": 127,
+            "elapsed_ms": 6359.491020906717,
+            "text": "\n        item"
+          },
+          {
+            "index": 128,
+            "elapsed_ms": 6400.157514028251,
+            "text": " = stack.pop"
+          },
+          {
+            "index": 129,
+            "elapsed_ms": 6449.127050116658,
+            "text": "()\n        if"
+          },
+          {
+            "index": 130,
+            "elapsed_ms": 6502.1295179612935,
+            "text": " isinstance(item,"
+          },
+          {
+            "index": 131,
+            "elapsed_ms": 6553.12918080017,
+            "text": " (list,"
+          },
+          {
+            "index": 132,
+            "elapsed_ms": 6603.49494125694,
+            "text": " tuple)):\n           "
+          },
+          {
+            "index": 133,
+            "elapsed_ms": 6656.696972902864,
+            "text": " stack.extend(re"
+          },
+          {
+            "index": 134,
+            "elapsed_ms": 6700.846921186894,
+            "text": "versed(item"
+          },
+          {
+            "index": 135,
+            "elapsed_ms": 6751.302117016166,
+            "text": "))\n       "
+          },
+          {
+            "index": 136,
+            "elapsed_ms": 6806.62278085947,
+            "text": " else:\n           "
+          },
+          {
+            "index": 137,
+            "elapsed_ms": 6858.013627119362,
+            "text": " result.append(item"
+          },
+          {
+            "index": 138,
+            "elapsed_ms": 6926.739769987762,
+            "text": ")\n   "
+          },
+          {
+            "index": 139,
+            "elapsed_ms": 6961.799900047481,
+            "text": " return result\n"
+          },
+          {
+            "index": 140,
+            "elapsed_ms": 7004.712257999927,
+            "text": "```\n\nThat"
+          },
+          {
+            "index": 141,
+            "elapsed_ms": 7051.400554832071,
+            "text": "'s clean"
+          },
+          {
+            "index": 142,
+            "elapsed_ms": 7100.117767229676,
+            "text": " and order"
+          },
+          {
+            "index": 143,
+            "elapsed_ms": 7256.662346888334,
+            "text": "-preserving.\n\n"
+          },
+          {
+            "index": 144,
+            "elapsed_ms": 7256.815677974373,
+            "text": "Also mention handling"
+          },
+          {
+            "index": 145,
+            "elapsed_ms": 7266.506894025952,
+            "text": " strings"
+          },
+          {
+            "index": 146,
+            "elapsed_ms": 7295.990345068276,
+            "text": ", other"
+          },
+          {
+            "index": 147,
+            "elapsed_ms": 7358.572757802904,
+            "text": " iterables,"
+          },
+          {
+            "index": 148,
+            "elapsed_ms": 7394.173201173544,
+            "text": " depth"
+          },
+          {
+            "index": 149,
+            "elapsed_ms": 7443.11588909477,
+            "text": " limit.\n\nI"
+          },
+          {
+            "index": 150,
+            "elapsed_ms": 7491.1261182278395,
+            "text": "'ll present"
+          },
+          {
+            "index": 151,
+            "elapsed_ms": 7540.093123912811,
+            "text": " the"
+          },
+          {
+            "index": 152,
+            "elapsed_ms": 7590.117657091469,
+            "text": " generator"
+          },
+          {
+            "index": 153,
+            "elapsed_ms": 7638.408129103482,
+            "text": " as"
+          },
+          {
+            "index": 154,
+            "elapsed_ms": 7687.12014099583,
+            "text": " the main answer"
+          },
+          {
+            "index": 155,
+            "elapsed_ms": 7736.138550098985,
+            "text": " and"
+          },
+          {
+            "index": 156,
+            "elapsed_ms": 7784.382691141218,
+            "text": " the iterative as"
+          },
+          {
+            "index": 157,
+            "elapsed_ms": 7834.295000880957,
+            "text": " alternative"
+          },
+          {
+            "index": 158,
+            "elapsed_ms": 7886.198090855032,
+            "text": "."
+          },
+          {
+            "index": 159,
+            "elapsed_ms": 7933.182644192129,
+            "text": " Include examples and"
+          },
+          {
+            "index": 160,
+            "elapsed_ms": 7982.188483234495,
+            "text": " tests."
+          },
+          {
+            "index": 161,
+            "elapsed_ms": 8031.1508709564805,
+            "text": "## Simple"
+          },
+          {
+            "index": 162,
+            "elapsed_ms": 8082.609343808144,
+            "text": " recursive solution"
+          },
+          {
+            "index": 163,
+            "elapsed_ms": 8130.466483999044,
+            "text": " ("
+          },
+          {
+            "index": 164,
+            "elapsed_ms": 8180.278150830418,
+            "text": "generator)"
+          },
+          {
+            "index": 165,
+            "elapsed_ms": 8229.156976100057,
+            "text": "\n\n```python\n"
+          },
+          {
+            "index": 166,
+            "elapsed_ms": 8279.1288648732,
+            "text": "def flatten"
+          },
+          {
+            "index": 167,
+            "elapsed_ms": 8328.924301080406,
+            "text": "(nested):"
+          },
+          {
+            "index": 168,
+            "elapsed_ms": 8376.133503858,
+            "text": "\n    \"\"\""
+          },
+          {
+            "index": 169,
+            "elapsed_ms": 8425.150650087744,
+            "text": "Yield every"
+          },
+          {
+            "index": 170,
+            "elapsed_ms": 8477.215291932225,
+            "text": " integer from an"
+          },
+          {
+            "index": 171,
+            "elapsed_ms": 8527.196230832487,
+            "text": " arbitrarily nested"
+          },
+          {
+            "index": 172,
+            "elapsed_ms": 8576.26420725137,
+            "text": " list,"
+          },
+          {
+            "index": 173,
+            "elapsed_ms": 8625.179581809789,
+            "text": " in order.\"\"\""
+          },
+          {
+            "index": 174,
+            "elapsed_ms": 8676.130483858287,
+            "text": "\n    for"
+          },
+          {
+            "index": 175,
+            "elapsed_ms": 8725.222377106547,
+            "text": " item in"
+          },
+          {
+            "index": 176,
+            "elapsed_ms": 8775.224502198398,
+            "text": " nested:\n       "
+          },
+          {
+            "index": 177,
+            "elapsed_ms": 8824.663604144007,
+            "text": " if isinstance(item,"
+          },
+          {
+            "index": 178,
+            "elapsed_ms": 8874.227283988148,
+            "text": " (list,"
+          },
+          {
+            "index": 179,
+            "elapsed_ms": 8926.423139870167,
+            "text": " tuple)):\n           "
+          },
+          {
+            "index": 180,
+            "elapsed_ms": 8977.264490909874,
+            "text": " yield from flatten(item"
+          },
+          {
+            "index": 181,
+            "elapsed_ms": 9028.071453794837,
+            "text": ")\n"
+          },
+          {
+            "index": 182,
+            "elapsed_ms": 9077.169061172754,
+            "text": "        else:\n"
+          },
+          {
+            "index": 183,
+            "elapsed_ms": 9127.11309781298,
+            "text": "            yield"
+          },
+          {
+            "index": 184,
+            "elapsed_ms": 9177.150302100927,
+            "text": " item\n\n\n"
+          },
+          {
+            "index": 185,
+            "elapsed_ms": 9226.153946947306,
+            "text": "def flatten_list"
+          },
+          {
+            "index": 186,
+            "elapsed_ms": 9274.212893098593,
+            "text": "(nested):"
+          },
+          {
+            "index": 187,
+            "elapsed_ms": 9324.183699209243,
+            "text": "\n    \"\"\""
+          },
+          {
+            "index": 188,
+            "elapsed_ms": 9375.68725924939,
+            "text": "Return a"
+          },
+          {
+            "index": 189,
+            "elapsed_ms": 9423.369681928307,
+            "text": " flat list of the"
+          },
+          {
+            "index": 190,
+            "elapsed_ms": 9470.236136112362,
+            "text": " integers in"
+          },
+          {
+            "index": 191,
+            "elapsed_ms": 9520.10272582993,
+            "text": " `nested`"
+          },
+          {
+            "index": 192,
+            "elapsed_ms": 9570.083720143884,
+            "text": ".\"\"\"\n   "
+          },
+          {
+            "index": 193,
+            "elapsed_ms": 9620.105654001236,
+            "text": " return list(flatten"
+          },
+          {
+            "index": 194,
+            "elapsed_ms": 9669.19801896438,
+            "text": "(nested))\n"
+          },
+          {
+            "index": 195,
+            "elapsed_ms": 9718.553702812642,
+            "text": "```\n\n"
+          },
+          {
+            "index": 196,
+            "elapsed_ms": 9769.920329097658,
+            "text": "```python\n"
+          },
+          {
+            "index": 197,
+            "elapsed_ms": 9822.272569872439,
+            "text": ">>> flatten_list(["
+          },
+          {
+            "index": 198,
+            "elapsed_ms": 9865.115222986788,
+            "text": "1, [2"
+          },
+          {
+            "index": 199,
+            "elapsed_ms": 9914.141767192632,
+            "text": ", "
+          },
+          {
+            "index": 200,
+            "elapsed_ms": 9964.415253140032,
+            "text": "3, [4"
+          },
+          {
+            "index": 201,
+            "elapsed_ms": 10014.65065823868,
+            "text": ", [5,"
+          },
+          {
+            "index": 202,
+            "elapsed_ms": 10069.099808111787,
+            "text": " 6]]],"
+          }
+        ],
+        "tool_calls": [],
+        "tool_latency_ms": null,
+        "prompt_tokens": null,
+        "finish_reason": "length"
+      },
+      {
+        "output_tokens": 193,
+        "ttft_ms": 108.47978480160236,
+        "total_ms": 9595.449578016996,
+        "token_timestamps": [
+          {
+            "index": 0,
+            "elapsed_ms": 109.24375802278519,
+            "text": "The"
+          },
+          {
+            "index": 1,
+            "elapsed_ms": 160.52003297954798,
+            "text": " user wants"
+          },
+          {
+            "index": 2,
+            "elapsed_ms": 211.77455596625805,
+            "text": " a Python function to"
+          },
+          {
+            "index": 3,
+            "elapsed_ms": 257.218302693218,
+            "text": " flatten a nested list"
+          },
+          {
+            "index": 4,
+            "elapsed_ms": 321.8698101118207,
+            "text": " of integers. Simple"
+          },
+          {
+            "index": 5,
+            "elapsed_ms": 359.3110227957368,
+            "text": " request. Let"
+          },
+          {
+            "index": 6,
+            "elapsed_ms": 413.92603470012546,
+            "text": " me write"
+          },
+          {
+            "index": 7,
+            "elapsed_ms": 460.39038989692926,
+            "text": " a clean,"
+          },
+          {
+            "index": 8,
+            "elapsed_ms": 518.3604387566447,
+            "text": " well-d"
+          },
+          {
+            "index": 9,
+            "elapsed_ms": 558.2876871339977,
+            "text": "ocumented solution"
+          },
+          {
+            "index": 10,
+            "elapsed_ms": 606.4332537353039,
+            "text": ","
+          },
+          {
+            "index": 11,
+            "elapsed_ms": 656.374461017549,
+            "text": " probably"
+          },
+          {
+            "index": 12,
+            "elapsed_ms": 705.0503240898252,
+            "text": " with recursion"
+          },
+          {
+            "index": 13,
+            "elapsed_ms": 756.3924258574843,
+            "text": ", plus"
+          },
+          {
+            "index": 14,
+            "elapsed_ms": 802.3740979842842,
+            "text": " maybe an"
+          },
+          {
+            "index": 15,
+            "elapsed_ms": 854.2132750153542,
+            "text": " iterative variant"
+          },
+          {
+            "index": 16,
+            "elapsed_ms": 901.407279074192,
+            "text": " and notes about"
+          },
+          {
+            "index": 17,
+            "elapsed_ms": 957.2974359616637,
+            "text": " depth limits"
+          },
+          {
+            "index": 18,
+            "elapsed_ms": 1009.3172988854349,
+            "text": ".\n\nI'll"
+          },
+          {
+            "index": 19,
+            "elapsed_ms": 1053.2103599980474,
+            "text": " provide a main"
+          },
+          {
+            "index": 20,
+            "elapsed_ms": 1112.7754049375653,
+            "text": " recursive"
+          },
+          {
+            "index": 21,
+            "elapsed_ms": 1176.9243888556957,
+            "text": " implementation"
+          },
+          {
+            "index": 22,
+            "elapsed_ms": 1207.3378209024668,
+            "text": " with"
+          },
+          {
+            "index": 23,
+            "elapsed_ms": 1250.4939851351082,
+            "text": " type"
+          },
+          {
+            "index": 24,
+            "elapsed_ms": 1309.6367199905217,
+            "text": " hints, doc"
+          },
+          {
+            "index": 25,
+            "elapsed_ms": 1349.5971621014178,
+            "text": "string,"
+          },
+          {
+            "index": 26,
+            "elapsed_ms": 1396.4879289269447,
+            "text": " examples, and"
+          },
+          {
+            "index": 27,
+            "elapsed_ms": 1445.3450557775795,
+            "text": " mention alternatives"
+          },
+          {
+            "index": 28,
+            "elapsed_ms": 1495.3134530223906,
+            "text": " (it"
+          },
+          {
+            "index": 29,
+            "elapsed_ms": 1544.4472529925406,
+            "text": "ertools.chain"
+          },
+          {
+            "index": 30,
+            "elapsed_ms": 1591.0941511392593,
+            "text": " approach"
+          },
+          {
+            "index": 31,
+            "elapsed_ms": 1642.3053881153464,
+            "text": ", iterative"
+          },
+          {
+            "index": 32,
+            "elapsed_ms": 1742.217187769711,
+            "text": " with"
+          },
+          {
+            "index": 33,
+            "elapsed_ms": 1742.3443039879203,
+            "text": " stack,"
+          },
+          {
+            "index": 34,
+            "elapsed_ms": 1789.4599069841206,
+            "text": " handling"
+          },
+          {
+            "index": 35,
+            "elapsed_ms": 1838.3826836943626,
+            "text": " depth"
+          },
+          {
+            "index": 36,
+            "elapsed_ms": 1888.4707977995276,
+            "text": " limit"
+          },
+          {
+            "index": 37,
+            "elapsed_ms": 1943.3697201311588,
+            "text": ").\n\nKeep it"
+          },
+          {
+            "index": 38,
+            "elapsed_ms": 1985.1617091335356,
+            "text": " reasonably concise but useful"
+          },
+          {
+            "index": 39,
+            "elapsed_ms": 2035.358540713787,
+            "text": "##."
+          },
+          {
+            "index": 40,
+            "elapsed_ms": 2088.5140947066247,
+            "text": " Recursive Solution"
+          },
+          {
+            "index": 41,
+            "elapsed_ms": 2134.215780068189,
+            "text": "\n\n```python"
+          },
+          {
+            "index": 42,
+            "elapsed_ms": 2183.370771817863,
+            "text": "\nfrom"
+          },
+          {
+            "index": 43,
+            "elapsed_ms": 2231.2686587683856,
+            "text": " typing import"
+          },
+          {
+            "index": 44,
+            "elapsed_ms": 2281.2349000014365,
+            "text": " Any, Iterable"
+          },
+          {
+            "index": 45,
+            "elapsed_ms": 2329.7763648442924,
+            "text": ", List\n\n\n"
+          },
+          {
+            "index": 46,
+            "elapsed_ms": 2379.308680072427,
+            "text": "def flatten(n"
+          },
+          {
+            "index": 47,
+            "elapsed_ms": 2431.494461838156,
+            "text": "ested:"
+          },
+          {
+            "index": 48,
+            "elapsed_ms": 2480.2426830865443,
+            "text": " Iterable[Any"
+          },
+          {
+            "index": 49,
+            "elapsed_ms": 2529.92402901873,
+            "text": "]) -> List"
+          },
+          {
+            "index": 50,
+            "elapsed_ms": 2578.092028852552,
+            "text": "[int]:\n   "
+          },
+          {
+            "index": 51,
+            "elapsed_ms": 2680.9974857605994,
+            "text": " \"\"\"\n   "
+          },
+          {
+            "index": 52,
+            "elapsed_ms": 2681.1155658215284,
+            "text": " Flatten an"
+          },
+          {
+            "index": 53,
+            "elapsed_ms": 2728.7531099282205,
+            "text": " arbitrarily nested list"
+          },
+          {
+            "index": 54,
+            "elapsed_ms": 2773.2186359353364,
+            "text": " of integers"
+          },
+          {
+            "index": 55,
+            "elapsed_ms": 2827.610301785171,
+            "text": " into a single"
+          },
+          {
+            "index": 56,
+            "elapsed_ms": 2875.963971018791,
+            "text": " flat"
+          },
+          {
+            "index": 57,
+            "elapsed_ms": 2924.1982786916196,
+            "text": " list.\n\n   "
+          },
+          {
+            "index": 58,
+            "elapsed_ms": 2975.192599929869,
+            "text": " Args:\n"
+          },
+          {
+            "index": 59,
+            "elapsed_ms": 3027.0741609856486,
+            "text": "        nested"
+          },
+          {
+            "index": 60,
+            "elapsed_ms": 3075.12189168483,
+            "text": ": A"
+          },
+          {
+            "index": 61,
+            "elapsed_ms": 3123.949648812413,
+            "text": " list containing"
+          },
+          {
+            "index": 62,
+            "elapsed_ms": 3185.978021007031,
+            "text": " integers and"
+          },
+          {
+            "index": 63,
+            "elapsed_ms": 3220.2524757012725,
+            "text": "/or other"
+          },
+          {
+            "index": 64,
+            "elapsed_ms": 3268.2610009796917,
+            "text": " lists ("
+          },
+          {
+            "index": 65,
+            "elapsed_ms": 3318.587597925216,
+            "text": "at"
+          },
+          {
+            "index": 66,
+            "elapsed_ms": 3367.26204585284,
+            "text": " any depth)."
+          },
+          {
+            "index": 67,
+            "elapsed_ms": 3417.044145055115,
+            "text": "\n\n    Returns"
+          },
+          {
+            "index": 68,
+            "elapsed_ms": 3468.6785717494786,
+            "text": ":\n        A"
+          },
+          {
+            "index": 69,
+            "elapsed_ms": 3517.5995491445065,
+            "text": " new list containing"
+          },
+          {
+            "index": 70,
+            "elapsed_ms": 3563.1829579360783,
+            "text": " all"
+          },
+          {
+            "index": 71,
+            "elapsed_ms": 3612.146907951683,
+            "text": " integers in their"
+          },
+          {
+            "index": 72,
+            "elapsed_ms": 3666.1047521047294,
+            "text": " original order."
+          },
+          {
+            "index": 73,
+            "elapsed_ms": 3710.189338773489,
+            "text": "\n\n    Examples"
+          },
+          {
+            "index": 74,
+            "elapsed_ms": 3759.216594044119,
+            "text": ":\n       "
+          },
+          {
+            "index": 75,
+            "elapsed_ms": 3808.212222997099,
+            "text": " >>> flatten(["
+          },
+          {
+            "index": 76,
+            "elapsed_ms": 3859.8629790358245,
+            "text": "1, [2"
+          },
+          {
+            "index": 77,
+            "elapsed_ms": 3908.5341580212116,
+            "text": ", "
+          },
+          {
+            "index": 78,
+            "elapsed_ms": 3953.1055819243193,
+            "text": "3],"
+          },
+          {
+            "index": 79,
+            "elapsed_ms": 4002.0377677865326,
+            "text": " [4, ["
+          },
+          {
+            "index": 80,
+            "elapsed_ms": 4051.797091960907,
+            "text": "5, "
+          },
+          {
+            "index": 81,
+            "elapsed_ms": 4100.326938088983,
+            "text": "6]]])"
+          },
+          {
+            "index": 82,
+            "elapsed_ms": 4149.902350734919,
+            "text": "\n        [1"
+          },
+          {
+            "index": 83,
+            "elapsed_ms": 4208.357534836978,
+            "text": ", 2,"
+          },
+          {
+            "index": 84,
+            "elapsed_ms": 4249.341886024922,
+            "text": " 3, "
+          },
+          {
+            "index": 85,
+            "elapsed_ms": 4305.819458793849,
+            "text": "4, "
+          },
+          {
+            "index": 86,
+            "elapsed_ms": 4349.29727576673,
+            "text": "5, 6"
+          },
+          {
+            "index": 87,
+            "elapsed_ms": 4404.815496876836,
+            "text": "]\n        >>>"
+          },
+          {
+            "index": 88,
+            "elapsed_ms": 4474.316146690398,
+            "text": " flatten([]"
+          },
+          {
+            "index": 89,
+            "elapsed_ms": 4501.297049690038,
+            "text": ")\n        []"
+          },
+          {
+            "index": 90,
+            "elapsed_ms": 4551.368169020861,
+            "text": "\n        >>>"
+          },
+          {
+            "index": 91,
+            "elapsed_ms": 4600.975638721138,
+            "text": " flatten(["
+          },
+          {
+            "index": 92,
+            "elapsed_ms": 4649.299739859998,
+            "text": "[[["
+          },
+          {
+            "index": 93,
+            "elapsed_ms": 4697.059902828187,
+            "text": "7"
+          },
+          {
+            "index": 94,
+            "elapsed_ms": 4748.68230195716,
+            "text": "]]]])"
+          },
+          {
+            "index": 95,
+            "elapsed_ms": 4794.374780729413,
+            "text": "\n        [7"
+          },
+          {
+            "index": 96,
+            "elapsed_ms": 4850.570670794696,
+            "text": "]\n   "
+          },
+          {
+            "index": 97,
+            "elapsed_ms": 4894.287758972496,
+            "text": " \"\"\"\n"
+          },
+          {
+            "index": 98,
+            "elapsed_ms": 4943.33335198462,
+            "text": "    result"
+          },
+          {
+            "index": 99,
+            "elapsed_ms": 4992.309567984194,
+            "text": ": List[int"
+          },
+          {
+            "index": 100,
+            "elapsed_ms": 5044.312038924545,
+            "text": "] = []"
+          },
+          {
+            "index": 101,
+            "elapsed_ms": 5093.296770937741,
+            "text": "\n    for"
+          },
+          {
+            "index": 102,
+            "elapsed_ms": 5142.333335708827,
+            "text": " item in"
+          },
+          {
+            "index": 103,
+            "elapsed_ms": 5192.371713928878,
+            "text": " nested:\n       "
+          },
+          {
+            "index": 104,
+            "elapsed_ms": 5242.432158906013,
+            "text": " if isinstance(item"
+          },
+          {
+            "index": 105,
+            "elapsed_ms": 5290.653335861862,
+            "text": ", ("
+          },
+          {
+            "index": 106,
+            "elapsed_ms": 5341.415114700794,
+            "text": "list,"
+          },
+          {
+            "index": 107,
+            "elapsed_ms": 5387.227655854076,
+            "text": " tuple)):"
+          },
+          {
+            "index": 108,
+            "elapsed_ms": 5437.331395689398,
+            "text": "\n            result"
+          },
+          {
+            "index": 109,
+            "elapsed_ms": 5484.042761847377,
+            "text": ".extend(fl"
+          },
+          {
+            "index": 110,
+            "elapsed_ms": 5534.252029843628,
+            "text": "atten(item))"
+          },
+          {
+            "index": 111,
+            "elapsed_ms": 5583.565935026854,
+            "text": "\n        else"
+          },
+          {
+            "index": 112,
+            "elapsed_ms": 5633.290570694953,
+            "text": ":\n            result"
+          },
+          {
+            "index": 113,
+            "elapsed_ms": 5685.903267003596,
+            "text": ".append(item)\n"
+          },
+          {
+            "index": 114,
+            "elapsed_ms": 5732.356432825327,
+            "text": "    return result"
+          },
+          {
+            "index": 115,
+            "elapsed_ms": 5789.030852727592,
+            "text": "\n```\n\n"
+          },
+          {
+            "index": 116,
+            "elapsed_ms": 5832.248154096305,
+            "text": "**How it works"
+          },
+          {
+            "index": 117,
+            "elapsed_ms": 5882.387544959784,
+            "text": ":** for"
+          },
+          {
+            "index": 118,
+            "elapsed_ms": 5930.230055004358,
+            "text": " each element, if"
+          },
+          {
+            "index": 119,
+            "elapsed_ms": 5979.5074900612235,
+            "text": " it's a list"
+          },
+          {
+            "index": 120,
+            "elapsed_ms": 6028.326966799796,
+            "text": " we"
+          },
+          {
+            "index": 121,
+            "elapsed_ms": 6078.086594119668,
+            "text": " recursively"
+          },
+          {
+            "index": 122,
+            "elapsed_ms": 6128.72886005789,
+            "text": " flatten it and"
+          },
+          {
+            "index": 123,
+            "elapsed_ms": 6175.222967751324,
+            "text": " splice the results"
+          },
+          {
+            "index": 124,
+            "elapsed_ms": 6223.372916691005,
+            "text": " in with `"
+          },
+          {
+            "index": 125,
+            "elapsed_ms": 6273.598127998412,
+            "text": "extend`;"
+          },
+          {
+            "index": 126,
+            "elapsed_ms": 6323.321947827935,
+            "text": " otherwise the"
+          },
+          {
+            "index": 127,
+            "elapsed_ms": 6376.124042086303,
+            "text": " element is a plain"
+          },
+          {
+            "index": 128,
+            "elapsed_ms": 6424.172522965819,
+            "text": " integer and gets"
+          },
+          {
+            "index": 129,
+            "elapsed_ms": 6474.939074832946,
+            "text": " appended directly."
+          },
+          {
+            "index": 130,
+            "elapsed_ms": 6535.786139778793,
+            "text": "\n\n---"
+          },
+          {
+            "index": 131,
+            "elapsed_ms": 6572.2274938598275,
+            "text": "\n\n## Iter"
+          },
+          {
+            "index": 132,
+            "elapsed_ms": 6621.368451975286,
+            "text": "ative Version"
+          },
+          {
+            "index": 133,
+            "elapsed_ms": 6685.348327737302,
+            "text": " (no"
+          },
+          {
+            "index": 134,
+            "elapsed_ms": 6722.513736691326,
+            "text": " recursion limit"
+          },
+          {
+            "index": 135,
+            "elapsed_ms": 6770.836276933551,
+            "text": ")\n\nRec"
+          },
+          {
+            "index": 136,
+            "elapsed_ms": 6821.6862278059125,
+            "text": "ursion is elegant"
+          },
+          {
+            "index": 137,
+            "elapsed_ms": 6867.359451949596,
+            "text": " but"
+          },
+          {
+            "index": 138,
+            "elapsed_ms": 6925.908073782921,
+            "text": " will"
+          },
+          {
+            "index": 139,
+            "elapsed_ms": 6965.615198016167,
+            "text": " hit Python's default"
+          },
+          {
+            "index": 140,
+            "elapsed_ms": 7015.614218078554,
+            "text": " recursion limit (~"
+          },
+          {
+            "index": 141,
+            "elapsed_ms": 7065.260726027191,
+            "text": "1000"
+          },
+          {
+            "index": 142,
+            "elapsed_ms": 7120.353159029037,
+            "text": ") on extremely"
+          },
+          {
+            "index": 143,
+            "elapsed_ms": 7168.329645879567,
+            "text": " deep structures"
+          },
+          {
+            "index": 144,
+            "elapsed_ms": 7223.378770053387,
+            "text": ". This"
+          },
+          {
+            "index": 145,
+            "elapsed_ms": 7267.361261881888,
+            "text": " version uses"
+          },
+          {
+            "index": 146,
+            "elapsed_ms": 7324.561393819749,
+            "text": " an explicit stack instead"
+          },
+          {
+            "index": 147,
+            "elapsed_ms": 7378.044120036066,
+            "text": ":\n\n```python"
+          },
+          {
+            "index": 148,
+            "elapsed_ms": 7416.3187011145055,
+            "text": "\ndef flatten_iter"
+          },
+          {
+            "index": 149,
+            "elapsed_ms": 7467.408362776041,
+            "text": "ative"
+          },
+          {
+            "index": 150,
+            "elapsed_ms": 7514.33565095067,
+            "text": "(nested: Iterable"
+          },
+          {
+            "index": 151,
+            "elapsed_ms": 7565.788873936981,
+            "text": "[Any]) ->"
+          },
+          {
+            "index": 152,
+            "elapsed_ms": 7614.280225709081,
+            "text": " List[int]:"
+          },
+          {
+            "index": 153,
+            "elapsed_ms": 7663.370192982256,
+            "text": "\n    \"\"\""
+          },
+          {
+            "index": 154,
+            "elapsed_ms": 7713.273040018976,
+            "text": "Flatten a"
+          },
+          {
+            "index": 155,
+            "elapsed_ms": 7762.250849045813,
+            "text": " nested list without"
+          },
+          {
+            "index": 156,
+            "elapsed_ms": 7811.220428906381,
+            "text": " recursion ("
+          },
+          {
+            "index": 157,
+            "elapsed_ms": 7860.188839957118,
+            "text": "safe for very"
+          },
+          {
+            "index": 158,
+            "elapsed_ms": 7911.77902277559,
+            "text": " deep nesting).\"\"\""
+          },
+          {
+            "index": 159,
+            "elapsed_ms": 7959.421563893557,
+            "text": "\n    result:"
+          },
+          {
+            "index": 160,
+            "elapsed_ms": 8011.624610051513,
+            "text": " List[int] ="
+          },
+          {
+            "index": 161,
+            "elapsed_ms": 8059.402208775282,
+            "text": " []\n    stack"
+          },
+          {
+            "index": 162,
+            "elapsed_ms": 8106.308158952743,
+            "text": " = [iter"
+          },
+          {
+            "index": 163,
+            "elapsed_ms": 8155.246512964368,
+            "text": "(nested)]"
+          },
+          {
+            "index": 164,
+            "elapsed_ms": 8209.189990069717,
+            "text": "          #"
+          },
+          {
+            "index": 165,
+            "elapsed_ms": 8254.297271836549,
+            "text": " stack of"
+          },
+          {
+            "index": 166,
+            "elapsed_ms": 8304.44058869034,
+            "text": " iterators\n\n"
+          },
+          {
+            "index": 167,
+            "elapsed_ms": 8354.37008086592,
+            "text": "    while"
+          },
+          {
+            "index": 168,
+            "elapsed_ms": 8406.375681981444,
+            "text": " stack:\n       "
+          },
+          {
+            "index": 169,
+            "elapsed_ms": 8455.273533705622,
+            "text": " for item in"
+          },
+          {
+            "index": 170,
+            "elapsed_ms": 8504.373875912279,
+            "text": " stack[-"
+          },
+          {
+            "index": 171,
+            "elapsed_ms": 8553.193416912109,
+            "text": "1]:\n           "
+          },
+          {
+            "index": 172,
+            "elapsed_ms": 8602.37620677799,
+            "text": " if isinstance(item"
+          },
+          {
+            "index": 173,
+            "elapsed_ms": 8651.298105716705,
+            "text": ", ("
+          },
+          {
+            "index": 174,
+            "elapsed_ms": 8705.336533952504,
+            "text": "list,"
+          },
+          {
+            "index": 175,
+            "elapsed_ms": 8751.317190006375,
+            "text": " tuple)):\n               "
+          },
+          {
+            "index": 176,
+            "elapsed_ms": 8799.211470875889,
+            "text": " stack.append(iter"
+          },
+          {
+            "index": 177,
+            "elapsed_ms": 8850.22081201896,
+            "text": "(item))\n"
+          },
+          {
+            "index": 178,
+            "elapsed_ms": 8900.321036111563,
+            "text": "                break              "
+          },
+          {
+            "index": 179,
+            "elapsed_ms": 8948.26163398102,
+            "text": " # descend"
+          },
+          {
+            "index": 180,
+            "elapsed_ms": 8998.244412709028,
+            "text": " into the nested"
+          },
+          {
+            "index": 181,
+            "elapsed_ms": 9047.272789757699,
+            "text": " list\n           "
+          },
+          {
+            "index": 182,
+            "elapsed_ms": 9096.275418065488,
+            "text": " result.append(item"
+          },
+          {
+            "index": 183,
+            "elapsed_ms": 9149.62713001296,
+            "text": ")\n       "
+          },
+          {
+            "index": 184,
+            "elapsed_ms": 9198.784506879747,
+            "text": " else:\n           "
+          },
+          {
+            "index": 185,
+            "elapsed_ms": 9253.0483501032,
+            "text": " stack.pop()            "
+          },
+          {
+            "index": 186,
+            "elapsed_ms": 9297.260305844247,
+            "text": " # current iterator exhausted"
+          },
+          {
+            "index": 187,
+            "elapsed_ms": 9346.381415147334,
+            "text": "\n"
+          },
+          {
+            "index": 188,
+            "elapsed_ms": 9396.456059068441,
+            "text": "    return result\n"
+          },
+          {
+            "index": 189,
+            "elapsed_ms": 9447.842963039875,
+            "text": "```\n\n"
+          },
+          {
+            "index": 190,
+            "elapsed_ms": 9495.264467783272,
+            "text": "---\n\n"
+          },
+          {
+            "index": 191,
+            "elapsed_ms": 9544.452113099396,
+            "text": "## Quick"
+          },
+          {
+            "index": 192,
+            "elapsed_ms": 9595.311993733048,
+            "text": " check"
+          }
+        ],
+        "tool_calls": [],
+        "tool_latency_ms": null,
+        "prompt_tokens": null,
+        "finish_reason": "length"
+      },
+      {
+        "output_tokens": 196,
+        "ttft_ms": 79.44529969245195,
+        "total_ms": 10395.264886785299,
+        "token_timestamps": [
+          {
+            "index": 0,
+            "elapsed_ms": 79.58558108657598,
+            "text": "The"
+          },
+          {
+            "index": 1,
+            "elapsed_ms": 129.6795578673482,
+            "text": " user wants"
+          },
+          {
+            "index": 2,
+            "elapsed_ms": 179.7066549770534,
+            "text": " a Python function that"
+          },
+          {
+            "index": 3,
+            "elapsed_ms": 230.76683608815074,
+            "text": " flattens a"
+          },
+          {
+            "index": 4,
+            "elapsed_ms": 279.2445980012417,
+            "text": " nested list of integers"
+          },
+          {
+            "index": 5,
+            "elapsed_ms": 328.77416675910354,
+            "text": ". Simple"
+          },
+          {
+            "index": 6,
+            "elapsed_ms": 379.8641520552337,
+            "text": " request. I should"
+          },
+          {
+            "index": 7,
+            "elapsed_ms": 426.72656988725066,
+            "text": " provide a clean"
+          },
+          {
+            "index": 8,
+            "elapsed_ms": 475.7805010303855,
+            "text": " solution, probably"
+          },
+          {
+            "index": 9,
+            "elapsed_ms": 524.7713620774448,
+            "text": " with explanation"
+          },
+          {
+            "index": 10,
+            "elapsed_ms": 573.7444069236517,
+            "text": ", maybe handle"
+          },
+          {
+            "index": 11,
+            "elapsed_ms": 622.8968841023743,
+            "text": " arbitrary"
+          },
+          {
+            "index": 12,
+            "elapsed_ms": 671.120794955641,
+            "text": " depth"
+          },
+          {
+            "index": 13,
+            "elapsed_ms": 727.6557167060673,
+            "text": ", and mention"
+          },
+          {
+            "index": 14,
+            "elapsed_ms": 769.9471800588071,
+            "text": " alternatives"
+          },
+          {
+            "index": 15,
+            "elapsed_ms": 824.777068104595,
+            "text": ". Let"
+          },
+          {
+            "index": 16,
+            "elapsed_ms": 874.7383020818233,
+            "text": " me write"
+          },
+          {
+            "index": 17,
+            "elapsed_ms": 931.7228118889034,
+            "text": " a good answer"
+          },
+          {
+            "index": 18,
+            "elapsed_ms": 973.6876618117094,
+            "text": " with"
+          },
+          {
+            "index": 19,
+            "elapsed_ms": 1021.7510308139026,
+            "text": " a recursive"
+          },
+          {
+            "index": 20,
+            "elapsed_ms": 1069.7315619327128,
+            "text": " generator version"
+          },
+          {
+            "index": 21,
+            "elapsed_ms": 1122.347204014659,
+            "text": " and"
+          },
+          {
+            "index": 22,
+            "elapsed_ms": 1167.766363825649,
+            "text": " maybe an"
+          },
+          {
+            "index": 23,
+            "elapsed_ms": 1219.9764689430594,
+            "text": " iterative version to"
+          },
+          {
+            "index": 24,
+            "elapsed_ms": 1269.1372847184539,
+            "text": " avoid recursion limits"
+          },
+          {
+            "index": 25,
+            "elapsed_ms": 1322.0452209934592,
+            "text": ".\n\nLet"
+          },
+          {
+            "index": 26,
+            "elapsed_ms": 1366.7424959130585,
+            "text": " me provide"
+          },
+          {
+            "index": 27,
+            "elapsed_ms": 1416.366663761437,
+            "text": ":\n\n1"
+          },
+          {
+            "index": 28,
+            "elapsed_ms": 1466.3356561213732,
+            "text": ". Simple"
+          },
+          {
+            "index": 29,
+            "elapsed_ms": 1514.7215789183974,
+            "text": " recursive version\n"
+          },
+          {
+            "index": 30,
+            "elapsed_ms": 1563.767559826374,
+            "text": "2. Generator"
+          },
+          {
+            "index": 31,
+            "elapsed_ms": 1615.845852997154,
+            "text": " version ("
+          },
+          {
+            "index": 32,
+            "elapsed_ms": 1665.7036799006164,
+            "text": "lazy,"
+          },
+          {
+            "index": 33,
+            "elapsed_ms": 1715.715697966516,
+            "text": " memory efficient"
+          },
+          {
+            "index": 34,
+            "elapsed_ms": 1766.3457659073174,
+            "text": ")\n3."
+          },
+          {
+            "index": 35,
+            "elapsed_ms": 1813.733832910657,
+            "text": " Iterative version"
+          },
+          {
+            "index": 36,
+            "elapsed_ms": 1864.9491467513144,
+            "text": " with stack"
+          },
+          {
+            "index": 37,
+            "elapsed_ms": 1912.6836159266531,
+            "text": " (handles very"
+          },
+          {
+            "index": 38,
+            "elapsed_ms": 1962.5617270357907,
+            "text": " deep nesting)"
+          },
+          {
+            "index": 39,
+            "elapsed_ms": 2011.7769110947847,
+            "text": "\n4."
+          },
+          {
+            "index": 40,
+            "elapsed_ms": 2068.3368197642267,
+            "text": " Notes about"
+          },
+          {
+            "index": 41,
+            "elapsed_ms": 2110.7329479418695,
+            "text": " `it"
+          },
+          {
+            "index": 42,
+            "elapsed_ms": 2161.556293722242,
+            "text": "ertools.chain"
+          },
+          {
+            "index": 43,
+            "elapsed_ms": 2210.657423827797,
+            "text": "` and"
+          },
+          {
+            "index": 44,
+            "elapsed_ms": 2259.7189908847213,
+            "text": " non"
+          },
+          {
+            "index": 45,
+            "elapsed_ms": 2307.689096778631,
+            "text": "-integer"
+          },
+          {
+            "index": 46,
+            "elapsed_ms": 2358.6914078332484,
+            "text": " leaves"
+          },
+          {
+            "index": 47,
+            "elapsed_ms": 2408.748645801097,
+            "text": "."
+          },
+          {
+            "index": 48,
+            "elapsed_ms": 2458.135792054236,
+            "text": "\n\nKeep it"
+          },
+          {
+            "index": 49,
+            "elapsed_ms": 2505.59721281752,
+            "text": " reasonably concise but"
+          },
+          {
+            "index": 50,
+            "elapsed_ms": 2565.9616449847817,
+            "text": "## useful."
+          },
+          {
+            "index": 51,
+            "elapsed_ms": 2604.746607132256,
+            "text": " Simple recursive solution"
+          },
+          {
+            "index": 52,
+            "elapsed_ms": 2654.7613707371056,
+            "text": "\n\n```python"
+          },
+          {
+            "index": 53,
+            "elapsed_ms": 2704.9020887352526,
+            "text": "\ndef flatten"
+          },
+          {
+            "index": 54,
+            "elapsed_ms": 2751.8125688657165,
+            "text": "(n"
+          },
+          {
+            "index": 55,
+            "elapsed_ms": 2803.7964859977365,
+            "text": "ested):"
+          },
+          {
+            "index": 56,
+            "elapsed_ms": 2853.8097850978374,
+            "text": "\n    \"\"\""
+          },
+          {
+            "index": 57,
+            "elapsed_ms": 2904.0621710009873,
+            "text": "Return a"
+          },
+          {
+            "index": 58,
+            "elapsed_ms": 2954.154150094837,
+            "text": " new"
+          },
+          {
+            "index": 59,
+            "elapsed_ms": 3002.1842308342457,
+            "text": " flat"
+          },
+          {
+            "index": 60,
+            "elapsed_ms": 3048.7998318858445,
+            "text": " list from"
+          },
+          {
+            "index": 61,
+            "elapsed_ms": 3096.8181281350553,
+            "text": " arbitrarily"
+          },
+          {
+            "index": 62,
+            "elapsed_ms": 3146.8686549924314,
+            "text": " nested lists.\"\"\""
+          },
+          {
+            "index": 63,
+            "elapsed_ms": 3197.0094121061265,
+            "text": "\n    result"
+          },
+          {
+            "index": 64,
+            "elapsed_ms": 3244.813479948789,
+            "text": " = []"
+          },
+          {
+            "index": 65,
+            "elapsed_ms": 3294.0023257397115,
+            "text": "\n    for"
+          },
+          {
+            "index": 66,
+            "elapsed_ms": 3343.65343907848,
+            "text": " item in"
+          },
+          {
+            "index": 67,
+            "elapsed_ms": 3392.7821619436145,
+            "text": " nested:\n       "
+          },
+          {
+            "index": 68,
+            "elapsed_ms": 3444.0511288121343,
+            "text": " if isinstance(item"
+          },
+          {
+            "index": 69,
+            "elapsed_ms": 3491.7716258205473,
+            "text": ", ("
+          },
+          {
+            "index": 70,
+            "elapsed_ms": 3563.238193746656,
+            "text": "list,"
+          },
+          {
+            "index": 71,
+            "elapsed_ms": 3587.8036888316274,
+            "text": " tuple)):"
+          },
+          {
+            "index": 72,
+            "elapsed_ms": 3642.4926416948438,
+            "text": "\n           "
+          },
+          {
+            "index": 73,
+            "elapsed_ms": 3688.842832110822,
+            "text": " result.extend(fl"
+          },
+          {
+            "index": 74,
+            "elapsed_ms": 3738.8061829842627,
+            "text": "atten(item))"
+          },
+          {
+            "index": 75,
+            "elapsed_ms": 3791.30816180259,
+            "text": "\n       "
+          },
+          {
+            "index": 76,
+            "elapsed_ms": 3839.831823017448,
+            "text": " else:\n           "
+          },
+          {
+            "index": 77,
+            "elapsed_ms": 3890.8523647114635,
+            "text": " result.append(item"
+          },
+          {
+            "index": 78,
+            "elapsed_ms": 3939.8520588874817,
+            "text": ")\n   "
+          },
+          {
+            "index": 79,
+            "elapsed_ms": 3989.836636930704,
+            "text": " return result\n"
+          },
+          {
+            "index": 80,
+            "elapsed_ms": 4039.850268047303,
+            "text": "```\n\n"
+          },
+          {
+            "index": 81,
+            "elapsed_ms": 4094.0330997109413,
+            "text": "```python\n"
+          },
+          {
+            "index": 82,
+            "elapsed_ms": 4137.815054040402,
+            "text": ">>> flatten(["
+          },
+          {
+            "index": 83,
+            "elapsed_ms": 4197.429855819792,
+            "text": "1, [2"
+          },
+          {
+            "index": 84,
+            "elapsed_ms": 4232.763417996466,
+            "text": ", "
+          },
+          {
+            "index": 85,
+            "elapsed_ms": 4287.918340880424,
+            "text": "3], [4"
+          },
+          {
+            "index": 86,
+            "elapsed_ms": 4331.077707931399,
+            "text": ", [5"
+          },
+          {
+            "index": 87,
+            "elapsed_ms": 4379.747530911118,
+            "text": ", "
+          },
+          {
+            "index": 88,
+            "elapsed_ms": 4429.827302694321,
+            "text": "6]], "
+          },
+          {
+            "index": 89,
+            "elapsed_ms": 4475.762599147856,
+            "text": "7"
+          },
+          {
+            "index": 90,
+            "elapsed_ms": 4525.848533958197,
+            "text": "])\n["
+          },
+          {
+            "index": 91,
+            "elapsed_ms": 4580.885776784271,
+            "text": "1, "
+          },
+          {
+            "index": 92,
+            "elapsed_ms": 4626.300214789808,
+            "text": "2, "
+          },
+          {
+            "index": 93,
+            "elapsed_ms": 4677.446685731411,
+            "text": "3, "
+          },
+          {
+            "index": 94,
+            "elapsed_ms": 4730.220502708107,
+            "text": "4, 5"
+          },
+          {
+            "index": 95,
+            "elapsed_ms": 4777.434850111604,
+            "text": ", "
+          },
+          {
+            "index": 96,
+            "elapsed_ms": 4830.862624105066,
+            "text": "6, 7"
+          },
+          {
+            "index": 97,
+            "elapsed_ms": 4881.690775975585,
+            "text": "]\n>>>"
+          },
+          {
+            "index": 98,
+            "elapsed_ms": 4930.034041870385,
+            "text": " flatten([]"
+          },
+          {
+            "index": 99,
+            "elapsed_ms": 4979.741904884577,
+            "text": ")\n[]"
+          },
+          {
+            "index": 100,
+            "elapsed_ms": 5035.7711086981,
+            "text": "\n>>> flatten(["
+          },
+          {
+            "index": 101,
+            "elapsed_ms": 5077.076294925064,
+            "text": "1"
+          },
+          {
+            "index": 102,
+            "elapsed_ms": 5124.67924784869,
+            "text": ", [2"
+          },
+          {
+            "index": 103,
+            "elapsed_ms": 5173.0548418127,
+            "text": ", [3"
+          },
+          {
+            "index": 104,
+            "elapsed_ms": 5221.01105004549,
+            "text": ", [4"
+          },
+          {
+            "index": 105,
+            "elapsed_ms": 5269.480790942907,
+            "text": ","
+          },
+          {
+            "index": 106,
+            "elapsed_ms": 5315.717448014766,
+            "text": " [5]]"
+          },
+          {
+            "index": 107,
+            "elapsed_ms": 5363.683402072638,
+            "text": "]]])"
+          },
+          {
+            "index": 108,
+            "elapsed_ms": 5414.631248917431,
+            "text": "\n[1,"
+          },
+          {
+            "index": 109,
+            "elapsed_ms": 5464.6565350703895,
+            "text": " 2, "
+          },
+          {
+            "index": 110,
+            "elapsed_ms": 5514.85697273165,
+            "text": "3, 4"
+          },
+          {
+            "index": 111,
+            "elapsed_ms": 5568.41406179592,
+            "text": ", "
+          },
+          {
+            "index": 112,
+            "elapsed_ms": 5616.799100767821,
+            "text": "5]\n```"
+          },
+          {
+            "index": 113,
+            "elapsed_ms": 5665.794156957418,
+            "text": "\n\n## Generator"
+          },
+          {
+            "index": 114,
+            "elapsed_ms": 5716.081860940903,
+            "text": " version ("
+          },
+          {
+            "index": 115,
+            "elapsed_ms": 5767.803582828492,
+            "text": "lazy"
+          },
+          {
+            "index": 116,
+            "elapsed_ms": 5822.241883724928,
+            "text": ", memory-friendly"
+          },
+          {
+            "index": 117,
+            "elapsed_ms": 5868.077838793397,
+            "text": ")\n\nIf"
+          },
+          {
+            "index": 118,
+            "elapsed_ms": 5917.190167121589,
+            "text": " the"
+          },
+          {
+            "index": 119,
+            "elapsed_ms": 5965.070222038776,
+            "text": " input is huge"
+          },
+          {
+            "index": 120,
+            "elapsed_ms": 6011.727186851203,
+            "text": " or you only need"
+          },
+          {
+            "index": 121,
+            "elapsed_ms": 6061.729897744954,
+            "text": " to iterate once"
+          },
+          {
+            "index": 122,
+            "elapsed_ms": 6122.924785129726,
+            "text": ", yield"
+          },
+          {
+            "index": 123,
+            "elapsed_ms": 6159.816492814571,
+            "text": " values"
+          },
+          {
+            "index": 124,
+            "elapsed_ms": 6211.499068886042,
+            "text": " instead of building"
+          },
+          {
+            "index": 125,
+            "elapsed_ms": 6258.78900103271,
+            "text": " a list"
+          },
+          {
+            "index": 126,
+            "elapsed_ms": 6463.5397447273135,
+            "text": ":\n\n```python"
+          },
+          {
+            "index": 127,
+            "elapsed_ms": 6622.068030759692,
+            "text": "\ndef"
+          },
+          {
+            "index": 128,
+            "elapsed_ms": 6685.778636019677,
+            "text": " flatten(n"
+          },
+          {
+            "index": 129,
+            "elapsed_ms": 6743.723589926958,
+            "text": "ested):"
+          },
+          {
+            "index": 130,
+            "elapsed_ms": 6802.2000370547175,
+            "text": "\n    for"
+          },
+          {
+            "index": 131,
+            "elapsed_ms": 6861.112204845995,
+            "text": " item in"
+          },
+          {
+            "index": 132,
+            "elapsed_ms": 6918.00570813939,
+            "text": " nested:\n       "
+          },
+          {
+            "index": 133,
+            "elapsed_ms": 6979.988488834351,
+            "text": " if isinstance(item"
+          },
+          {
+            "index": 134,
+            "elapsed_ms": 7027.9641090892255,
+            "text": ", ("
+          },
+          {
+            "index": 135,
+            "elapsed_ms": 7083.803404122591,
+            "text": "list, tuple"
+          },
+          {
+            "index": 136,
+            "elapsed_ms": 7138.861137907952,
+            "text": ")):\n           "
+          },
+          {
+            "index": 137,
+            "elapsed_ms": 7196.159502957016,
+            "text": " yield from flatten"
+          },
+          {
+            "index": 138,
+            "elapsed_ms": 7255.0800000317395,
+            "text": "(item)\n"
+          },
+          {
+            "index": 139,
+            "elapsed_ms": 7309.739202726632,
+            "text": "        else:\n"
+          },
+          {
+            "index": 140,
+            "elapsed_ms": 7368.425718974322,
+            "text": "            yield item"
+          },
+          {
+            "index": 141,
+            "elapsed_ms": 7421.720608137548,
+            "text": "\n\nlist"
+          },
+          {
+            "index": 142,
+            "elapsed_ms": 7477.801244705915,
+            "text": "(flatten([1"
+          },
+          {
+            "index": 143,
+            "elapsed_ms": 7533.109109848738,
+            "text": ", [2"
+          },
+          {
+            "index": 144,
+            "elapsed_ms": 7586.086582858115,
+            "text": ", [3,"
+          },
+          {
+            "index": 145,
+            "elapsed_ms": 7641.79370412603,
+            "text": " [4]]"
+          },
+          {
+            "index": 146,
+            "elapsed_ms": 7697.808492928743,
+            "text": "]]))"
+          },
+          {
+            "index": 147,
+            "elapsed_ms": 7753.719106782228,
+            "text": "   #"
+          },
+          {
+            "index": 148,
+            "elapsed_ms": 7811.4058887586,
+            "text": " [1, "
+          },
+          {
+            "index": 149,
+            "elapsed_ms": 7868.759237695485,
+            "text": "2, "
+          },
+          {
+            "index": 150,
+            "elapsed_ms": 7928.9496769197285,
+            "text": "3, 4"
+          },
+          {
+            "index": 151,
+            "elapsed_ms": 7982.801754958928,
+            "text": "]\n"
+          },
+          {
+            "index": 152,
+            "elapsed_ms": 8038.938608020544,
+            "text": "```\n\n"
+          },
+          {
+            "index": 153,
+            "elapsed_ms": 8094.889545813203,
+            "text": "## Iterative"
+          },
+          {
+            "index": 154,
+            "elapsed_ms": 8148.634192999452,
+            "text": " version (no"
+          },
+          {
+            "index": 155,
+            "elapsed_ms": 8261.75535703078,
+            "text": " recursion limit"
+          },
+          {
+            "index": 156,
+            "elapsed_ms": 8261.936655733734,
+            "text": ")\n\nDeep"
+          },
+          {
+            "index": 157,
+            "elapsed_ms": 8316.254063043743,
+            "text": "ly nested"
+          },
+          {
+            "index": 158,
+            "elapsed_ms": 8369.117523077875,
+            "text": " lists can blow"
+          },
+          {
+            "index": 159,
+            "elapsed_ms": 8423.871656879783,
+            "text": " Python"
+          },
+          {
+            "index": 160,
+            "elapsed_ms": 8478.94942900166,
+            "text": "'s recursion limit"
+          },
+          {
+            "index": 161,
+            "elapsed_ms": 8532.805738039315,
+            "text": " (~1"
+          },
+          {
+            "index": 162,
+            "elapsed_ms": 8588.044916745275,
+            "text": "000 frames"
+          },
+          {
+            "index": 163,
+            "elapsed_ms": 8642.854585777968,
+            "text": "). An"
+          },
+          {
+            "index": 164,
+            "elapsed_ms": 8712.618154007941,
+            "text": " explicit stack avoids"
+          },
+          {
+            "index": 165,
+            "elapsed_ms": 8755.347067024559,
+            "text": " that:"
+          },
+          {
+            "index": 166,
+            "elapsed_ms": 8812.819400802255,
+            "text": "\n\n```python"
+          },
+          {
+            "index": 167,
+            "elapsed_ms": 8875.948357861489,
+            "text": "\ndef flatten(n"
+          },
+          {
+            "index": 168,
+            "elapsed_ms": 8925.852533895522,
+            "text": "ested):"
+          },
+          {
+            "index": 169,
+            "elapsed_ms": 8981.881768908352,
+            "text": "\n    stack"
+          },
+          {
+            "index": 170,
+            "elapsed_ms": 9037.780046928674,
+            "text": " = ["
+          },
+          {
+            "index": 171,
+            "elapsed_ms": 9091.189607046545,
+            "text": "iter(n"
+          },
+          {
+            "index": 172,
+            "elapsed_ms": 9144.850058946759,
+            "text": "ested)]\n   "
+          },
+          {
+            "index": 173,
+            "elapsed_ms": 9201.805320102721,
+            "text": " while stack:\n"
+          },
+          {
+            "index": 174,
+            "elapsed_ms": 9257.163389120251,
+            "text": "        for"
+          },
+          {
+            "index": 175,
+            "elapsed_ms": 9310.953634791076,
+            "text": " item in"
+          },
+          {
+            "index": 176,
+            "elapsed_ms": 9367.846490815282,
+            "text": " stack[-"
+          },
+          {
+            "index": 177,
+            "elapsed_ms": 9427.302356809378,
+            "text": "1]:"
+          },
+          {
+            "index": 178,
+            "elapsed_ms": 9476.810205727816,
+            "text": "\n            if"
+          },
+          {
+            "index": 179,
+            "elapsed_ms": 9533.848337829113,
+            "text": " isinstance(item, ("
+          },
+          {
+            "index": 180,
+            "elapsed_ms": 9587.816767860204,
+            "text": "list, tuple"
+          },
+          {
+            "index": 181,
+            "elapsed_ms": 9644.82577610761,
+            "text": ")):\n               "
+          },
+          {
+            "index": 182,
+            "elapsed_ms": 9701.154117938131,
+            "text": " stack.append(iter"
+          },
+          {
+            "index": 183,
+            "elapsed_ms": 9758.069622796029,
+            "text": "(item))\n               "
+          },
+          {
+            "index": 184,
+            "elapsed_ms": 9814.933710731566,
+            "text": " break\n           "
+          },
+          {
+            "index": 185,
+            "elapsed_ms": 9871.608493849635,
+            "text": " yield"
+          },
+          {
+            "index": 186,
+            "elapsed_ms": 9929.17254101485,
+            "text": " item\n       "
+          },
+          {
+            "index": 187,
+            "elapsed_ms": 9986.193203832954,
+            "text": " else:\n           "
+          },
+          {
+            "index": 188,
+            "elapsed_ms": 10042.85507183522,
+            "text": " stack.pop()\n\n"
+          },
+          {
+            "index": 189,
+            "elapsed_ms": 10101.620020810515,
+            "text": "print"
+          },
+          {
+            "index": 190,
+            "elapsed_ms": 10152.68985973671,
+            "text": "(list(flatten(["
+          },
+          {
+            "index": 191,
+            "elapsed_ms": 10196.751151699573,
+            "text": "1"
+          },
+          {
+            "index": 192,
+            "elapsed_ms": 10245.283458847553,
+            "text": ", [2"
+          },
+          {
+            "index": 193,
+            "elapsed_ms": 10292.906071059406,
+            "text": ", [3"
+          },
+          {
+            "index": 194,
+            "elapsed_ms": 10360.04545679316,
+            "text": ", [4"
+          },
+          {
+            "index": 195,
+            "elapsed_ms": 10395.091220736504,
+            "text": ","
+          }
+        ],
+        "tool_calls": [],
+        "tool_latency_ms": null,
+        "prompt_tokens": null,
+        "finish_reason": "length"
+      }
+    ]
+  }
+}
