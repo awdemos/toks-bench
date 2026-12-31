@@ -1,5 +1,7 @@
 # toks-bench
 
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/awdemos)
+
 `toks-bench` sends the same prompts to one or more OpenAI-compatible large language model (LLM) servers and reports client-side throughput and latency numbers. It exists so you can compare `llama.cpp` `llama-server`, Ollama, vLLM, and TensorRT-LLM deployments on identical workloads instead of guessing from marketing numbers.
 
 ## Example results
